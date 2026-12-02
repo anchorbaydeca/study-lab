@@ -2873,9 +2873,9 @@ const BUS_SVG = `<svg class="busfig" viewBox="0 0 640 220" xmlns="http://www.w3.
 <g fill="#23272e"><path d="M482 180 a40 40 0 0 1 80 0 Z"/><path d="M66 180 a40 40 0 0 1 112 0 Z"/></g>
 <g><circle cx="522" cy="180" r="27" fill="#1a1a1a"/><circle cx="522" cy="180" r="12" fill="#bdbdbd"/><circle cx="96" cy="180" r="25" fill="#1a1a1a"/><circle cx="96" cy="180" r="11" fill="#bdbdbd"/><circle cx="150" cy="180" r="27" fill="#1a1a1a"/><circle cx="150" cy="180" r="12" fill="#bdbdbd"/></g>
 </svg>`;
-const COACH = {model:"Motorcoach", unit:"", year:"", length:"", seats:"56 passengers", amenities:"", operator:"ALLSTAR Chauffeured Services", base:"Troy, MI · 248-549-8800", chauffeur:""};
-const BUS_IMG = "";
-const SHOW_PHOTO = false;
+const COACH = {model:"Motorcoach", unit:"", year:"", length:"", seats:"56 passengers", amenities:"", operator:"ALLSTAR Chauffeured Services", base:"Troy, MI · 248-549-8800", chauffeur:"Ms. Chanta"};
+const BUS_IMG = "bus.png";
+const SHOW_PHOTO = true;
 const isMobLbl = () => typeof isMob==="function" && isMob();
 const CITY_BG = "";
 function busArt(){ return BUS_IMG? `<img class="busfig" src="${BUS_IMG}" alt="ALLSTAR MCI J4500 motorcoach" onerror="this.outerHTML=BUS_SVG">` : BUS_SVG; }
@@ -3162,7 +3162,7 @@ let phI=-1, phT=null, phFlip=false;
 function phShow(){ if(!PHOTOS.length) return; phI=(phI+1)%PHOTOS.length; const src=PHOTOS[phI]; const nx=new Image(); nx.onload=()=>{ const cur=phFlip?$("phA"):$("phB"), nxt=phFlip?$("phB"):$("phA"); nxt.src=src; nxt.classList.add("on"); cur.classList.remove("on"); phFlip=!phFlip; $("phBg").style.backgroundImage=`url("${src}")`; const pre=new Image(); pre.src=PHOTOS[(phI+1)%PHOTOS.length]; }; nx.src=src; }
 function phStart(){ if(phT) return; phShow(); phT=setInterval(phShow,8000); }
 function phStop(){ if(phT){ clearInterval(phT); phT=null; } }
-function chauffeurCard(){ if(!COACH.chauffeur) return ""; return `<div class="chf">${SHOW_PHOTO?`<img src="chauffeur.png" alt="">`:""}<div><small>Your chauffeur</small><b>${esc(COACH.chauffeur)}</b><span>${esc(COACH.operator)}</span></div></div>`; }
+function chauffeurCard(){ if(!COACH.chauffeur) return ""; return `<div class="chf">${(SHOW_PHOTO && !(typeof isRider==="function" && isRider()))?`<img src="chauffeur.png" alt="">`:""}<div><small>Your chauffeur</small><b>${esc(COACH.chauffeur)}</b><span>${esc(COACH.operator)}</span></div></div>`; }
 function renderInfo(key){ $("slInfo").classList.remove("photo"); if(key==="bus"){ const a=activeLeg(now()); const ph=phaseOf(a,now()); const rows=coachRows(a.st,ph,a.l); $("slInfo").innerHTML=`<div class="busw"><div><div class="busart">${busArt()}</div>${chauffeurCard()}</div><div><h2>Your coach</h2><div class="rule2"></div><ul>${rows.map(r=>`<li><b>${esc(r[0])}</b><span>${esc(r[1])}</span></li>`).join("")}</ul></div></div>`; return; }
   if(key==="stops"){ const a=activeLeg(now()); const l=a.l, st=a.st; const rows=(l.stops||[]).map((sp,i)=>{ const e=st.stopEtas[i]; const when=e.done?"Done":(e.now?"Now":(sp.tbd?"TBD":"~"+fmtT(e.at))); return [when, sp.tbd? `${sp.place} · time and location to be announced` : `${sp.place} · about ${sp.min} min${sp.note?" · "+sp.note:""}`]; }); rows.push(["~"+fmtT(st.eta), P[l.to].name]); const s=$("slInfo"); s.innerHTML=`<div class="eyebrow">${l.day} · times update live</div><h2>Today's stops</h2><div class="rule2"></div><ul>${rows.map(r=>`<li><b>${esc(r[0])}</b><span>${esc(r[1])}</span></li>`).join("")}</ul>`; return; }
   let d=INFO[key]; if(key==="today"){ const L=LEGS.find(x=>x.id==="L1"); if(L){ const st=legState(L,now()); d=Object.assign({},d,{items:d.items.map((it,i)=>i===0?[(st.arrived?"":"~")+fmtT(st.arrActual||st.eta),it[1]]:it)}); } } if(key==="home"){ const L=LEGS.find(x=>x.id==="L4"); if(L){ const st=legState(L,now()); d=Object.assign({},d,{items:d.items.map((it,i)=>i===1?[(st.arrived?"":"~")+fmtT(st.arrActual||st.eta),it[1]]:it)}); } } const s=$("slInfo"); s.classList.toggle("photo", false);
@@ -3254,7 +3254,7 @@ function nextUp(a,ph,t){
   if(ph==="boarding") return ["Boarding", "Departure to "+P[l.to].short, `Coach departs ${P[l.from].short} at ${fmtT(l.dep)}. Please be in your seat.`];
   if(ph==="rest"){ const cs=st.curStop||{}; return [cs.name||"Stop", cs.place||"Back on the coach on time", `About ${hmWords(st.restLeft)} left${cs.note?" · "+cs.note:""}. Then ${hmWords(st.remMin-st.restLeft)} to ${P[l.to].short}.`]; }
   if(ph==="enroute" && st.nextStop){ const ns=st.nextStop, e=st.stopEtas[st.nextIdx]; if(ns.tbd) return ["Up next · "+ns.name, ns.place, "Time and location to be announced"]; const mins=Math.max(0,(e.at-t)/60000); return ["Up next · "+ns.name, ns.place, (mins>3? `In about ${hmWords(mins)}, around ${fmtT(e.at)}` : "Coming up shortly")+` · about ${ns.min} minutes${ns.note?" · "+ns.note:""}`]; }
-  if(ph==="enroute") return ["Arriving", P[l.to].name, `Estimated arrival ${fmtT(st.eta)}.`+(l.id==="L1"?" Room keys are handed out in the lobby.":"")];
+  if(ph==="enroute") return ["Arriving", P[l.to].name, `Estimated arrival ${fmtT(st.eta)}.`+(l.id==="L1"?" Leave bags on the coach; check-in is at the Meijer Entrance.":"")];
   if(nl) return ["Up next", `${fmtT(nl.dep)} · ${P[nl.to].short}`, nl.day!==l.day? `${nl.day}. Coach departs ${P[nl.from].short}.` : `Coach departs ${P[nl.from].short}.`];
   return ["Thank you", "Welcome home", "Thank you for representing Anchor Bay DECA."];
 }
@@ -3400,7 +3400,7 @@ document.addEventListener("keydown",e=>{ if(!$("display").hidden && (e.key==="h"
 if(DEMO){ $("startH").textContent="Demo: Thursday's drive at 90× speed"; $("startBtn").textContent="Start demo"; const a=document.querySelector('#dNav a[href="#home"]'); a.textContent="Exit demo"; const tag=document.createElement("div"); tag.className="demo-tag"; tag.textContent="Demo · 90× speed"; $("stage").appendChild(tag); }
 document.addEventListener("visibilitychange",async()=>{ if(document.visibilityState==="visible" && !$("display").hidden && $("startOv").hidden && navigator.wakeLock){ try{ wakeLock=await navigator.wakeLock.request("screen"); }catch(e){} } });
 if(CITY_BG) $("slInfo").style.setProperty("--city",`url("${CITY_BG}")`);
-const BUILD_ID="1796229043";
+const BUILD_ID="1796229643";
 setInterval(async()=>{ try{ const r=await fetch("version.json?"+Date.now(),{cache:"no-store"}); if(r.ok){ const j=await r.json(); if(j.build && j.build!==BUILD_ID) location.reload(); } }catch(e){} }, 90000);
 route();
 initDb(()=>tick(true));
