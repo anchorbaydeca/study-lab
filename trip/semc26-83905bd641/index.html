@@ -2839,7 +2839,7 @@ function applyPlan(plan){ PLAN=plan; LEGS.forEach(l=>{ const b=BASE_LEGS.find(x=
 const DEFAULT_QR = {url:"", label:"", rotate:false, showUntil:0};
 const TRIP_TITLE = "Sports & Entertainment Marketing Conference";
 const TRIP_ID = "semc26-83905bd641";
-const SEED = {"state":{"leg":"L1","departed":{"L1":1796227200000},"arrived":{},"rest":{"L1":[{"start":1796227920000,"end":1796229000000}]},"delay":{},"theme":"auto","qr":{"url":"","label":"","rotate":false,"showUntil":0}},"plan":{"legs":{"L1":{"arr":1796230369169}}},"fix":{"at":1796229000000,"label":"Departing New Haven High School","lat":42.7251,"lon":-82.7914,"leg":"L1","source":"reported"},"anns":[]};
+const SEED = {"state":{"leg":"L4","departed":{"L1":1796227200000,"L4":1796266920000},"arrived":{"L1":1796231280000,"L2":1796244300000,"L3":1796254500000},"rest":{"L1":[{"start":1796227920000,"end":1796229000000}]},"delay":{},"theme":"auto","qr":{"url":"","label":"","rotate":false,"showUntil":0}},"plan":{"legs":{"L1":{"arr":1796230369169},"L4":{"dep":1796266920000,"arr":1796269693960,"stops":[{"name":"New Haven HS","place":"New Haven High School, 57700 Gratiot Ave","short":"New Haven HS","note":"Drop off New Haven DECA","min":10,"lat":42.7251,"lon":-82.7914}],"miles":42}}},"fix":{"at":1796266920000,"label":"Departing Little Caesars Arena","lat":42.3412,"lon":-83.0557,"leg":"L4","source":"reported"},"anns":[]};
 const FB_CONFIG = {apiKey:"AIzaSyAKBxWq4spTsT7klcoxJpyG-_LfR_Pfwf0",authDomain:"anchor-bay-deca-study-lab.firebaseapp.com",projectId:"anchor-bay-deca-study-lab",storageBucket:"anchor-bay-deca-study-lab.firebasestorage.app",messagingSenderId:"34406197893",appId:"1:34406197893:web:a3b135791c6ae1b3b0d7ec"};
 const SL_DOMAIN = "abdeca-studylab.invalid", SL_SALT = "abdeca-study-lab|";
 const isRider = () => !/^#(display|control|demo|home)$/.test(location.hash);
@@ -3400,7 +3400,7 @@ document.addEventListener("keydown",e=>{ if(!$("display").hidden && (e.key==="h"
 if(DEMO){ $("startH").textContent="Demo: Thursday's drive at 90× speed"; $("startBtn").textContent="Start demo"; const a=document.querySelector('#dNav a[href="#home"]'); a.textContent="Exit demo"; const tag=document.createElement("div"); tag.className="demo-tag"; tag.textContent="Demo · 90× speed"; $("stage").appendChild(tag); }
 document.addEventListener("visibilitychange",async()=>{ if(document.visibilityState==="visible" && !$("display").hidden && $("startOv").hidden && navigator.wakeLock){ try{ wakeLock=await navigator.wakeLock.request("screen"); }catch(e){} } });
 if(CITY_BG) $("slInfo").style.setProperty("--city",`url("${CITY_BG}")`);
-const BUILD_ID="1796229643";
+const BUILD_ID="1796267033";
 setInterval(async()=>{ try{ const r=await fetch("version.json?"+Date.now(),{cache:"no-store"}); if(r.ok){ const j=await r.json(); if(j.build && j.build!==BUILD_ID) location.reload(); } }catch(e){} }, 90000);
 route();
 initDb(()=>tick(true));
