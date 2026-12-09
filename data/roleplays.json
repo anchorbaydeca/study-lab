@@ -2073,6 +2073,30 @@
    "built": [
     "TTDM"
    ]
+  },
+  {
+   "area": "Customer Relations",
+   "pdf": "pdf/guides/customer-relations.pdf",
+   "pages": 12,
+   "built": [
+    "PMK"
+   ]
+  },
+  {
+   "area": "Economics",
+   "pdf": "pdf/guides/economics.pdf",
+   "pages": 48,
+   "built": [
+    "HTDM"
+   ]
+  },
+  {
+   "area": "Operations",
+   "pdf": "pdf/guides/operations.pdf",
+   "pages": 75,
+   "built": [
+    "BLTDM"
+   ]
   }
  ]
 }
