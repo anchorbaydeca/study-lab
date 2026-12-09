@@ -1355,16 +1355,26 @@ async function rpHome(top){stopTimer(); document.querySelector('main').classList
       return `<div class="rpev"><span class="nm">${esc(e.name)} (${esc(e.ev)})</span>
         <span class="meta">${esc(RPTYPE[e.type])} · ${t[0]} min prep, ${t[1]} min to present · ${e.areas.length>1?`Scenario 1: ${esc(e.areas[0])} · Scenario 2: ${esc(e.areas[1])}`:esc(e.areas[0])}</span>
         <div class="rpcases">${cs.map(c=>`<button class="btn ghost sm" data-case="${esc(c.id)}">Case ${c.n}: ${esc(c.title)}</button>`).join('')||'<span class="muted" style="font-size:13px">Cases coming soon.</span>'}</div></div>`}).join('')}</div>
-  </section>`;
+  </section>
+  ${rpGuides(d,evs)}`;
   bindNav();
   app.querySelectorAll('[data-rpf]').forEach(b=>b.onclick=()=>{RPF=b.dataset.rpf;rpHome()});
   app.querySelectorAll('[data-case]').forEach(b=>b.onclick=()=>rpCase(b.dataset.case));
   if(top)scrollTo(0,0)}
+function guideFor(g,list){const b=g.built||[], o=list.filter(x=>!b.includes(x.split(' ')[0]));
+  return `Built for ${esc(b.join(' and '))}`+(o.length?`; also covers the area for ${esc(o.join(', '))}`:'')}
+function rpGuides(d,evs){const used={}; for(const e of evs)e.areas.forEach((a,i)=>{(used[a]=used[a]||[]).push(e.ev+(e.areas.length>1?` (Scenario ${i+1})`:''))});
+  const have=(d.guides||[]).filter(g=>used[g.area]), missing=Object.keys(used).filter(a=>!(d.guides||[]).some(g=>g.area===a)).sort();
+  return `<section class="card" style="display:grid;gap:12px" id="guides">
+    <div style="display:grid;gap:4px"><h2>Study guides</h2><p class="muted" style="margin:0;font-size:14px">One guide per instructional area, with every performance indicator you could see at District broken into what to define and what to explain. Print them or read them on your phone.</p></div>
+    <div class="rplist">${have.map(g=>`<div class="rpev"><span class="nm">${esc(g.area)}</span><span class="meta">${guideFor(g,used[g.area])} · ${g.pages} pages</span><div class="rpcases"><a class="btn ghost sm" href="${esc(g.pdf)}" target="_blank" rel="noopener">Open the ${esc(g.area)} guide (PDF)</a></div></div>`).join('')||'<p class="muted" style="margin:0;font-size:14px">No guides for these events yet.</p>'}</div>
+    ${missing.length?`<p class="muted" style="margin:0;font-size:13px">Coming next: ${esc(missing.join(', '))}.</p>`:''}
+  </section>`}
 async function rpCase(id){stopTimer();
   let d; try{d=await rpData()}catch(e){app.innerHTML='<div class="notice">The role-plays could not load. Check your connection and refresh the page.</div>';return}
   const c=d.cases.find(x=>x.id===id); if(!c)return rpHome(true); const e=d.events.find(x=>x.ev===c.ev), tdm=e.type==='tdm', t=rpTimes(e.type);
   history.replaceState(null,'','#rp/'+encodeURIComponent(id));
-  const iaHere=DATA&&DATA.q.some(q=>q.ia===c.area), pdf=k=>`pdf/roleplays/${encodeURIComponent(c.id)}-${k}.pdf`;
+  const gd=(d.guides||[]).find(g=>g.area===c.area), iaHere=DATA&&DATA.q.some(q=>q.ia===c.area), pdf=k=>`pdf/roleplays/${encodeURIComponent(c.id)}-${k}.pdf`;
   app.innerHTML=`${navTabs('rp')}
   <div><button class="btn ghost sm" id="rpback">All role-plays</button></div>
   <section style="display:grid;gap:6px"><h1>${esc(e.name)}</h1><b>Practice Case ${c.n}: ${esc(c.title)}</b><span class="muted" style="font-size:13px">${esc(RPTYPE[e.type])} · Instructional area: ${esc(c.area)}${c.scenario?` (Scenario ${c.scenario})`:''} · ${t[0]} min prep, ${t[1]} min to present</span></section>
@@ -1388,7 +1398,7 @@ async function rpCase(id){stopTimer();
   <section class="card" style="display:grid;gap:10px"><h2>Performance indicators</h2>
     <ol class="pilist">${c.pis.map(p=>`<li>${esc(p)}</li>`).join('')}</ol>
     <p class="muted" style="margin:0;font-size:14px">For each one: Define it, Explain how it works, Connect it to this case and your solution, then go Above &amp; Beyond.</p>
-    ${iaHere?`<div class="row"><button class="btn ghost sm" id="rpia">Practice ${esc(c.area)} questions</button></div>`:''}
+    ${iaHere||gd?`<div class="row">${gd?`<a class="btn ghost sm" href="${esc(gd.pdf)}" target="_blank" rel="noopener">${esc(c.area)} study guide (PDF)</a>`:''}${iaHere?`<button class="btn ghost sm" id="rpia">Practice ${esc(c.area)} questions</button>`:''}</div>`:''}
   </section>
   <section class="card" style="display:grid;gap:12px"><h2>How you’ll be scored</h2>
     <div class="crit"><div><b>Unique</b><span class="muted">A fresh idea beyond the obvious first answer.</span></div><div><b>Practical</b><span class="muted">Realistic for this business’s time, money and people.</span></div><div><b>Effective</b><span class="muted">Solves the problem, with a way to measure it.</span></div></div>

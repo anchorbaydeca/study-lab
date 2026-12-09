@@ -2039,5 +2039,40 @@
    "src": "claude-bc",
    "scenario": 1
   }
+ ],
+ "guides": [
+  {
+   "area": "Professional Development",
+   "pdf": "pdf/guides/professional-development.pdf",
+   "pages": 36,
+   "built": [
+    "PBM",
+    "PFN"
+   ]
+  },
+  {
+   "area": "Market Planning",
+   "pdf": "pdf/guides/market-planning.pdf",
+   "pages": 11,
+   "built": [
+    "STDM"
+   ]
+  },
+  {
+   "area": "Marketing",
+   "pdf": "pdf/guides/marketing.pdf",
+   "pages": 9,
+   "built": [
+    "MTDM"
+   ]
+  },
+  {
+   "area": "Promotion",
+   "pdf": "pdf/guides/promotion.pdf",
+   "pages": 8,
+   "built": [
+    "TTDM"
+   ]
+  }
  ]
 }
