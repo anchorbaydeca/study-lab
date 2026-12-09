@@ -8,6 +8,7 @@ Anchor Bay DECA Study Lab: the chapter's exam-prep study app.
 - `vendor/firebase.js` – the Firebase SDK, bundled so the site loads it from itself (see `vendor/README.md`)
 - `firestore.rules` – database security rules; paste into Firebase console › Firestore › Rules after any change
 - `data/<cluster>.json` – chapter-written questions and key terms for each cluster
+- `roleplays/` – Role-Play Library: one practice case per District role-play event (student packet and judge packet PDFs in `roleplays/pdf/`, event list in `roleplays/events.js`) and a prep timer. Public page; no sign-in.
 - `assets/` – Anchor Bay DECA logo; `fonts/` – Montserrat (SIL Open Font License, see `fonts/OFL-Montserrat.txt`), the free web stand-in for the Design System's Gotham
 
 ## How accounts work
