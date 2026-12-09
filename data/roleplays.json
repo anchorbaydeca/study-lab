@@ -1,276 +1,2043 @@
 {
-"events":[
-{"ev":"PBM","name":"Principles of Business Management and Administration","cl":"bma","type":"principles","areas":["Professional Development"]},
-{"ev":"PEN","name":"Principles of Entrepreneurship","cl":"entrepreneurship","type":"principles","areas":["Financial Analysis"]},
-{"ev":"PFN","name":"Principles of Finance","cl":"finance","type":"principles","areas":["Professional Development"]},
-{"ev":"PHT","name":"Principles of Hospitality and Tourism","cl":"hospitality","type":"principles","areas":["Communication Skills"]},
-{"ev":"PMK","name":"Principles of Marketing","cl":"marketing","type":"principles","areas":["Customer Relations"]},
-{"ev":"PFL","name":"Personal Financial Literacy","cl":"pfl","type":"pfl","areas":["Managing Risk"]},
-{"ev":"BLTDM","name":"Business Law and Ethics Team Decision Making","cl":"bma","type":"tdm","areas":["Operations"]},
-{"ev":"BTDM","name":"Buying and Merchandising Team Decision Making","cl":"marketing","type":"tdm","areas":["Economics"]},
-{"ev":"ETDM","name":"Entrepreneurship Team Decision Making","cl":"entrepreneurship","type":"tdm","areas":["Market Planning"]},
-{"ev":"FTDM","name":"Financial Services Team Decision Making","cl":"finance","type":"tdm","areas":["Economics"]},
-{"ev":"HTDM","name":"Hospitality Services Team Decision Making","cl":"hospitality","type":"tdm","areas":["Economics"]},
-{"ev":"MTDM","name":"Marketing Management Team Decision Making","cl":"marketing","type":"tdm","areas":["Marketing"]},
-{"ev":"STDM","name":"Sports and Entertainment Marketing Team Decision Making","cl":"marketing","type":"tdm","areas":["Market Planning"]},
-{"ev":"TTDM","name":"Travel and Tourism Team Decision Making","cl":"hospitality","type":"tdm","areas":["Promotion"]},
-{"ev":"AAM","name":"Apparel and Accessories Marketing Series","cl":"marketing","type":"series","areas":["Product/Service Management","Customer Relations"]},
-{"ev":"ASM","name":"Automotive Services Marketing Series","cl":"marketing","type":"series","areas":["Economics","Customer Relations"]},
-{"ev":"BFS","name":"Business Finance Series","cl":"finance","type":"series","areas":["Risk Management","Professional Development"]},
-{"ev":"BSM","name":"Business Services Marketing Series","cl":"marketing","type":"series","areas":["Marketing-Information Management","Operations"]},
-{"ev":"ENT","name":"Entrepreneurship Series","cl":"entrepreneurship","type":"series","areas":["Promotion","Entrepreneurship"]},
-{"ev":"FMS","name":"Food Marketing Series","cl":"marketing","type":"series","areas":["Economics","Promotion"]},
-{"ev":"HRM","name":"Human Resources Management Series","cl":"bma","type":"series","areas":["Human Resource Management","Emotional Intelligence"]},
-{"ev":"SEM","name":"Sports and Entertainment Marketing Series","cl":"marketing","type":"series","areas":["Market Planning","Promotion"]}
-],
-"cases":[
-{"id":"PBM-1","ev":"PBM","n":1,"area":"Professional Development","title":"The summer intern playbook",
-"company":"LAKESHORE OFFICE SUPPLY","you":"the new intern coordinator","judge":"the operations manager","where":"the operations manager’s office",
-"situation":["LAKESHORE OFFICE SUPPLY is a family-owned business that sells office furniture, paper and printing services to schools and small businesses across southeast Michigan. Every summer the company hires six high school interns to help in the warehouse, the print shop and the front office.","Last summer did not go well. Two interns regularly arrived late, several missed deadlines on print orders, and one left without notice in the third week. Supervisors said the interns were capable but did not seem to know what a professional workplace expected of them.","The operations manager has asked you, the new intern coordinator, to plan the interns’ first week so they start with strong professional habits. The plan must fit inside the interns’ normal 25-hour work week and cannot add cost beyond lunch on the first day."],
-"ask":"Present a first-week plan that builds the interns’ professional habits from day one.",
-"open":"The operations manager will greet you, thank you for coming, and ask to hear your plan for the interns’ first week. The operations manager will end the role-play by thanking you for your work.",
-"pis":["Explain why a positive attitude matters at work","Demonstrate how to set personal goals","Explain the need for ongoing learning on the job","Describe ways to manage time at work"],
-"jq":["How will we know by the end of the summer whether the plan worked?","What should a supervisor do if an intern is still arriving late in week two?"],
-"jqa":["Names two or three measures (on-time rate, deadlines met, supervisor ratings) checked at week 1, week 4 and the end.","A private conversation first, restate the expectation, connect it to the intern’s own goal, then a clear next step."],
-"sample":"A first-week ‘Pro Week’: day-one expectations and a written goal for each intern, a weekly planner, a supervisor buddy, and a Friday check-in that sets week-two goals.",
-"look":["Defines attitude as the outlook a worker brings; explains that it shows in punctuality and follow-through; connects to last summer’s late arrivals; above and beyond: models it through supervisors.","Defines a SMART goal; shows how each intern writes one on day one; connects goals to deadlines in the print shop; above and beyond: weekly goal check-ins.","Explains that skills grow through feedback and training; connects to short daily skill sessions in each department; above and beyond: interns teach one skill to the group by Friday.","Describes planners, priority lists and breaking work into steps; connects to missed print deadlines; above and beyond: a shared deadline board in each department."]},
-
-{"id":"PEN-1","ev":"PEN","n":1,"area":"Financial Analysis","title":"Busy shop, empty register",
-"company":"SPOKE & SPROCKET","you":"the assistant manager","judge":"the owner","where":"the back office of the shop",
-"situation":["SPOKE & SPROCKET is a bicycle sales and repair shop in a growing lakeside town. The owner opened the shop three years ago. Sales this year are up 20 percent, and the repair calendar is booked two weeks out.","Even so, the owner says there never seems to be enough money in the business account. Customers who buy bikes on layaway pay over several months, the shop paid in advance for next spring’s inventory, and the owner keeps most receipts in a shoebox.","Now the owner wants to buy a $9,000 bike-wash and tune-up station that would let the shop finish repairs faster. The owner is unsure whether the shop can afford it, and has asked you, the assistant manager, for advice."],
-"ask":"Explain why the shop is short on cash while sales are up, and recommend how the owner should decide on, and pay for, the new station.",
-"open":"The owner will begin by greeting you and asking what you think is going on with the shop’s money. The owner will end the role-play by thanking you for your advice.",
-"pis":["Explain the difference between profit and cash flow","Explain the purposes of a budget","Describe sources of financing for a small business","Explain the importance of accurate financial records"],
-"jq":["If we do buy the station, how will we know it was worth the money?","Which records should I start keeping tomorrow morning?"],
-"jqa":["Tracks repairs finished per week, wait time and added repair revenue against the cost; expects payback within a set number of months.","Daily sales and deposits, bills paid, layaway balances owed; kept in simple bookkeeping software rather than a shoebox."],
-"sample":"Build a monthly cash-flow budget first, shorten layaway terms, then finance the station with a small equipment loan or lease once the budget shows the payments fit.",
-"look":["Defines profit and cash flow; explains that layaway and prepaid inventory delay cash; connects to ‘busy but broke’; above and beyond: a 90-day cash forecast.","Defines a budget as a plan for money in and out; explains planning and control; connects to timing the purchase; above and beyond: a cash reserve target.","Describes savings, loans, equipment leasing and investors; compares cost and risk; connects to the $9,000 station; above and beyond: matches loan payments to added repair income.","Explains that records show where money goes and support loan applications; connects to the shoebox; above and beyond: monthly review with the owner."]},
-
-{"id":"PFN-1","ev":"PFN","n":1,"area":"Professional Development","title":"Growing the student teller team",
-"company":"HARBOR POINT CREDIT UNION","you":"the lead student teller at the in-school branch","judge":"the branch manager","where":"the credit union’s in-school branch after hours",
-"situation":["HARBOR POINT CREDIT UNION opened a branch inside a local high school last year. Student tellers, hired from the junior and senior classes, help classmates open savings accounts, deposit paychecks and learn the credit union’s mobile app.","The branch is popular, but the credit union is struggling to keep student tellers past one semester. Exit surveys show that students did not feel prepared for their first shift, did not know who to ask for help, and did not see how the job connected to a career.","The branch manager has asked you, the lead student teller, to propose a plan to help new student tellers build professional skills and see a future in financial services."],
-"ask":"Propose a plan that prepares new student tellers and keeps them on the team for the full school year.",
-"open":"The branch manager will greet you and ask for your ideas on preparing and keeping new student tellers. The branch manager will end the role-play by thanking you.",
-"pis":["Describe how to make a strong first impression","Explain the role of mentors in career growth","Identify career paths in financial services","Demonstrate responsible behavior at work"],
-"jq":["How would you explain to a new teller why confidentiality matters so much here?","What would you do if a mentor and a new teller don’t get along?"],
-"jqa":["Members trust the credit union with private information; a leak hurts the member, the branch and the teller’s own future.","Check in privately, look for the cause, and reassign the mentor if needed without blame."],
-"sample":"A three-part plan: a first-shift checklist and dress and greeting standards, a senior-teller mentor for every new hire, and a monthly career talk with credit union staff.",
-"look":["Defines first impression; explains greeting, eye contact, dress and preparation; connects to new tellers’ first shift; above and beyond: a practiced greeting script.","Defines a mentor; explains how mentors share know-how and confidence; connects to ‘didn’t know who to ask’; above and beyond: pairs by schedule.","Names careers such as loan officer, member service, financial advisor; connects teller skills to each; above and beyond: job-shadow day at the main branch.","Explains reliability, honesty and confidentiality; connects to cash handling and member data; above and beyond: a signed teller code of conduct."]},
-
-{"id":"PHT-1","ev":"PHT","n":1,"area":"Communication Skills","title":"Mixed messages at the resort",
-"company":"CEDAR DUNES RESORT","you":"the front desk supervisor","judge":"the general manager","where":"the general manager’s office",
-"situation":["CEDAR DUNES RESORT is a 120-room lakeside resort on Lake Huron. This summer the resort is renovating its indoor pool and one wing of guest rooms. The work will last until August.","Guest reviews have dropped. Guests say they were not told about the construction before they arrived, that pool hours changed without warning, and that different staff members gave them different answers. Front desk staff say they learn about changes at the same time guests do.","The general manager has asked you, the front desk supervisor, to recommend how the resort can communicate better with guests and with its own staff for the rest of the renovation."],
-"ask":"Recommend a plan to improve communication with guests and staff during the renovation.",
-"open":"The general manager will greet you and ask how the resort can fix its communication problems. The general manager will end the role-play by thanking you for your ideas.",
-"pis":["Explain the nature of effective communication","Demonstrate active listening","Explain how to choose the right channel for a message","Write clear, brief messages"],
-"jq":["What should a desk agent say to a guest who is angry about the noise?","How will you make sure every staff member hears about a change before guests do?"],
-"jqa":["Listen fully, acknowledge, apologize, explain what is being done, and offer a specific fix such as a quieter room or a credit.","A daily two-minute huddle and one shared update board or group message owned by one manager."],
-"sample":"Tell guests before arrival (email and text), post one daily update at the desk and on room TVs, and hold a short staff huddle each morning so everyone gives the same answer.",
-"look":["Defines communication as sender, message, channel, receiver and feedback; connects to staff giving different answers; above and beyond: one ‘source of truth’.","Explains hearing versus listening; models restating and asking questions; connects to upset guests; above and beyond: training role-play for desk staff.","Explains matching channel to audience and urgency; email before arrival, text for same-day changes, signs on site; above and beyond: guest’s preferred channel at booking.","Explains plain language and short sentences; gives a sample pre-arrival message; above and beyond: a template staff can reuse."]},
-
-{"id":"PMK-1","ev":"PMK","n":1,"area":"Customer Relations","title":"Keeping customers close",
-"company":"NORTH COAST PET SUPPLY","you":"a customer service lead","judge":"the store manager","where":"the store manager’s office",
-"situation":["NORTH COAST PET SUPPLY is a locally owned pet store that has served its community for 15 years. It sells food, toys and supplies and offers dog grooming on weekends.","This spring an online retailer began offering free two-hour delivery on pet food in the area. Store sales of food, the store’s biggest category, dropped 12 percent in three months. Long-time customers still come in for grooming but now order food online.","The store manager believes the store’s real advantage is its people and its relationships with customers. The manager has asked you, a customer service lead, for ideas to strengthen those relationships and win back food sales."],
-"ask":"Recommend ways to strengthen customer relationships so customers choose the store over online delivery.",
-"open":"The store manager will greet you and ask for your ideas to keep customers coming back. The store manager will end the role-play by thanking you.",
-"pis":["Explain the nature of positive customer relations","Demonstrate a customer-service mindset","Explain how employees reinforce the company’s image","Explain how to handle a difficult customer"],
-"jq":["What would you say to a customer who tells you the website is cheaper?","How would we know if these ideas are working?"],
-"jqa":["Thanks them, acknowledges the price, then explains the store’s added value (advice, loyalty reward, same-day pickup or local delivery).","Tracks repeat visits, loyalty sign-ups and food sales each month against the 12 percent drop."],
-"sample":"Launch a pet profile loyalty club that remembers each pet’s food and birthday, offer free local delivery for members, and train staff to give advice the website can’t.",
-"look":["Defines customer relations as the bond between a business and its customers; explains trust and repeat business; connects to long-time customers; above and beyond: pet profiles.","Explains putting the customer’s needs first; gives a greeting and follow-up example; above and beyond: staff empowered to fix problems on the spot.","Explains that every employee is the brand to the customer; connects to grooming staff; above and beyond: a shared service promise.","Explains listen, apologize, solve and follow up; connects to price complaints; above and beyond: a follow-up call or note."]},
-
-{"id":"PFL-1","ev":"PFL","n":1,"area":"Managing Risk","title":"First apartment, first car",
-"company":"BAYVIEW COMMUNITY BANK","you":"a peer financial coach at the bank’s financial wellness center","judge":"a 19-year-old customer","where":"a meeting room at the financial wellness center",
-"situation":["BAYVIEW COMMUNITY BANK runs a free financial wellness center where trained peer coaches help young adults with money decisions.","Your customer is 19, works full time as an apprentice electrician earning about $2,900 a month after taxes, and just signed a lease on a first apartment. Last month the customer bought a used car with a small loan. The customer has $600 in savings.","The customer has heard that insurance is important but doesn’t know which kinds are needed, why the prices vary so much, or what would happen if something went wrong. A friend recently had a laptop and bike stolen from an apartment and had no way to replace them."],
-"ask":"Explain the risks the customer faces and recommend a plan to protect against them.",
-"open":"The customer will greet you, explain the situation, and ask what you recommend. The customer will end the role-play by thanking you.",
-"pis":["Explain the purpose of insurance","Describe common types of insurance coverage","Explain how deductibles and premiums affect insurance costs","Explain the importance of an emergency fund"],
-"jq":["Why shouldn’t I just pick the cheapest auto policy?","How much should I keep in an emergency fund, and where?"],
-"jqa":["The cheapest policy may only meet the legal minimum and leave the customer paying for damage to their own car or for costs above the limits.","Three to six months of expenses over time, starting with a first goal such as $1,000, in a separate savings account."],
-"sample":"Keep required auto coverage and add collision because of the loan, buy renters insurance, raise the deductible to an amount the customer can pay, and build the emergency fund to cover it.",
-"look":["Defines insurance as transferring risk for a premium; explains pooling; connects to the friend’s theft; above and beyond: insure what you can’t afford to lose.","Describes auto (liability, collision, comprehensive), renters and health; connects to the car loan and apartment; above and beyond: asks about the employer’s health plan.","Defines premium and deductible; explains the trade-off; connects to the $600 savings; above and beyond: compares two quotes.","Explains self-insuring small losses; connects deductible to the fund; above and beyond: automatic transfer each payday."]},
-
-{"id":"BLTDM-1","ev":"BLTDM","n":1,"area":"Operations","title":"Doubling the dough",
-"company":"HURON HEARTH BAKERY","you":"operations consultants","judge":"the owner of HURON HEARTH BAKERY","where":"a meeting in the bakery’s office",
-"situation":["HURON HEARTH BAKERY is a wholesale bakery that supplies bread and pastries to 30 coffee shops and restaurants. It runs one overnight baking shift and delivers each morning with two vans.","The bakery just signed a contract with a regional grocery chain that will double its daily volume starting in eight weeks. The owner is excited but worried. In the past month the bakery missed four deliveries, threw away about 9 percent of what it baked, and ran out of flour once because no one placed the order.","The owner has hired your team of operations consultants to recommend how the bakery should prepare its operations to double production without losing quality or reliability."],
-"ask":"Recommend an operations plan that lets the bakery double production in eight weeks while improving quality and reliability.",
-"discuss":["How to schedule production and staff for double the volume","How to control quality as volume grows","How to manage ingredient inventory and purchasing","How to measure whether the plan is working"],
-"open":"The owner will begin the role-play by greeting your team and asking for your recommendations. The owner will end the role-play by thanking your team for its work.",
-"pis":["Explain the nature of operations","Explain the purpose of quality control","Explain the role of inventory control","Describe the purchasing process","Explain how scheduling affects productivity"],
-"jq":["What is the first thing you would change next Monday?","What happens to the plan if a key baker quits during the ramp-up?"],
-"jqa":["Something concrete and quick, such as a reorder point for flour or a written production schedule for the night shift.","Cross-training, written standard recipes and a backup schedule so no single person is a point of failure."],
-"sample":"Add a second shift with cross-trained bakers, use standard recipes with checkpoints for quality, set reorder points and a weekly purchasing routine, and track on-time delivery and waste daily.",
-"look":["Defines operations as turning inputs into goods and services; connects to baking, packing and delivery; above and beyond: maps the morning flow.","Defines quality control; explains checkpoints and standards; connects to 9 percent waste; above and beyond: a daily waste log.","Explains tracking stock so supplies are on hand without excess; connects to the flour stockout; above and beyond: reorder points.","Describes identify need, choose supplier, order, receive, pay; connects to doubled volume; above and beyond: a second supplier as backup.","Explains matching people and equipment to demand; connects to missed deliveries; above and beyond: staggered shifts and a third van."]},
-
-{"id":"BTDM-1","ev":"BTDM","n":1,"area":"Economics","title":"Spring buy in a tight economy",
-"company":"THREAD & TIDE","you":"buying and merchandising managers","judge":"the vice president of merchandising","where":"a planning meeting at THREAD & TIDE’s main office",
-"situation":["THREAD & TIDE is a regional clothing retailer with 12 stores in Michigan and Ohio. Its customers are mainly families shopping for casual clothing at moderate prices.","As the team plans the spring buy, the cost of imported cotton goods has risen about 15 percent because of new trade costs. At the same time, grocery and gas prices remain high, and the company’s sales data shows customers buying fewer items per trip and choosing more sale items.","The vice president of merchandising has asked your team to recommend how THREAD & TIDE should adjust its spring buying plan to protect sales and profit."],
-"ask":"Recommend a spring buying strategy that responds to rising costs and changing customer spending.",
-"discuss":["How rising costs and customer spending affect what and how much to buy","Pricing and assortment decisions for spring","Sourcing options","How to measure results during the season"],
-"open":"The vice president will greet your team and ask for your recommendations. The vice president will end the role-play by thanking your team.",
-"pis":["Explain the principles of supply and demand","Explain how price changes affect demand","Explain how inflation affects consumers and businesses","Explain the impact of international trade on business","Explain the concept of opportunity cost"],
-"jq":["Should we just raise prices 15 percent to cover the cost?","Which category would you cut first, and why?"],
-"jqa":["No across the board: price-sensitive basics hold price, while items with less sensitive demand can absorb part of the increase.","A slow-moving or high-cost category, because the money is better spent on core items customers still buy."],
-"sample":"Buy deeper in basics customers still need and shallower in trend items, spread price increases where demand is less sensitive, and test a domestic or lower-cost supplier for core cotton items.",
-"look":["Defines supply and demand; explains how cost increases shift supply; connects to cotton goods; above and beyond: a chart of expected price effects.","Defines price elasticity; explains basics versus trend items; connects to fewer items per trip; above and beyond: price tests in two stores.","Defines inflation; explains pressure on budgets and costs; connects to gas and groceries; above and beyond: value messaging.","Explains imports, trade costs and sourcing; connects to the 15 percent; above and beyond: a second sourcing country or domestic option.","Defines opportunity cost; explains choosing where to spend the open-to-buy; above and beyond: ranks categories by return."]},
-
-{"id":"ETDM-1","ev":"ETDM","n":1,"area":"Market Planning","title":"From truck to storefront",
-"company":"RISE & GRIND MOBILE COFFEE","you":"marketing consultants","judge":"the owner of RISE & GRIND MOBILE COFFEE","where":"a meeting at the owner’s food truck",
-"situation":["RISE & GRIND MOBILE COFFEE has sold coffee and breakfast sandwiches from a food truck for three years, mostly at farmers markets and weekend youth sports tournaments. The owner has a loyal following of parents and coaches.","A new indoor sports complex with 10 courts and two turf fields opens across town in four months. The owner has signed a lease on a small storefront next to the complex and plans to keep the truck for events. The storefront must reach 150 customers a day within three months to cover its costs.","The owner has hired your team to create a marketing plan for the storefront’s first three months."],
-"ask":"Create a marketing plan to launch the storefront and reach 150 customers a day within three months.",
-"discuss":["Which customers to target first","How to use the product, price, place and promotion","A launch budget of $8,000","How to measure progress toward 150 customers a day"],
-"open":"The owner will greet your team and ask to hear your marketing plan. The owner will end the role-play by thanking your team.",
-"pis":["Explain the concept of marketing strategies","Explain the nature of target marketing","Describe the elements of the marketing mix","Explain the purpose of a marketing budget","Explain how to measure marketing results"],
-"jq":["What if the sports complex is slower than expected the first month?","How should the truck and the store support each other?"],
-"jqa":["Adjust quickly: add catering or delivery to the complex, push the loyalty app, and shift budget to the best-performing channel.","The truck promotes the store at events (coupons, punch cards) and the store promotes truck events."],
-"sample":"Target sports families and coaches first, partner with the complex on tournament-day bundles, use a loyalty app and opening-week events, and track daily counts weekly.",
-"look":["Defines a marketing strategy as target market plus marketing mix; connects to the storefront; above and beyond: phases for months 1–3.","Defines segmentation; explains choosing sports families, coaches and staff; above and beyond: second target of nearby workers.","Describes product, price, place and promotion choices; connects to a grab-and-go menu; above and beyond: tournament bundles.","Explains planning and controlling spending; splits the $8,000; above and beyond: a reserve to shift to what works.","Explains goals, tracking and adjusting; connects to 150 a day; above and beyond: weekly dashboard of counts and app sign-ups."]},
-
-{"id":"FTDM-1","ev":"FTDM","n":1,"area":"Economics","title":"Rates, risk and a growing business",
-"company":"MAPLE RIDGE FINANCIAL PARTNERS","you":"financial advisors","judge":"a client who owns a home-remodeling company","where":"a client meeting at MAPLE RIDGE FINANCIAL PARTNERS",
-"situation":["MAPLE RIDGE FINANCIAL PARTNERS advises families and small-business owners. Your client owns a home-remodeling company with 14 employees. The company has a business line of credit with a variable interest rate and about $80,000 in extra cash.","The client has read that the central bank may raise interest rates again to slow inflation. Remodeling jobs are down slightly because homeowners are delaying large projects, and material prices remain high. The client is deciding whether to use the extra cash to pay down the line of credit, invest it, or hold it.","The client has asked your team to explain what is happening in the economy and recommend what to do with the $80,000."],
-"ask":"Explain the economic conditions affecting the client and recommend what to do with the $80,000.",
-"discuss":["How the central bank and interest rates affect the client","Where the economy may be in the business cycle","How inflation affects the client’s costs and customers","Options for the $80,000 and the recommendation"],
-"open":"The client will greet your team and ask for your advice. The client will end the role-play by thanking your team.",
-"pis":["Explain the role of the central bank","Explain how interest rates affect borrowers and savers","Describe the phases of the business cycle","Explain the effects of inflation","Explain how economic indicators guide decisions"],
-"jq":["What if rates go down next year instead of up?","Which number should I watch each month to know what to do next?"],
-"jqa":["Paying down debt is still a sure return; the client can draw on the line again if rates fall and projects pick up.","One or two indicators tied to the business, such as interest rate announcements and local housing starts or remodeling permits."],
-"sample":"Use part of the cash to pay down the variable-rate line, keep a reserve for slow months, and invest a small portion only after the reserve is in place; review quarterly.",
-"look":["Explains that the central bank sets policy rates to manage inflation and employment; connects to rate news; above and beyond: why it acts.","Explains that higher rates raise borrowing costs and reward savers; connects to the variable line; above and beyond: payment estimate.","Describes expansion, peak, contraction and trough; connects to delayed projects; above and beyond: signs of each phase.","Defines inflation; explains effects on costs and customer budgets; above and beyond: price clauses in contracts.","Names indicators such as inflation, unemployment and housing starts; explains how they guide timing; above and beyond: a short watch list."]},
-
-{"id":"HTDM-1","ev":"HTDM","n":1,"area":"Economics","title":"A big hotel moves in next door",
-"company":"SUNSET HARBOR INN","you":"hospitality consultants","judge":"the owner of SUNSET HARBOR INN","where":"a meeting in the inn’s lobby",
-"situation":["SUNSET HARBOR INN is a 40-room boutique inn on the water in a busy Lake Huron port town. It is known for local character, a free breakfast and staff who know guests by name. Summer weekends sell out; winter weekdays are often under 30 percent full.","A national chain is building a 200-room hotel with an indoor water park two miles away, opening next spring. Its rooms will start about $20 below the inn’s average rate. Meanwhile, travelers are watching budgets because gas and food prices are high.","The owner is considering cutting room rates to compete and has asked your team for advice."],
-"ask":"Recommend how the inn should respond to the new competition and the economy, including whether to change its rates.",
-"discuss":["How the new hotel changes supply and demand in the town","Whether and how to change rates","How economic conditions affect the inn’s guests","How to compete without simply cutting price"],
-"open":"The owner will greet your team and ask for your recommendations. The owner will end the role-play by thanking your team.",
-"pis":["Explain the principles of supply and demand","Describe types of competition","Explain how consumer income affects travel spending","Explain the concept of opportunity cost","Explain how the business cycle affects the hospitality industry"],
-"jq":["If I don’t lower my rates, won’t I lose guests to the new hotel?","How should winter pricing be different from summer pricing?"],
-"jqa":["Some guests will switch, but the inn serves a different guest; compete on experience and value, and use targeted offers instead of across-the-board cuts.","Flexible rates by demand: packages and midweek deals in winter, firm rates on sold-out summer weekends."],
-"sample":"Hold summer rates, use demand-based winter packages, and differentiate on local experience (adults-focused stays, local partners, breakfast) rather than matching the chain on price.",
-"look":["Defines supply and demand; explains that 200 new rooms raise supply; connects to rates; above and beyond: forecasts by season.","Describes monopolistic and direct competition; explains differentiation; connects to boutique versus chain; above and beyond: competitor comparison.","Explains that lower real income cuts discretionary travel; connects to gas and food prices; above and beyond: value packages.","Defines opportunity cost; explains what a rate cut gives up; above and beyond: compares a cut with spending on experiences.","Describes the cycle; explains travel as sensitive to slowdowns; above and beyond: a plan for a slow year."]},
-
-{"id":"MTDM-1","ev":"MTDM","n":1,"area":"Marketing","title":"Taking the trail brand into winter",
-"company":"TRAILMARK OUTFITTERS","you":"marketing managers","judge":"the chief executive officer","where":"a meeting at TRAILMARK OUTFITTERS’ headquarters",
-"situation":["TRAILMARK OUTFITTERS makes hiking boots, backpacks and rain jackets sold online and through outdoor stores. Customers rate the products highly, but most buyers are over 35 and sales have been flat for two years.","The company is launching its first winter line: insulated jackets, base layers and snow boots designed for skiing, snowboarding and winter hiking. Research shows that customers ages 16 to 28 care about value, durability and brands they see their friends and favorite creators using.","The chief executive officer has asked your team to explain how marketing can make the winter line a success and bring younger customers to the brand."],
-"ask":"Recommend how TRAILMARK should market its new winter line to reach younger customers without losing current ones.",
-"discuss":["Why marketing matters to this launch","Which marketing functions the launch needs","How to understand and reach younger customers","How to keep the brand consistent for current customers"],
-"open":"The chief executive officer will greet your team and ask for your recommendations. The chief executive officer will end the role-play by thanking your team.",
-"pis":["Explain the marketing concept","Describe the functions of marketing","Explain the role of marketing in building a brand","Explain the importance of understanding customer needs","Explain how marketing creates value for customers"],
-"jq":["Won’t marketing to younger people turn off our loyal older customers?","How will you know within the first season whether the launch worked?"],
-"jqa":["Not if the core promise (durable, trail-tested gear) stays the same; the message and channels change, not the brand.","Sales by age group, new-customer share, reviews and returns compared with launch goals."],
-"sample":"Keep the ‘trail-tested’ brand promise, add a winter story led by young athletes and creators, test pricing and bundles with the target age group, and measure new-customer sales.",
-"look":["Defines the marketing concept as meeting customer needs at a profit; connects to younger customers; above and beyond: customer research before launch.","Describes channel management, pricing, product, promotion, information management and selling; connects each to the launch; above and beyond: a function-by-function plan.","Explains that marketing shapes how customers see the brand; connects to flat sales; above and beyond: brand promise stays consistent.","Explains that research reveals needs and wants; connects to value and durability; above and beyond: a test group of young customers.","Explains form, time, place and possession value; connects to the winter line; above and beyond: rental or trade-in program."]},
-
-{"id":"STDM-1","ev":"STDM","n":1,"area":"Market Planning","title":"Bringing families back to the rink",
-"company":"LAKESHORE LIGHTNING","you":"members of the marketing staff","judge":"the team president of the LAKESHORE LIGHTNING","where":"a meeting at the team’s arena office",
-"situation":["The LAKESHORE LIGHTNING is a minor-league hockey team. The team just finished a $4 million arena renovation that added a family zone, better concessions and a new video board.","Attendance has not followed. Average crowds are 2,300 in a 4,800-seat arena, and season-ticket sales to families fell 18 percent. Surveys show families think games are too expensive for a weeknight and don’t know about the new family zone. Weekend games draw better, but mostly adult groups.","The team president has asked your team to create a marketing plan to bring families back for the second half of the season, which has 16 home games left."],
-"ask":"Create a marketing plan to increase family attendance over the 16 remaining home games.",
-"discuss":["Which family segments to target","Ticket and package ideas","How to use the renovated arena in the plan","A budget of $60,000 and how to measure results"],
-"open":"The team president will greet your team and ask to hear your marketing plan. The team president will end the role-play by thanking your team.",
-"pis":["Explain the concept of marketing strategies","Explain the nature of target marketing","Explain the components of a marketing plan","Explain how to set measurable marketing goals","Explain the importance of a marketing budget"],
-"jq":["How would you price a family package without hurting regular ticket sales?","Which one number should I check after each game?"],
-"jqa":["Bundle tickets with food and family-zone access on selected games so the value is clear and regular prices stay the same.","Family tickets sold (or family package redemptions) per game against the goal."],
-"sample":"Target youth hockey families and schools with weeknight ‘Family Four Packs,’ use the renovated family zone as the centerpiece, and track family attendance game by game.",
-"look":["Defines strategy as target market plus mix; connects to families; above and beyond: different plans for weeknights and weekends.","Explains segmentation by age, interest and location; connects to youth hockey families; above and beyond: school partnerships.","Describes situation analysis, objectives, strategies, budget and evaluation; above and beyond: one-page plan.","Explains SMART goals; sets a family attendance target; above and beyond: game-by-game tracking.","Explains planning and controlling spending; splits the $60,000; above and beyond: reserve for the best channel."]},
-
-{"id":"TTDM-1","ev":"TTDM","n":1,"area":"Promotion","title":"Winter in the Thumb",
-"company":"THUMB COAST VISITORS BUREAU","you":"tourism marketing specialists","judge":"the executive director","where":"a meeting at the visitors bureau",
-"situation":["THUMB COAST VISITORS BUREAU promotes travel to a string of small towns along Michigan’s Thumb. Summer brings beachgoers and boaters, but winter visits fall by more than 70 percent and many shops close.","This winter the region has two new reasons to visit: a three-day ice-fishing and lantern festival in February and a newly certified dark-sky park for stargazing. Local hotels and restaurants have agreed to offer winter specials if visitors come.","The executive director has a $40,000 promotion budget and has asked your team to plan a winter promotional campaign aimed at travelers within a three-hour drive."],
-"ask":"Plan a winter promotional campaign that brings visitors to the Thumb this winter.",
-"discuss":["The campaign’s target travelers and message","Which promotional tools to use and why","How to spend the $40,000","How to measure the campaign’s results"],
-"open":"The executive director will greet your team and ask to hear your campaign. The executive director will end the role-play by thanking your team.",
-"pis":["Explain the role of promotion in marketing","Describe the elements of the promotional mix","Explain the use of social media in promotion","Describe the elements of an effective advertisement","Explain the role of publicity and public relations"],
-"jq":["Why should someone drive three hours to the Thumb in February?","How will local businesses know the campaign is working?"],
-"jqa":["A clear message: a unique winter experience (dark skies, lantern festival) they can’t get closer to home, packaged with lodging deals.","Shared tracking: package bookings, festival attendance, promo codes and hotel occupancy compared with last winter."],
-"sample":"A ‘Dark Skies & Bright Lanterns’ campaign: short-form video and creator trips, digital ads to metro Detroit and Lansing, press stories, and bookable winter packages with a promo code.",
-"look":["Defines promotion as communication to inform, persuade and remind; connects to low winter awareness; above and beyond: campaign goal.","Describes advertising, sales promotion, personal selling and publicity; chooses a mix; above and beyond: mix tied to the budget.","Explains reach, sharing and targeting; connects to dark-sky photos; above and beyond: creator visits.","Describes headline, visual, copy and call to action; gives a sample ad; above and beyond: promo code to track.","Explains earned media and relationships; connects to festival and dark-sky story; above and beyond: press trip."]},
-
-{"id":"AAM-1","ev":"AAM","n":1,"area":"Product/Service Management","scenario":1,"title":"Hoodies that come back",
-"company":"KNOT & NEEDLE","you":"the assistant product manager","judge":"the owner","where":"the owner’s office at KNOT & NEEDLE",
-"situation":["KNOT & NEEDLE is a regional apparel boutique with four stores and an online shop. Its private-label hoodie line is its best seller, but 14 percent of online hoodie orders are returned, mostly for fit and for fabric that pills after a few washes.","Customer comments also show strong interest in recycled or organic fabrics and in custom designs for schools, teams and clubs. The owner wants to grow the hoodie line next year but is unsure whether to fix the current product first, add sustainable fabrics, add custom orders, or all three.","The owner has asked you, the assistant product manager, for a recommendation."],
-"ask":"Recommend how KNOT & NEEDLE should improve and expand its hoodie line next year.",
-"open":"The owner will greet you and ask for your recommendation. The owner will end the role-play by thanking you.",
-"pis":["Explain the nature of product planning","Describe factors used to make product-mix decisions","Explain the concept of the product life cycle","Explain the importance of product quality","Explain the role of branding in product decisions"],
-"jq":["Which should we do first: fix quality or add new products?","How would custom school orders change our brand?"],
-"jqa":["Fix fit and fabric first, because returns cost money and hurt reviews; expand once the core product is right.","They can strengthen the brand if quality and the label stay consistent; set minimums and a design review."],
-"sample":"Fix fit and fabric first, add one recycled-fabric style as a test, then launch custom school and club orders with minimums, keeping the KNOT & NEEDLE label on all of it.",
-"look":["Defines product planning; explains deciding what to make, keep or drop; connects to the hoodie line; above and beyond: a timeline.","Describes customer demand, cost, competition and fit with the brand; applies to three options; above and beyond: a simple scoring grid.","Describes introduction, growth, maturity and decline; places the hoodie in growth or maturity; above and beyond: how to extend it.","Explains that quality drives returns, reviews and repeat sales; connects to 14 percent returns; above and beyond: wash testing.","Explains brand identity and private label; connects to custom orders; above and beyond: co-branded labels."]},
-
-{"id":"ASM-1","ev":"ASM","n":1,"area":"Economics","scenario":1,"title":"Plugging into electric repairs",
-"company":"ROUTE 29 AUTO CARE","you":"the service manager","judge":"the owner","where":"the owner’s office at the shop",
-"situation":["ROUTE 29 AUTO CARE is an independent repair shop with six service bays. Most of its work is oil changes, brakes and engine repair on gas-powered cars.","Electric and hybrid vehicles are a growing share of cars in the area, and they need fewer oil changes and engine repairs. At the same time, parts prices have risen and some customers are delaying repairs to save money. The shop’s revenue is flat.","A supplier has offered a training-and-equipment package for $60,000 that would let the shop service electric vehicles. The owner has asked you, the service manager, whether the shop should invest now or wait."],
-"ask":"Explain the economic factors affecting the shop and recommend whether to invest in electric-vehicle service now.",
-"open":"The owner will greet you and ask for your recommendation. The owner will end the role-play by thanking you.",
-"pis":["Explain the principles of supply and demand","Explain the concept of opportunity cost","Explain the impact of inflation on business","Explain the impact of technology on the economy","Explain how businesses use economic indicators"],
-"jq":["What if electric vehicles grow slower here than everyone says?","How would you tell customers about the new service?"],
-"jqa":["Phase the investment (training first, equipment second) and track local registrations before the larger spend.","Tell current customers first (email, service reminders, a sign in the bays), then local advertising."],
-"sample":"Phase in: train two technicians now, add equipment when local electric-vehicle registrations reach a set level, and protect gas-car revenue with maintenance plans.",
-"look":["Defines supply and demand; explains changing demand for engine repairs; above and beyond: forecasts.","Defines opportunity cost; compares $60,000 on EV service with other uses; above and beyond: payback period.","Explains rising costs and delayed repairs; connects to flat revenue; above and beyond: maintenance plans.","Explains how new technology shifts industries and jobs; connects to EVs; above and beyond: technician career path.","Names indicators such as vehicle registrations, fuel prices and consumer confidence; above and beyond: a watch list."]},
-
-{"id":"BFS-1","ev":"BFS","n":1,"area":"Risk Management","scenario":1,"title":"Safer mobile deposits",
-"company":"PINE HOLLOW COMMUNITY BANK","you":"the assistant branch manager","judge":"the branch manager","where":"the branch manager’s office",
-"situation":["PINE HOLLOW COMMUNITY BANK is launching mobile check deposit for its teen and young-adult checking accounts next month. The feature is popular in surveys and should help the bank compete with online banks.","Banks in the region have reported a rise in check fraud, including scams in which young people are asked to deposit a check for a stranger and send money back before the check bounces. The bank’s compliance officer is concerned about losses and about harm to young customers.","The branch manager has asked you, the assistant branch manager, to recommend how the bank can manage the risks of the launch."],
-"ask":"Recommend how the bank should manage the risks of launching mobile deposit for young customers.",
-"open":"The branch manager will greet you and ask for your recommendation. The branch manager will end the role-play by thanking you.",
-"pis":["Explain the nature of risk management","Describe types of business risk","Explain ways businesses control risk","Describe ways to protect customer information","Explain the purpose of internal controls"],
-"jq":["Should we just delay the launch until fraud goes down?","How would you explain deposit holds to an upset teen customer?"],
-"jqa":["Delay avoids the risk but gives up the benefit; launch with controls (limits, holds, education) and review after 60 days.","Explain that the hold protects them from a check that might bounce, give the release date, and offer help if it is urgent."],
-"sample":"Launch with daily deposit limits and holds for new accounts, scam-awareness alerts in the app, staff training, and a 60-day review of fraud losses.",
-"look":["Defines risk management; explains identifying and reducing losses; connects to the launch; above and beyond: a risk register.","Describes human, economic and natural risks; names fraud and reputation risk; above and beyond: rates likelihood and impact.","Explains avoid, reduce, transfer and accept; applies limits and holds; above and beyond: insurance coverage.","Describes authentication, alerts and education; connects to scams; above and beyond: in-app scam warning.","Explains checks and approvals that prevent error and fraud; connects to deposit review; above and beyond: monthly report."]},
-
-{"id":"BSM-1","ev":"BSM","n":1,"area":"Marketing-Information Management","scenario":1,"title":"Why do customers leave after one clean?",
-"company":"SPARKLE & SHINE PRO CLEANING","you":"the marketing coordinator","judge":"the owner","where":"the owner’s office",
-"situation":["SPARKLE & SHINE PRO CLEANING provides home cleaning in three suburbs. New customers book easily through an online form, often with a first-clean discount.","The owner has noticed a problem: about 40 percent of new customers never book a second cleaning. The owner has guesses (price, scheduling, quality, the discount attracting bargain hunters) but no real information, and the company has never surveyed customers.","The owner has asked you, the marketing coordinator, to design a way to find out why customers don’t return and to explain how the company would use what it learns."],
-"ask":"Design a plan to gather and use information about why first-time customers don’t book again.",
-"open":"The owner will greet you and ask for your plan. The owner will end the role-play by thanking you.",
-"pis":["Explain the nature of marketing research","Describe methods of collecting primary data","Explain the difference between primary and secondary data","Describe ways to avoid bias in research","Explain how businesses use customer data to make decisions"],
-"jq":["Why can’t we just ask our cleaners what went wrong?","How soon after a cleaning should we ask for feedback?"],
-"jqa":["Cleaners help, but they see only part of it and may be biased; customers’ own answers are needed.","Within 24 to 48 hours, while the visit is fresh, with a short survey and a follow-up call for those who don’t rebook."],
-"sample":"Send a five-question survey 24 hours after every first clean, call a sample of customers who don’t rebook, compare results with booking data, and change one thing at a time.",
-"look":["Defines marketing research; explains its purpose; connects to the 40 percent; above and beyond: research question.","Describes surveys, interviews and observation; chooses a survey and calls; above and beyond: sample questions.","Defines both; gives examples (customer survey versus industry reports); above and beyond: uses both.","Explains neutral wording and representative samples; above and beyond: someone other than the cleaner asks.","Explains turning data into action; connects to scheduling or pricing changes; above and beyond: tracks rebooking rate."]},
-
-{"id":"ENT-1","ev":"ENT","n":1,"area":"Promotion","scenario":1,"title":"Microgreens at the door",
-"company":"GREEN THUMB MICROGREENS","you":"a marketing consultant","judge":"the founder","where":"the founder’s greenhouse office",
-"situation":["GREEN THUMB MICROGREENS grows microgreens in a small greenhouse and sells them to eight local restaurants and at two farmers markets. Restaurant chefs love the product, and market shoppers often ask whether they can buy it during the week.","The founder is launching a weekly home-delivery subscription: a box of three varieties for $15 a week, delivered within 15 miles. The goal is 100 subscribers in the first three months. The founder has $3,000 to spend on promotion and very little time.","The founder has asked you, a marketing consultant, to recommend how to promote the new subscription."],
-"ask":"Recommend a promotional plan to reach 100 subscribers in three months with a $3,000 budget.",
-"open":"The founder will greet you and ask to hear your plan. The founder will end the role-play by thanking you.",
-"pis":["Explain the role of promotion in a new business","Describe the elements of the promotional mix","Explain the use of social media to promote a small business","Explain the importance of a consistent brand message","Explain how to evaluate whether promotion is working"],
-"jq":["Should I give away free boxes to get started?","Which part of the plan would you cut if the budget drops to $1,500?"],
-"jqa":["A limited number of free trial boxes to likely buyers (market regulars) can work if each has a sign-up code.","Keep low-cost, high-return items (market sign-ups, referrals, social media) and cut paid ads first."],
-"sample":"Turn farmers market shoppers into subscribers with sign-up cards and samples, partner with restaurant chefs for social content, add a refer-a-friend credit, and track sign-ups by source.",
-"look":["Defines promotion; explains building awareness for a new product; connects to the subscription; above and beyond: launch goal.","Describes advertising, sales promotion, personal selling and publicity; picks a mix; above and beyond: budget by element.","Explains low-cost reach and sharing; connects to chefs and recipes; above and beyond: posting schedule.","Explains that one clear message builds recognition; offers a sample tagline; above and beyond: same look on box and posts.","Explains tracking sign-ups by source and cost per subscriber; above and beyond: weekly review."]},
-
-{"id":"FMS-1","ev":"FMS","n":1,"area":"Economics","scenario":1,"title":"The discount grocer down the road",
-"company":"FAMILY FARE MARKET","you":"the store manager","judge":"the owner","where":"the owner’s office",
-"situation":["FAMILY FARE MARKET is an independent grocery store known for its meat counter, bakery and friendly service. It has served its town for 30 years.","In the past six months, egg and beef prices have swung sharply, and a national discount grocer opened two miles away. Store data shows customers buying more store-brand items, fewer premium cuts, and making smaller trips. Sales are down 6 percent.","The owner is worried and has asked you, the store manager, to explain what is happening and recommend how the store should respond."],
-"ask":"Explain the economic forces affecting the store and recommend how it should respond.",
-"open":"The owner will greet you and ask what you think is going on. The owner will end the role-play by thanking you.",
-"pis":["Explain the principles of supply and demand","Explain how inflation affects consumer buying","Describe types of competition","Explain how consumers respond to price changes","Explain the role of the consumer in a market economy"],
-"jq":["Should we try to match the discount grocer’s prices?","What should we do the next time egg prices jump?"],
-"jqa":["Match on a few key everyday items that customers compare, and compete on service, quality and the meat counter for the rest.","Explain the reason to customers, offer substitutes, and adjust orders to avoid waste."],
-"sample":"Match prices on a short list of everyday items, expand the store brand, promote value meals from the meat counter and bakery, and use service as the difference.",
-"look":["Defines supply and demand; explains egg and beef swings; above and beyond: how supply shocks move price.","Defines inflation; explains trading down; connects to store brands; above and beyond: value messaging.","Describes direct and indirect competition; connects to the discount grocer; above and beyond: comparison of strengths.","Explains price sensitivity and substitutes; connects to smaller trips; above and beyond: key-item list.","Explains that consumer choices decide what businesses sell; above and beyond: customer feedback program."]},
-
-{"id":"HRM-1","ev":"HRM","n":1,"area":"Human Resource Management","scenario":1,"title":"The 90-day exit door",
-"company":"NORTHSHORE LOGISTICS","you":"the human resources manager","judge":"the vice president of operations","where":"the vice president’s office",
-"situation":["NORTHSHORE LOGISTICS runs a large warehouse that stores and ships products for online retailers. It employs 220 warehouse associates on three shifts.","Turnover is a serious problem: 45 percent of new associates leave within their first 90 days. Exit comments mention a confusing first day, little training before working on the floor, and supervisors who are too busy to help. Each replacement costs the company about $4,000 to recruit and train. The busy holiday season begins in six weeks.","The vice president of operations has asked you, the human resources manager, to recommend a plan to keep new associates."],
-"ask":"Recommend a plan to reduce turnover among new warehouse associates before the holiday season.",
-"open":"The vice president will greet you and ask for your plan. The vice president will end the role-play by thanking you.",
-"pis":["Explain the nature of human resource management","Explain the importance of employee orientation","Describe strategies to retain employees","Explain the role of training and development","Explain the purpose of performance feedback"],
-"jq":["We are hiring 60 people for the holidays. How do we fit all this in six weeks?","How will we know the plan is working?"],
-"jqa":["Start with the first day and first week (the biggest drop-off) and a peer trainer program; add the rest after peak.","Track 30-, 60- and 90-day retention, early exit reasons and cost per hire against the current 45 percent."],
-"sample":"A structured first week (orientation, shadowing, a peer trainer), a 30-day check-in, and simple feedback from supervisors, with retention tracked at 30, 60 and 90 days.",
-"look":["Defines HRM as managing people from hiring to exit; connects to turnover; above and beyond: cost of turnover.","Explains orientation’s purpose; connects to the confusing first day; above and beyond: first-day checklist.","Describes recognition, pay, schedules and belonging; above and beyond: 90-day bonus or milestone.","Explains training before floor work; above and beyond: peer trainers with a stipend.","Explains regular feedback; connects to busy supervisors; above and beyond: short weekly check-ins."]},
-
-{"id":"SEM-1","ev":"SEM","n":1,"area":"Market Planning","scenario":1,"title":"A fall season of comedy",
-"company":"DOWNRIVER AMPHITHEATER","you":"the marketing manager","judge":"the general manager","where":"the general manager’s office",
-"situation":["DOWNRIVER AMPHITHEATER is a 3,000-seat outdoor venue that hosts summer concerts. Its audience is mostly adults ages 30 to 55 who come for classic rock and country shows.","To use the venue in September and October, the general manager has booked an eight-night fall comedy series with heated seating sections and food trucks. Comedy fans in the region skew younger, and many have never heard of the venue. The goal is to average 1,800 tickets per show.","The general manager has asked you, the marketing manager, to build a marketing plan for the fall series."],
-"ask":"Create a marketing plan to average 1,800 tickets per show for the eight-night fall comedy series.",
-"open":"The general manager will greet you and ask to hear your plan. The general manager will end the role-play by thanking you.",
-"pis":["Explain the concept of marketing strategies","Explain the nature of target marketing","Explain the components of a marketing plan","Explain the importance of setting marketing objectives","Explain how to budget for marketing activities"],
-"jq":["How will we reach comedy fans who have never heard of us?","What would you do if the first two shows sell under 1,000 tickets?"],
-"jqa":["Go where they are: comedy podcasts and creators, short-form video, and partners such as local colleges and breweries.","Review sales by channel, shift spending to what works, add a two-show discount or group offer."],
-"sample":"Target younger comedy fans with creator and podcast promotion, a season pass and group packages, and a cozy fall-night experience, tracking sales by channel each week.",
-"look":["Defines strategy; connects to a new audience; above and beyond: phases before and during the series.","Explains segmentation; picks comedy fans 21 to 35; above and beyond: second segment of current concert fans.","Describes analysis, objectives, strategy, budget and evaluation; above and beyond: one-page plan.","Explains SMART objectives; uses 1,800 per show; above and beyond: weekly sales goals.","Explains budgeting methods; allocates by channel; above and beyond: reserve for best performers."]}
-]}
+ "events": [
+  {
+   "ev": "PBM",
+   "name": "Principles of Business Management and Administration",
+   "cl": "bma",
+   "type": "principles",
+   "areas": [
+    "Professional Development"
+   ]
+  },
+  {
+   "ev": "PEN",
+   "name": "Principles of Entrepreneurship",
+   "cl": "entrepreneurship",
+   "type": "principles",
+   "areas": [
+    "Financial Analysis"
+   ]
+  },
+  {
+   "ev": "PFN",
+   "name": "Principles of Finance",
+   "cl": "finance",
+   "type": "principles",
+   "areas": [
+    "Professional Development"
+   ]
+  },
+  {
+   "ev": "PHT",
+   "name": "Principles of Hospitality and Tourism",
+   "cl": "hospitality",
+   "type": "principles",
+   "areas": [
+    "Communication Skills"
+   ]
+  },
+  {
+   "ev": "PMK",
+   "name": "Principles of Marketing",
+   "cl": "marketing",
+   "type": "principles",
+   "areas": [
+    "Customer Relations"
+   ]
+  },
+  {
+   "ev": "PFL",
+   "name": "Personal Financial Literacy",
+   "cl": "pfl",
+   "type": "pfl",
+   "areas": [
+    "Managing Risk"
+   ]
+  },
+  {
+   "ev": "BLTDM",
+   "name": "Business Law and Ethics Team Decision Making",
+   "cl": "bma",
+   "type": "tdm",
+   "areas": [
+    "Operations"
+   ]
+  },
+  {
+   "ev": "BTDM",
+   "name": "Buying and Merchandising Team Decision Making",
+   "cl": "marketing",
+   "type": "tdm",
+   "areas": [
+    "Economics"
+   ]
+  },
+  {
+   "ev": "ETDM",
+   "name": "Entrepreneurship Team Decision Making",
+   "cl": "entrepreneurship",
+   "type": "tdm",
+   "areas": [
+    "Market Planning"
+   ]
+  },
+  {
+   "ev": "FTDM",
+   "name": "Financial Services Team Decision Making",
+   "cl": "finance",
+   "type": "tdm",
+   "areas": [
+    "Economics"
+   ]
+  },
+  {
+   "ev": "HTDM",
+   "name": "Hospitality Services Team Decision Making",
+   "cl": "hospitality",
+   "type": "tdm",
+   "areas": [
+    "Economics"
+   ]
+  },
+  {
+   "ev": "MTDM",
+   "name": "Marketing Management Team Decision Making",
+   "cl": "marketing",
+   "type": "tdm",
+   "areas": [
+    "Marketing"
+   ]
+  },
+  {
+   "ev": "STDM",
+   "name": "Sports and Entertainment Marketing Team Decision Making",
+   "cl": "marketing",
+   "type": "tdm",
+   "areas": [
+    "Market Planning"
+   ]
+  },
+  {
+   "ev": "TTDM",
+   "name": "Travel and Tourism Team Decision Making",
+   "cl": "hospitality",
+   "type": "tdm",
+   "areas": [
+    "Promotion"
+   ]
+  },
+  {
+   "ev": "AAM",
+   "name": "Apparel and Accessories Marketing Series",
+   "cl": "marketing",
+   "type": "series",
+   "areas": [
+    "Product/Service Management",
+    "Customer Relations"
+   ]
+  },
+  {
+   "ev": "ASM",
+   "name": "Automotive Services Marketing Series",
+   "cl": "marketing",
+   "type": "series",
+   "areas": [
+    "Economics",
+    "Customer Relations"
+   ]
+  },
+  {
+   "ev": "BFS",
+   "name": "Business Finance Series",
+   "cl": "finance",
+   "type": "series",
+   "areas": [
+    "Risk Management",
+    "Professional Development"
+   ]
+  },
+  {
+   "ev": "BSM",
+   "name": "Business Services Marketing Series",
+   "cl": "marketing",
+   "type": "series",
+   "areas": [
+    "Marketing-Information Management",
+    "Operations"
+   ]
+  },
+  {
+   "ev": "ENT",
+   "name": "Entrepreneurship Series",
+   "cl": "entrepreneurship",
+   "type": "series",
+   "areas": [
+    "Promotion",
+    "Entrepreneurship"
+   ]
+  },
+  {
+   "ev": "FMS",
+   "name": "Food Marketing Series",
+   "cl": "marketing",
+   "type": "series",
+   "areas": [
+    "Economics",
+    "Promotion"
+   ]
+  },
+  {
+   "ev": "HRM",
+   "name": "Human Resources Management Series",
+   "cl": "bma",
+   "type": "series",
+   "areas": [
+    "Human Resource Management",
+    "Emotional Intelligence"
+   ]
+  },
+  {
+   "ev": "MCS",
+   "name": "Marketing Communications Series",
+   "cl": "marketing",
+   "type": "series",
+   "areas": [
+    "Promotion"
+   ]
+  },
+  {
+   "ev": "SEM",
+   "name": "Sports and Entertainment Marketing Series",
+   "cl": "marketing",
+   "type": "series",
+   "areas": [
+    "Market Planning",
+    "Promotion"
+   ]
+  }
+ ],
+ "cases": [
+  {
+   "id": "PBM-1",
+   "ev": "PBM",
+   "n": 1,
+   "area": "Professional Development",
+   "title": "The summer intern playbook",
+   "company": "LAKESHORE OFFICE SUPPLY",
+   "you": "the new intern coordinator",
+   "judge": "the operations manager",
+   "where": "the operations manager’s office",
+   "situation": [
+    "LAKESHORE OFFICE SUPPLY is a family-owned business that sells office furniture, paper and printing services to schools and small businesses across southeast Michigan. Every summer the company hires six high school interns to help in the warehouse, the print shop and the front office.",
+    "Last summer did not go well. Two interns regularly arrived late, several missed deadlines on print orders, and one left without notice in the third week. Supervisors said the interns were capable but did not seem to know what a professional workplace expected of them.",
+    "The operations manager has asked you, the new intern coordinator, to plan the interns’ first week so they start with strong professional habits. The plan must fit inside the interns’ normal 25-hour work week and cannot add cost beyond lunch on the first day."
+   ],
+   "ask": "Present a first-week plan that builds the interns’ professional habits from day one.",
+   "open": "The operations manager will greet you, thank you for coming, and ask to hear your plan for the interns’ first week. The operations manager will end the role-play by thanking you for your work.",
+   "pis": [
+    "Explain why a positive attitude matters at work",
+    "Demonstrate how to set personal goals",
+    "Explain the need for ongoing learning on the job",
+    "Describe ways to manage time at work"
+   ],
+   "jq": [
+    "How will we know by the end of the summer whether the plan worked?",
+    "What should a supervisor do if an intern is still arriving late in week two?"
+   ],
+   "jqa": [
+    "Names two or three measures (on-time rate, deadlines met, supervisor ratings) checked at week 1, week 4 and the end.",
+    "A private conversation first, restate the expectation, connect it to the intern’s own goal, then a clear next step."
+   ],
+   "sample": "A first-week ‘Pro Week’: day-one expectations and a written goal for each intern, a weekly planner, a supervisor buddy, and a Friday check-in that sets week-two goals.",
+   "look": [
+    "Defines attitude as the outlook a worker brings; explains that it shows in punctuality and follow-through; connects to last summer’s late arrivals; above and beyond: models it through supervisors.",
+    "Defines a SMART goal; shows how each intern writes one on day one; connects goals to deadlines in the print shop; above and beyond: weekly goal check-ins.",
+    "Explains that skills grow through feedback and training; connects to short daily skill sessions in each department; above and beyond: interns teach one skill to the group by Friday.",
+    "Describes planners, priority lists and breaking work into steps; connects to missed print deadlines; above and beyond: a shared deadline board in each department."
+   ]
+  },
+  {
+   "id": "PBM-2",
+   "ev": "PBM",
+   "n": 2,
+   "area": "Professional Development",
+   "title": "Northwood DECA Day: A first-year growth plan",
+   "company": "LAKESHORE LOGISTICS GROUP",
+   "you": "the assistant to the operations manager",
+   "judge": "the operations manager",
+   "where": "the operations manager's office at the Lakeshore distribution center",
+   "situation": [
+    "LAKESHORE LOGISTICS GROUP is a regional freight and warehousing company with three distribution centers in Michigan and Ohio. Each year it hires about 40 entry-level warehouse coordinators, most of them recent high school graduates.",
+    "Over the last two years, more than half of new coordinators have left before their ninth month. Exit interviews say the same thing: the work is fine, but new hires cannot see where the job leads, they do not know what skills would get them promoted, and nobody sits down with them to talk about their future.",
+    "The operations manager (judge) has set aside $6,000 for next year to fix this. The manager wants a simple first- year plan that every new coordinator would follow, and wants to hear it from you, since you started as a coordinator two years ago and were promoted."
+   ],
+   "ask": "Present a first-year growth plan for new warehouse coordinators that helps them set goals, understand how they can advance at Lakeshore, and see why continued learning matters.",
+   "open": "The operations manager will greet you and ask to hear your ideas. After you present and answer two questions, the operations manager will end the role-play by thanking you for your work.",
+   "pis": [
+    "Set personal goals",
+    "Explain the need for ongoing education as a worker",
+    "Explain possible advancement patterns for jobs",
+    "Demonstrate problem-solving skills"
+   ],
+   "jq": [
+    "How would we know in six months whether this plan is working?",
+    "Some supervisors say they don't have time to meet with new hires. How would you handle that?"
+   ],
+   "src": "claude-bc"
+  },
+  {
+   "id": "PEN-1",
+   "ev": "PEN",
+   "n": 1,
+   "area": "Financial Analysis",
+   "title": "Busy shop, empty register",
+   "company": "SPOKE & SPROCKET",
+   "you": "the assistant manager",
+   "judge": "the owner",
+   "where": "the back office of the shop",
+   "situation": [
+    "SPOKE & SPROCKET is a bicycle sales and repair shop in a growing lakeside town. The owner opened the shop three years ago. Sales this year are up 20 percent, and the repair calendar is booked two weeks out.",
+    "Even so, the owner says there never seems to be enough money in the business account. Customers who buy bikes on layaway pay over several months, the shop paid in advance for next spring’s inventory, and the owner keeps most receipts in a shoebox.",
+    "Now the owner wants to buy a $9,000 bike-wash and tune-up station that would let the shop finish repairs faster. The owner is unsure whether the shop can afford it, and has asked you, the assistant manager, for advice."
+   ],
+   "ask": "Explain why the shop is short on cash while sales are up, and recommend how the owner should decide on, and pay for, the new station.",
+   "open": "The owner will begin by greeting you and asking what you think is going on with the shop’s money. The owner will end the role-play by thanking you for your advice.",
+   "pis": [
+    "Explain the difference between profit and cash flow",
+    "Explain the purposes of a budget",
+    "Describe sources of financing for a small business",
+    "Explain the importance of accurate financial records"
+   ],
+   "jq": [
+    "If we do buy the station, how will we know it was worth the money?",
+    "Which records should I start keeping tomorrow morning?"
+   ],
+   "jqa": [
+    "Tracks repairs finished per week, wait time and added repair revenue against the cost; expects payback within a set number of months.",
+    "Daily sales and deposits, bills paid, layaway balances owed; kept in simple bookkeeping software rather than a shoebox."
+   ],
+   "sample": "Build a monthly cash-flow budget first, shorten layaway terms, then finance the station with a small equipment loan or lease once the budget shows the payments fit.",
+   "look": [
+    "Defines profit and cash flow; explains that layaway and prepaid inventory delay cash; connects to ‘busy but broke’; above and beyond: a 90-day cash forecast.",
+    "Defines a budget as a plan for money in and out; explains planning and control; connects to timing the purchase; above and beyond: a cash reserve target.",
+    "Describes savings, loans, equipment leasing and investors; compares cost and risk; connects to the $9,000 station; above and beyond: matches loan payments to added repair income.",
+    "Explains that records show where money goes and support loan applications; connects to the shoebox; above and beyond: monthly review with the owner."
+   ]
+  },
+  {
+   "id": "PEN-2",
+   "ev": "PEN",
+   "n": 2,
+   "area": "Financial Analysis",
+   "title": "From shoebox to bank loan",
+   "company": "BAYSIDE SCREEN PRINTING",
+   "you": "the part-time business assistant",
+   "judge": "the owner of Bayside Screen Printing",
+   "where": "the owner's work space at Bayside Screen Printing",
+   "situation": [
+    "BAYSIDE SCREEN PRINTING makes custom T-shirts and hoodies for schools, sports teams and local businesses. The owner started it in a garage two years ago, and sales have grown from $40,000 to $110,000 a year.",
+    "The owner keeps receipts in a box, uses one checking account for both personal and business money, and checks the account balance to decide whether the business is doing well. Last month a large order for a school took longer than expected, and the owner nearly could not pay a supplier on time.",
+    "Now the owner wants a $25,000 bank loan for a second printing press. The bank asked for an income statement and a balance sheet, and the owner does not have either. The owner has asked you, the part-time business assistant, what needs to change."
+   ],
+   "ask": "Explain to the owner how to get Bayside Screen Printing's finances in order so the business can make better decisions and qualify for the loan.",
+   "open": "The owner will greet you and ask to hear your ideas. After you present and answer two questions, the owner will end the role-play by thanking you for your work.",
+   "pis": [
+    "Explain the role of finance in business",
+    "Explain the purposes and importance of credit",
+    "Describe the need for financial information",
+    "Explain the concept of accounting"
+   ],
+   "src": "claude-bc",
+   "jq": [
+    "I know how much money I make. It's right there in my account. Why do I need all this paperwork?",
+    "What if the bank says no?"
+   ],
+   "jqa": [
+    "Explains that a balance mixes personal and business money and ignores bills not yet paid; the bank, taxes and good pricing decisions require real statements.",
+    "Offers options: equipment financing, a small-business microloan, leasing a press or saving, while improving records to reapply."
+   ],
+   "sample": "Open a separate business checking account and credit card, record every sale and expense in simple accounting software each week, and produce a monthly income statement, balance sheet and cash flow summary; use those statements to show the bank how the press will pay for itself and to build business credit by paying suppliers on time; set a goal to apply for the loan within 60 days.",
+   "look": [
+    "Defines finance as planning, getting and managing money; explains its role in growth decisions; connects with the $25,000 press decision.",
+    "Defines credit; explains why lenders need proof of repayment ability; connects with the loan and paying suppliers on time to build business credit.",
+    "Defines financial information; explains why an account balance is not profit; connects with the near-miss supplier payment.",
+    "Defines accounting; explains recording, classifying and summarizing transactions; connects with weekly bookkeeping and monthly statements."
+   ]
+  },
+  {
+   "id": "PFN-1",
+   "ev": "PFN",
+   "n": 1,
+   "area": "Professional Development",
+   "title": "Growing the student teller team",
+   "company": "HARBOR POINT CREDIT UNION",
+   "you": "the lead student teller at the in-school branch",
+   "judge": "the branch manager",
+   "where": "the credit union’s in-school branch after hours",
+   "situation": [
+    "HARBOR POINT CREDIT UNION opened a branch inside a local high school last year. Student tellers, hired from the junior and senior classes, help classmates open savings accounts, deposit paychecks and learn the credit union’s mobile app.",
+    "The branch is popular, but the credit union is struggling to keep student tellers past one semester. Exit surveys show that students did not feel prepared for their first shift, did not know who to ask for help, and did not see how the job connected to a career.",
+    "The branch manager has asked you, the lead student teller, to propose a plan to help new student tellers build professional skills and see a future in financial services."
+   ],
+   "ask": "Propose a plan that prepares new student tellers and keeps them on the team for the full school year.",
+   "open": "The branch manager will greet you and ask for your ideas on preparing and keeping new student tellers. The branch manager will end the role-play by thanking you.",
+   "pis": [
+    "Describe how to make a strong first impression",
+    "Explain the role of mentors in career growth",
+    "Identify career paths in financial services",
+    "Demonstrate responsible behavior at work"
+   ],
+   "jq": [
+    "How would you explain to a new teller why confidentiality matters so much here?",
+    "What would you do if a mentor and a new teller don’t get along?"
+   ],
+   "jqa": [
+    "Members trust the credit union with private information; a leak hurts the member, the branch and the teller’s own future.",
+    "Check in privately, look for the cause, and reassign the mentor if needed without blame."
+   ],
+   "sample": "A three-part plan: a first-shift checklist and dress and greeting standards, a senior-teller mentor for every new hire, and a monthly career talk with credit union staff.",
+   "look": [
+    "Defines first impression; explains greeting, eye contact, dress and preparation; connects to new tellers’ first shift; above and beyond: a practiced greeting script.",
+    "Defines a mentor; explains how mentors share know-how and confidence; connects to ‘didn’t know who to ask’; above and beyond: pairs by schedule.",
+    "Names careers such as loan officer, member service, financial advisor; connects teller skills to each; above and beyond: job-shadow day at the main branch.",
+    "Explains reliability, honesty and confidentiality; connects to cash handling and member data; above and beyond: a signed teller code of conduct."
+   ]
+  },
+  {
+   "id": "PFN-2",
+   "ev": "PFN",
+   "n": 2,
+   "area": "Professional Development",
+   "title": "Northwood DECA Day: Careers in Finance Night",
+   "company": "HARBORVIEW COMMUNITY CREDIT UNION",
+   "you": "the member services intern",
+   "judge": "the branch manager",
+   "where": "the branch manager's office",
+   "situation": [
+    "HARBORVIEW COMMUNITY CREDIT UNION serves 18,000 members in three lakeshore communities. Like many financial institutions, it struggles to find young employees: most high school students think finance means only banking tellers or Wall Street.",
+    "Next month Harborview will host a \"Careers in Finance Night\" for 60 high school juniors and their parents. The branch manager (judge) has asked you, as the credit union's high school intern, to plan the 20-minute talk at the center of the evening.",
+    "The manager wants students to leave knowing what finance jobs exist close to home, how to look for them, and why learning does not stop after they are hired."
+   ],
+   "ask": "Present the key points of the Careers in Finance Night talk and explain how the evening will help Harborview attract future employees.",
+   "open": "The branch manager will greet you and ask to hear your ideas. After you present and answer two questions, the branch manager will end the role-play by thanking you for your work.",
+   "pis": [
+    "Explain employment opportunities in business",
+    "Identify sources of career information",
+    "Utilize job-search strategies",
+    "Explain the need for ongoing education as a worker"
+   ],
+   "jq": [
+    "What would you say to a parent who thinks a finance career requires a four-year degree from the start?",
+    "How could we stay in touch with interested students after the event?"
+   ],
+   "src": "claude-bc"
+  },
+  {
+   "id": "PHT-1",
+   "ev": "PHT",
+   "n": 1,
+   "area": "Communication Skills",
+   "title": "Mixed messages at the resort",
+   "company": "CEDAR DUNES RESORT",
+   "you": "the front desk supervisor",
+   "judge": "the general manager",
+   "where": "the general manager’s office",
+   "situation": [
+    "CEDAR DUNES RESORT is a 120-room lakeside resort on Lake Huron. This summer the resort is renovating its indoor pool and one wing of guest rooms. The work will last until August.",
+    "Guest reviews have dropped. Guests say they were not told about the construction before they arrived, that pool hours changed without warning, and that different staff members gave them different answers. Front desk staff say they learn about changes at the same time guests do.",
+    "The general manager has asked you, the front desk supervisor, to recommend how the resort can communicate better with guests and with its own staff for the rest of the renovation."
+   ],
+   "ask": "Recommend a plan to improve communication with guests and staff during the renovation.",
+   "open": "The general manager will greet you and ask how the resort can fix its communication problems. The general manager will end the role-play by thanking you for your ideas.",
+   "pis": [
+    "Explain the nature of effective communication",
+    "Demonstrate active listening",
+    "Explain how to choose the right channel for a message",
+    "Write clear, brief messages"
+   ],
+   "jq": [
+    "What should a desk agent say to a guest who is angry about the noise?",
+    "How will you make sure every staff member hears about a change before guests do?"
+   ],
+   "jqa": [
+    "Listen fully, acknowledge, apologize, explain what is being done, and offer a specific fix such as a quieter room or a credit.",
+    "A daily two-minute huddle and one shared update board or group message owned by one manager."
+   ],
+   "sample": "Tell guests before arrival (email and text), post one daily update at the desk and on room TVs, and hold a short staff huddle each morning so everyone gives the same answer.",
+   "look": [
+    "Defines communication as sender, message, channel, receiver and feedback; connects to staff giving different answers; above and beyond: one ‘source of truth’.",
+    "Explains hearing versus listening; models restating and asking questions; connects to upset guests; above and beyond: training role-play for desk staff.",
+    "Explains matching channel to audience and urgency; email before arrival, text for same-day changes, signs on site; above and beyond: guest’s preferred channel at booking.",
+    "Explains plain language and short sentences; gives a sample pre-arrival message; above and beyond: a template staff can reuse."
+   ]
+  },
+  {
+   "id": "PHT-2",
+   "ev": "PHT",
+   "n": 2,
+   "area": "Communication Skills",
+   "title": "The wrong dinner",
+   "company": "THE GRAND MARINA EVENT CENTER",
+   "you": "the event coordinator",
+   "judge": "the general manager",
+   "where": "the general manager's office at the Grand Marina Event Center",
+   "situation": [
+    "THE GRAND MARINA EVENT CENTER hosts about 150 weddings, banquets and company parties a year in three ballrooms on the waterfront.",
+    "Last month a wedding went wrong. Forty guests were served the chicken dinner instead of the fish they had ordered, and the cake was delivered to the wrong ballroom. The general manager found that the sales manager had emailed the menu change to the kitchen, but the kitchen staff rarely check email. Servers heard the details in a noisy hallway before the event, and some changes were written on sticky notes.",
+    "The general manager (judge) wants a better way for the sales team, kitchen and servers to share event details, and has asked you to recommend one."
+   ],
+   "ask": "Recommend how the Grand Marina's staff should communicate event details so mistakes like last month's do not happen again.",
+   "open": "The general manager will greet you and ask to hear your ideas. After you present and answer two questions, the general manager will end the role-play by thanking you for your work.",
+   "pis": [
+    "Explain the nature of effective verbal communications",
+    "Demonstrate active listening skills",
+    "Explain the nature of staff communication",
+    "Choose and use appropriate channel for workplace communication"
+   ],
+   "src": "claude-bc",
+   "jq": [
+    "Our chef says he's too busy to read anything before an event. How do we get him on board?",
+    "How would you explain the new process to a new server on the first day?"
+   ],
+   "jqa": [
+    "Involves the chef in designing the process, keeps the order short and printed where he works, and shows what last month's mistake cost.",
+    "Gives clear, simple steps, shows an example, asks the server to repeat it back and provides a one-page checklist."
+   ],
+   "sample": "One event order for every event in a shared system, printed and posted in the kitchen 72 hours ahead; changes only through a numbered revision the chef signs off on; a 10-minute pre-shift huddle in a quiet room where servers repeat back the key details; a group text channel only for day-of urgent changes; measure event errors and client satisfaction scores.",
+   "look": [
+    "Defines effective verbal communication (clear, specific, two-way); connects with a structured pre-shift huddle.",
+    "Defines active listening; explains repeating back and asking questions; connects with servers confirming menu changes.",
+    "Defines staff communication; explains why every team needs the same information; connects with the sales-kitchen gap.",
+    "Defines communication channels; explains matching the channel to the message and the audience; connects with printed orders for the kitchen and texts for urgent changes."
+   ]
+  },
+  {
+   "id": "PMK-1",
+   "ev": "PMK",
+   "n": 1,
+   "area": "Customer Relations",
+   "title": "Keeping customers close",
+   "company": "NORTH COAST PET SUPPLY",
+   "you": "a customer service lead",
+   "judge": "the store manager",
+   "where": "the store manager’s office",
+   "situation": [
+    "NORTH COAST PET SUPPLY is a locally owned pet store that has served its community for 15 years. It sells food, toys and supplies and offers dog grooming on weekends.",
+    "This spring an online retailer began offering free two-hour delivery on pet food in the area. Store sales of food, the store’s biggest category, dropped 12 percent in three months. Long-time customers still come in for grooming but now order food online.",
+    "The store manager believes the store’s real advantage is its people and its relationships with customers. The manager has asked you, a customer service lead, for ideas to strengthen those relationships and win back food sales."
+   ],
+   "ask": "Recommend ways to strengthen customer relationships so customers choose the store over online delivery.",
+   "open": "The store manager will greet you and ask for your ideas to keep customers coming back. The store manager will end the role-play by thanking you.",
+   "pis": [
+    "Explain the nature of positive customer relations",
+    "Demonstrate a customer-service mindset",
+    "Explain how employees reinforce the company’s image",
+    "Explain how to handle a difficult customer"
+   ],
+   "jq": [
+    "What would you say to a customer who tells you the website is cheaper?",
+    "How would we know if these ideas are working?"
+   ],
+   "jqa": [
+    "Thanks them, acknowledges the price, then explains the store’s added value (advice, loyalty reward, same-day pickup or local delivery).",
+    "Tracks repeat visits, loyalty sign-ups and food sales each month against the 12 percent drop."
+   ],
+   "sample": "Launch a pet profile loyalty club that remembers each pet’s food and birthday, offer free local delivery for members, and train staff to give advice the website can’t.",
+   "look": [
+    "Defines customer relations as the bond between a business and its customers; explains trust and repeat business; connects to long-time customers; above and beyond: pet profiles.",
+    "Explains putting the customer’s needs first; gives a greeting and follow-up example; above and beyond: staff empowered to fix problems on the spot.",
+    "Explains that every employee is the brand to the customer; connects to grooming staff; above and beyond: a shared service promise.",
+    "Explains listen, apologize, solve and follow up; connects to price complaints; above and beyond: a follow-up call or note."
+   ]
+  },
+  {
+   "id": "PMK-2",
+   "ev": "PMK",
+   "n": 2,
+   "area": "Customer Relations",
+   "title": "Your best night out",
+   "company": "NORTHSTAR CINEMAS",
+   "you": "the guest services supervisor",
+   "judge": "the general manager",
+   "where": "the general manager's office at Northstar Cinemas",
+   "situation": [
+    "NORTHSTAR CINEMAS is a 10-screen movie theater with reclining seats and a full concession stand. Its slogan and brand promise is \"Your best night out.\"",
+    "Recent online reviews tell a different story: long concession lines, sticky floors, employees on their phones, and a rude answer when a guest asked for help with a broken recliner. A new theater with a restaurant and bowling is opening 10 minutes away next spring.",
+    "Most of the theater's 45 employees are part-time high school and college students. The general manager (judge) wants the staff to deliver the brand promise and to handle unhappy guests better, and has asked you for a plan."
+   ],
+   "ask": "Present a plan for how Northstar's employees can deliver the brand promise and handle unhappy guests.",
+   "open": "The general manager will greet you and ask to hear your ideas. After you present and answer two questions, the general manager will end the role-play by thanking you for your work.",
+   "pis": [
+    "Explain the nature of positive customer relations",
+    "Identify company's brand promise",
+    "Handle difficult customers",
+    "Determine ways of reinforcing the company's image through employee performance"
+   ],
+   "src": "claude-bc",
+   "jq": [
+    "If we let employees give away free things, won't people take advantage?",
+    "How do we get part-time teenage employees to care about our brand?"
+   ],
+   "jqa": [
+    "Sets limits, logs every make-good for the manager to review, and shows that keeping a guest is worth far more than $15.",
+    "Explains why it matters, recognizes good work, involves them in setting standards and has managers model it."
+   ],
+   "sample": "\"Best Night Out\" standards for every shift: greet every guest, phones away, 10-minute theater checks; train every employee in a simple five-step way to handle upset guests and let them fix problems on the spot with a free popcorn or pass up to $15, logged for the manager; recognize employees named in good reviews; use mystery shoppers; measure review ratings and complaints.",
+   "look": [
+    "Defines positive customer relations; explains why loyal guests matter with a new competitor coming; connects to the reviews.",
+    "Defines a brand promise; explains that employees must keep it; connects with \"Your best night out\" standards.",
+    "Defines a difficult customer and the steps to handle one; connects with the broken-recliner guest.",
+    "Defines how employee performance shapes image; connects with training, recognition and mystery shoppers."
+   ]
+  },
+  {
+   "id": "PFL-1",
+   "ev": "PFL",
+   "n": 1,
+   "area": "Managing Risk",
+   "title": "First apartment, first car",
+   "company": "BAYVIEW COMMUNITY BANK",
+   "you": "a peer financial coach at the bank’s financial wellness center",
+   "judge": "a 19-year-old customer",
+   "where": "a meeting room at the financial wellness center",
+   "situation": [
+    "BAYVIEW COMMUNITY BANK runs a free financial wellness center where trained peer coaches help young adults with money decisions.",
+    "Your customer is 19, works full time as an apprentice electrician earning about $2,900 a month after taxes, and just signed a lease on a first apartment. Last month the customer bought a used car with a small loan. The customer has $600 in savings.",
+    "The customer has heard that insurance is important but doesn’t know which kinds are needed, why the prices vary so much, or what would happen if something went wrong. A friend recently had a laptop and bike stolen from an apartment and had no way to replace them."
+   ],
+   "ask": "Explain the risks the customer faces and recommend a plan to protect against them.",
+   "open": "The customer will greet you, explain the situation, and ask what you recommend. The customer will end the role-play by thanking you.",
+   "pis": [
+    "Explain the purpose of insurance",
+    "Describe common types of insurance coverage",
+    "Explain how deductibles and premiums affect insurance costs",
+    "Explain the importance of an emergency fund"
+   ],
+   "jq": [
+    "Why shouldn’t I just pick the cheapest auto policy?",
+    "How much should I keep in an emergency fund, and where?"
+   ],
+   "jqa": [
+    "The cheapest policy may only meet the legal minimum and leave the customer paying for damage to their own car or for costs above the limits.",
+    "Three to six months of expenses over time, starting with a first goal such as $1,000, in a separate savings account."
+   ],
+   "sample": "Keep required auto coverage and add collision because of the loan, buy renters insurance, raise the deductible to an amount the customer can pay, and build the emergency fund to cover it.",
+   "look": [
+    "Defines insurance as transferring risk for a premium; explains pooling; connects to the friend’s theft; above and beyond: insure what you can’t afford to lose.",
+    "Describes auto (liability, collision, comprehensive), renters and health; connects to the car loan and apartment; above and beyond: asks about the employer’s health plan.",
+    "Defines premium and deductible; explains the trade-off; connects to the $600 savings; above and beyond: compares two quotes.",
+    "Explains self-insuring small losses; connects deductible to the fund; above and beyond: automatic transfer each payday."
+   ]
+  },
+  {
+   "id": "PFL-2",
+   "ev": "PFL",
+   "n": 2,
+   "area": "Managing Risk",
+   "title": "Covering the first apartment",
+   "company": "ANCHOR POINT CREDIT UNION",
+   "you": "the financial coach at the credit union",
+   "judge": "the credit union member",
+   "where": "a coaching meeting at the Anchor Point Credit Union branch",
+   "situation": [
+    "ANCHOR POINT CREDIT UNION offers free financial coaching to its members. Your next appointment is with a 22-year-old member who just started a full-time job as an apprentice electrician and is about to move into a first apartment.",
+    "The member takes home $3,100 a month. Rent will be $1,150, and the member just financed a used car, so the lender requires full auto coverage. The auto quote is $210 a month with a $250 deductible or $165 a month with a $1,000 deductible. The member has $1,400 in savings. The employer offers health insurance for $95 a month and low-cost disability insurance.",
+    "The member says, \"I'm young and healthy, so I only want the insurance I'm required to have.\" The member also mentions a text from last week that said \"Your bank account is locked, click here,\" and is not sure whether it was real."
+   ],
+   "ask": "Recommend how the member should protect against financial risk, including which insurance to buy and how to guard against identity theft and fraud.",
+   "open": "The member will greet you and ask to hear your ideas. After you present and answer two questions, the member will end the role-play by thanking you for your work.",
+   "pis": [
+    "Analyze the conditions under which it is appropriate for young adults to have life, health, and disability insurance",
+    "Discuss the pros and cons of buying an auto insurance policy with a higher deductible",
+    "Explain the primary types of losses covered by auto, homeowner's, and renter's insurance policies",
+    "Recommend strategies to reduce the risk of identity theft and financial fraud"
+   ],
+   "src": "claude-bc",
+   "jq": [
+    "Renter's insurance? My stuff isn't worth much.",
+    "If I pick the $1,000 deductible and crash next month, I don't have that money. Now what?"
+   ],
+   "jqa": [
+    "Points out that belongings add up quickly and that renter's insurance also covers liability, for example a kitchen fire that damages a neighbor's unit, for a small monthly cost.",
+    "Keeps $1,000 of the $1,400 savings set aside for the deductible and adds the $45 a month saved on premiums to an emergency fund."
+   ],
+   "sample": "Enroll in the employer health plan and the low-cost disability plan (an electrician's income depends on staying able to work), skip life insurance for now because no one depends on the member's income, choose the $1,000 auto deductible and keep $1,000 of savings set aside to cover it, buy renter's insurance for belongings and liability, and never click links in texts: call the credit union at the number on the card, turn on multi-factor login and freeze credit reports.",
+   "look": [
+    "Explains when young adults need health, disability and life insurance; connects with no dependents but a physical job and an employer plan.",
+    "Explains that a higher deductible lowers the premium ($45 a month, $540 a year) but raises out-of-pocket cost after a claim; connects with the $1,400 in savings.",
+    "Explains what auto, homeowner's and renter's policies cover (property damage, theft, liability); connects with a first apartment.",
+    "Recommends specific steps (never click unknown links, verify by phone, multi-factor login, credit freeze, monitor statements); connects with the \"account locked\" text."
+   ]
+  },
+  {
+   "id": "BLTDM-1",
+   "ev": "BLTDM",
+   "n": 1,
+   "area": "Operations",
+   "title": "Doubling the dough",
+   "company": "HURON HEARTH BAKERY",
+   "you": "operations consultants",
+   "judge": "the owner of HURON HEARTH BAKERY",
+   "where": "a meeting in the bakery’s office",
+   "situation": [
+    "HURON HEARTH BAKERY is a wholesale bakery that supplies bread and pastries to 30 coffee shops and restaurants. It runs one overnight baking shift and delivers each morning with two vans.",
+    "The bakery just signed a contract with a regional grocery chain that will double its daily volume starting in eight weeks. The owner is excited but worried. In the past month the bakery missed four deliveries, threw away about 9 percent of what it baked, and ran out of flour once because no one placed the order.",
+    "The owner has hired your team of operations consultants to recommend how the bakery should prepare its operations to double production without losing quality or reliability."
+   ],
+   "ask": "Recommend an operations plan that lets the bakery double production in eight weeks while improving quality and reliability.",
+   "discuss": [
+    "How to schedule production and staff for double the volume",
+    "How to control quality as volume grows",
+    "How to manage ingredient inventory and purchasing",
+    "How to measure whether the plan is working"
+   ],
+   "open": "The owner will begin the role-play by greeting your team and asking for your recommendations. The owner will end the role-play by thanking your team for its work.",
+   "pis": [
+    "Explain the nature of operations",
+    "Explain the purpose of quality control",
+    "Explain the role of inventory control",
+    "Describe the purchasing process",
+    "Explain how scheduling affects productivity"
+   ],
+   "jq": [
+    "What is the first thing you would change next Monday?",
+    "What happens to the plan if a key baker quits during the ramp-up?"
+   ],
+   "jqa": [
+    "Something concrete and quick, such as a reorder point for flour or a written production schedule for the night shift.",
+    "Cross-training, written standard recipes and a backup schedule so no single person is a point of failure."
+   ],
+   "sample": "Add a second shift with cross-trained bakers, use standard recipes with checkpoints for quality, set reorder points and a weekly purchasing routine, and track on-time delivery and waste daily.",
+   "look": [
+    "Defines operations as turning inputs into goods and services; connects to baking, packing and delivery; above and beyond: maps the morning flow.",
+    "Defines quality control; explains checkpoints and standards; connects to 9 percent waste; above and beyond: a daily waste log.",
+    "Explains tracking stock so supplies are on hand without excess; connects to the flour stockout; above and beyond: reorder points.",
+    "Describes identify need, choose supplier, order, receive, pay; connects to doubled volume; above and beyond: a second supplier as backup.",
+    "Explains matching people and equipment to demand; connects to missed deliveries; above and beyond: staggered shifts and a third van."
+   ]
+  },
+  {
+   "id": "BLTDM-2",
+   "ev": "BLTDM",
+   "n": 2,
+   "area": "Operations",
+   "title": "Safe after dark",
+   "company": "PEAK PERFORMANCE GYMS",
+   "you": "compliance consultants",
+   "judge": "the chief operating officer (COO) of Peak Performance Gyms",
+   "where": "a meeting in the COO's office at the Peak Performance Gyms headquarters",
+   "situation": [
+    "PEAK PERFORMANCE GYMS has five locations and 9,000 members. Members can enter 24 hours a day with a key fob, but staff are on site only from 5 a.m. to 10 p.m.",
+    "Three recent events worry the company. A member fell from a treadmill at 2 a.m. and was not found for 40 minutes. Member files, including photos and payment information, are kept on a shared front-desk computer that every employee logs into with the same password. And two trainers posted videos of members working out on their personal social media accounts without asking.",
+    "Overnight access is the gyms' most popular feature, and the COO (judge) does not want to end it. The COO has asked your team for policies that keep members safe and protect their information while keeping the gyms open 24 hours."
+   ],
+   "ask": "Recommend operating policies that keep Peak Performance members safe and protect member information while keeping 24-hour access.",
+   "open": "The COO will greet your team and ask to hear your ideas. After you present and answer two questions, the COO will end the role-play by thanking you for your work.",
+   "pis": [
+    "Explain the nature of operations",
+    "Describe health and safety regulations in business",
+    "Explain routine security precautions",
+    "Explain information privacy, security, and confidentiality considerations in business",
+    "Protect company information and intangibles"
+   ],
+   "src": "claude-bc",
+   "discuss": [
+    "How the gyms' 24-hour operations should run",
+    "Health and safety rules the gyms must follow",
+    "Security precautions for unstaffed hours",
+    "How member information should be handled and protected",
+    "How to protect the company's information and reputation"
+   ],
+   "jq": [
+    "Monitoring and training cost money. Why not just make members sign a stronger waiver?",
+    "A trainer's video of a member just went viral. What do we do today?"
+   ],
+   "jqa": [
+    "Explains that a waiver does not remove the gyms' duty to provide reasonable safety, prevention costs less than one lawsuit or injury, and safety protects the brand.",
+    "Takes the post down, contacts and apologizes to the member, applies the policy consistently, retrains staff and reviews the consent process."
+   ],
+   "sample": "Keep 24-hour access with an overnight safety system: emergency call buttons in every zone and a fall-alert camera feed to a monitoring service, an AED with signage, a required safety orientation before overnight access, and staff walk-throughs at 10 p.m. and 5 a.m.; move member files to a membership system with individual logins, multi-factor sign-in and no stored card numbers; adopt a written photo and social media consent policy with staff confidentiality training; measure emergency response time and data incidents.",
+   "look": [
+    "Defines operations as the daily activities that keep a business running; connects with overnight staffing, monitoring and walk-through schedules.",
+    "Defines health and safety regulations (workplace safety, emergency equipment, accessibility); connects with the 40-minute response and an AED and orientation requirement.",
+    "Defines routine security precautions; connects with fob access logs, cameras, call buttons and lighting for unstaffed hours.",
+    "Defines privacy, security and confidentiality; explains why shared passwords and stored card data are a legal and ethical risk; connects with individual logins and a consent policy.",
+    "Defines company information and intangibles (data, brand, reputation); connects with a social media policy and confidentiality agreements for staff."
+   ]
+  },
+  {
+   "id": "BTDM-1",
+   "ev": "BTDM",
+   "n": 1,
+   "area": "Economics",
+   "title": "Spring buy in a tight economy",
+   "company": "THREAD & TIDE",
+   "you": "buying and merchandising managers",
+   "judge": "the vice president of merchandising",
+   "where": "a planning meeting at THREAD & TIDE’s main office",
+   "situation": [
+    "THREAD & TIDE is a regional clothing retailer with 12 stores in Michigan and Ohio. Its customers are mainly families shopping for casual clothing at moderate prices.",
+    "As the team plans the spring buy, the cost of imported cotton goods has risen about 15 percent because of new trade costs. At the same time, grocery and gas prices remain high, and the company’s sales data shows customers buying fewer items per trip and choosing more sale items.",
+    "The vice president of merchandising has asked your team to recommend how THREAD & TIDE should adjust its spring buying plan to protect sales and profit."
+   ],
+   "ask": "Recommend a spring buying strategy that responds to rising costs and changing customer spending.",
+   "discuss": [
+    "How rising costs and customer spending affect what and how much to buy",
+    "Pricing and assortment decisions for spring",
+    "Sourcing options",
+    "How to measure results during the season"
+   ],
+   "open": "The vice president will greet your team and ask for your recommendations. The vice president will end the role-play by thanking your team.",
+   "pis": [
+    "Explain the principles of supply and demand",
+    "Explain how price changes affect demand",
+    "Explain how inflation affects consumers and businesses",
+    "Explain the impact of international trade on business",
+    "Explain the concept of opportunity cost"
+   ],
+   "jq": [
+    "Should we just raise prices 15 percent to cover the cost?",
+    "Which category would you cut first, and why?"
+   ],
+   "jqa": [
+    "No across the board: price-sensitive basics hold price, while items with less sensitive demand can absorb part of the increase.",
+    "A slow-moving or high-cost category, because the money is better spent on core items customers still buy."
+   ],
+   "sample": "Buy deeper in basics customers still need and shallower in trend items, spread price increases where demand is less sensitive, and test a domestic or lower-cost supplier for core cotton items.",
+   "look": [
+    "Defines supply and demand; explains how cost increases shift supply; connects to cotton goods; above and beyond: a chart of expected price effects.",
+    "Defines price elasticity; explains basics versus trend items; connects to fewer items per trip; above and beyond: price tests in two stores.",
+    "Defines inflation; explains pressure on budgets and costs; connects to gas and groceries; above and beyond: value messaging.",
+    "Explains imports, trade costs and sourcing; connects to the 15 percent; above and beyond: a second sourcing country or domestic option.",
+    "Defines opportunity cost; explains choosing where to spend the open-to-buy; above and beyond: ranks categories by return."
+   ]
+  },
+  {
+   "id": "BTDM-2",
+   "ev": "BTDM",
+   "n": 2,
+   "area": "Economics",
+   "title": "Buying for a cautious holiday",
+   "company": "LAKEVIEW HOME & HEARTH",
+   "you": "buyers for Lakeview Home & Hearth",
+   "judge": "the vice president of merchandising",
+   "where": "a buying meeting at the Lakeview Home & Hearth corporate office",
+   "situation": [
+    "LAKEVIEW HOME & HEARTH is a regional home goods retailer with 14 stores. It sells cookware, kitchen tools, bedding and seasonal decor, and the fall and holiday season brings in 40% of its yearly sales.",
+    "Last holiday season the company overbought premium cookware and had to mark it down 40% in January, while its lower-priced items sold out by early December. This year suppliers have raised their costs by about 9%, shoppers are telling store managers they are watching their spending, and a big-box store nearby advertises the same cookware brands at low prices.",
+    "The buying budget for fall and holiday is the same as last year: $4.2 million at cost. The vice president of merchandising (judge) wants your team's recommendation before orders are placed next month."
+   ],
+   "ask": "Recommend a buying and pricing plan for the fall and holiday season that protects Lakeview's profit.",
+   "open": "The vice president will greet your team and ask to hear your ideas. After you present and answer two questions, the vice president will end the role-play by thanking you for your work.",
+   "pis": [
+    "Explain the principles of supply and demand",
+    "Describe the functions of prices in markets",
+    "Identify factors affecting a business's profit",
+    "Describe the economic impact of inflation on business",
+    "Explain the concept of competition"
+   ],
+   "src": "claude-bc",
+   "discuss": [
+    "How supply and demand should shape what you buy",
+    "How prices should be set",
+    "Factors that will affect profit this season",
+    "How rising costs affect the business and its customers",
+    "How to compete with the big-box store"
+   ],
+   "jq": [
+    "Our suppliers say costs are going up again. Should we just raise every price 9%?",
+    "If the big-box store cuts its cookware prices in November, what do we do?"
+   ],
+   "jqa": [
+    "Says no: raise prices selectively where demand holds, absorb or negotiate some costs, and protect value items shoppers compare.",
+    "Price-matches selectively on key items, competes on exclusives, gift sets and service, and avoids a price war that wipes out margin."
+   ],
+   "sample": "Shift the $4.2 million toward a good-better-best assortment: buy deep on proven lower-priced items, buy premium cookware shallow with reorder options, and add a private-label value line; raise prices selectively on items with steady demand, negotiate supplier markdown money, price-match only key items and differentiate with exclusive gift sets; track sell-through weekly and measure gross margin, sell-through and markdown percentage.",
+   "look": [
+    "Defines supply and demand; explains why premium cookware piled up and lower-priced items sold out; connects to how much of each to buy.",
+    "Defines the functions of prices (signal value, ration supply, earn profit); connects with good-better-best price points.",
+    "Defines profit and its factors (costs, markdowns, volume, price); connects with last January's 40% markdowns.",
+    "Defines inflation; explains the 9% cost increase and shoppers trading down; connects with a value line and selective price increases.",
+    "Defines competition; connects with a price-match on key items and exclusive products the big-box store cannot match."
+   ]
+  },
+  {
+   "id": "ETDM-1",
+   "ev": "ETDM",
+   "n": 1,
+   "area": "Market Planning",
+   "title": "From truck to storefront",
+   "company": "RISE & GRIND MOBILE COFFEE",
+   "you": "marketing consultants",
+   "judge": "the owner of RISE & GRIND MOBILE COFFEE",
+   "where": "a meeting at the owner’s food truck",
+   "situation": [
+    "RISE & GRIND MOBILE COFFEE has sold coffee and breakfast sandwiches from a food truck for three years, mostly at farmers markets and weekend youth sports tournaments. The owner has a loyal following of parents and coaches.",
+    "A new indoor sports complex with 10 courts and two turf fields opens across town in four months. The owner has signed a lease on a small storefront next to the complex and plans to keep the truck for events. The storefront must reach 150 customers a day within three months to cover its costs.",
+    "The owner has hired your team to create a marketing plan for the storefront’s first three months."
+   ],
+   "ask": "Create a marketing plan to launch the storefront and reach 150 customers a day within three months.",
+   "discuss": [
+    "Which customers to target first",
+    "How to use the product, price, place and promotion",
+    "A launch budget of $8,000",
+    "How to measure progress toward 150 customers a day"
+   ],
+   "open": "The owner will greet your team and ask to hear your marketing plan. The owner will end the role-play by thanking your team.",
+   "pis": [
+    "Explain the concept of marketing strategies",
+    "Explain the nature of target marketing",
+    "Describe the elements of the marketing mix",
+    "Explain the purpose of a marketing budget",
+    "Explain how to measure marketing results"
+   ],
+   "jq": [
+    "What if the sports complex is slower than expected the first month?",
+    "How should the truck and the store support each other?"
+   ],
+   "jqa": [
+    "Adjust quickly: add catering or delivery to the complex, push the loyalty app, and shift budget to the best-performing channel.",
+    "The truck promotes the store at events (coupons, punch cards) and the store promotes truck events."
+   ],
+   "sample": "Target sports families and coaches first, partner with the complex on tournament-day bundles, use a loyalty app and opening-week events, and track daily counts weekly.",
+   "look": [
+    "Defines a marketing strategy as target market plus marketing mix; connects to the storefront; above and beyond: phases for months 1–3.",
+    "Defines segmentation; explains choosing sports families, coaches and staff; above and beyond: second target of nearby workers.",
+    "Describes product, price, place and promotion choices; connects to a grab-and-go menu; above and beyond: tournament bundles.",
+    "Explains planning and controlling spending; splits the $8,000; above and beyond: a reserve to shift to what works.",
+    "Explains goals, tracking and adjusting; connects to 150 a day; above and beyond: weekly dashboard of counts and app sign-ups."
+   ]
+  },
+  {
+   "id": "ETDM-2",
+   "ev": "ETDM",
+   "n": 2,
+   "area": "Market Planning",
+   "title": "Northwood DECA Day: Trailhead's first marketing plan",
+   "company": "TRAILHEAD SNACK CO.",
+   "you": "co-founders of Trailhead Snack Co.",
+   "judge": "the mentor at a startup accelerator",
+   "where": "a mentoring session at the startup accelerator",
+   "situation": [
+    "You are the co-founders of TRAILHEAD SNACK CO., which makes high-protein trail bars from oats, nuts and Michigan cherries. For a year you have sold them at six farmers markets for $3.50 each, selling about 600 bars a month, mostly to hikers, runners and parents.",
+    "You were just accepted into a startup accelerator. It gives you a mentor (judge) and $10,000, but first you must present your first real marketing plan. Several gyms, two outdoor stores and a regional grocery chain have asked about carrying your bars.",
+    "Your mentor has warned you: \"Trying to sell to everyone is how startups run out of money.\""
+   ],
+   "ask": "Present the key parts of Trailhead's first marketing plan, including who your target market will be and why.",
+   "open": "The mentor at a startup accelerator will greet your team and ask to hear your ideas. After you present and answer two questions, the mentor at a startup accelerator will end the role-play by thanking you for your work.",
+   "pis": [
+    "Explain the concept of market and market identification",
+    "Identify market segments",
+    "Select target market",
+    "Conduct SWOT analysis for use in the marketing planning process",
+    "Explain the nature of marketing plans"
+   ],
+   "jq": [
+    "The grocery chain could sell thousands of bars. Why not start there?",
+    "What will you measure in the first 90 days to know your plan is working?"
+   ],
+   "src": "claude-bc",
+   "discuss": [
+    "Who Trailhead's market is today, and who it could be",
+    "How the market could be segmented",
+    "Which target market to focus on first",
+    "Trailhead's strengths, weaknesses, opportunities and threats",
+    "The main parts of the marketing plan and how the $10,000 will be used"
+   ]
+  },
+  {
+   "id": "FTDM-1",
+   "ev": "FTDM",
+   "n": 1,
+   "area": "Economics",
+   "title": "Rates, risk and a growing business",
+   "company": "MAPLE RIDGE FINANCIAL PARTNERS",
+   "you": "financial advisors",
+   "judge": "a client who owns a home-remodeling company",
+   "where": "a client meeting at MAPLE RIDGE FINANCIAL PARTNERS",
+   "situation": [
+    "MAPLE RIDGE FINANCIAL PARTNERS advises families and small-business owners. Your client owns a home-remodeling company with 14 employees. The company has a business line of credit with a variable interest rate and about $80,000 in extra cash.",
+    "The client has read that the central bank may raise interest rates again to slow inflation. Remodeling jobs are down slightly because homeowners are delaying large projects, and material prices remain high. The client is deciding whether to use the extra cash to pay down the line of credit, invest it, or hold it.",
+    "The client has asked your team to explain what is happening in the economy and recommend what to do with the $80,000."
+   ],
+   "ask": "Explain the economic conditions affecting the client and recommend what to do with the $80,000.",
+   "discuss": [
+    "How the central bank and interest rates affect the client",
+    "Where the economy may be in the business cycle",
+    "How inflation affects the client’s costs and customers",
+    "Options for the $80,000 and the recommendation"
+   ],
+   "open": "The client will greet your team and ask for your advice. The client will end the role-play by thanking your team.",
+   "pis": [
+    "Explain the role of the central bank",
+    "Explain how interest rates affect borrowers and savers",
+    "Describe the phases of the business cycle",
+    "Explain the effects of inflation",
+    "Explain how economic indicators guide decisions"
+   ],
+   "jq": [
+    "What if rates go down next year instead of up?",
+    "Which number should I watch each month to know what to do next?"
+   ],
+   "jqa": [
+    "Paying down debt is still a sure return; the client can draw on the line again if rates fall and projects pick up.",
+    "One or two indicators tied to the business, such as interest rate announcements and local housing starts or remodeling permits."
+   ],
+   "sample": "Use part of the cash to pay down the variable-rate line, keep a reserve for slow months, and invest a small portion only after the reserve is in place; review quarterly.",
+   "look": [
+    "Explains that the central bank sets policy rates to manage inflation and employment; connects to rate news; above and beyond: why it acts.",
+    "Explains that higher rates raise borrowing costs and reward savers; connects to the variable line; above and beyond: payment estimate.",
+    "Describes expansion, peak, contraction and trough; connects to delayed projects; above and beyond: signs of each phase.",
+    "Defines inflation; explains effects on costs and customer budgets; above and beyond: price clauses in contracts.",
+    "Names indicators such as inflation, unemployment and housing starts; explains how they guide timing; above and beyond: a short watch list."
+   ]
+  },
+  {
+   "id": "FTDM-2",
+   "ev": "FTDM",
+   "n": 2,
+   "area": "Economics",
+   "title": "Banking on falling rates",
+   "company": "CORNERSTONE COMMUNITY BANK",
+   "you": "strategy consultants",
+   "judge": "the president of Cornerstone Community Bank",
+   "where": "a meeting in the president's office at Cornerstone Community Bank",
+   "situation": [
+    "CORNERSTONE COMMUNITY BANK has eight branches and $900 million in deposits. Most of its customers are families and small businesses within 20 miles of its main office.",
+    "In this case, interest rates have been high for two years to slow inflation, and economists the bank follows now expect rates to fall over the next year. Prices for everyday goods are still rising about 3% a year, and consumer spending in the area has slowed. The bank's auto loans are down 18% from last year, and customers are moving savings to online banks that pay higher rates.",
+    "Small-business customers keep asking whether they should borrow now or wait. The president (judge) wants your team's recommendation for how the bank should adjust its loan and deposit products for the next 12 months."
+   ],
+   "ask": "Recommend how Cornerstone Community Bank should adjust its loan and deposit products for the next 12 months based on economic conditions.",
+   "open": "The president will greet your team and ask to hear your ideas. After you present and answer two questions, the president will end the role-play by thanking you for your work.",
+   "pis": [
+    "Explain the economic impact of interest-rate fluctuations",
+    "Describe the economic impact of inflation on business",
+    "Determine the impact of business cycles on business activities",
+    "Discuss the measure of consumer spending as an economic indicator",
+    "Explain the concept of competition"
+   ],
+   "src": "claude-bc",
+   "discuss": [
+    "How changing interest rates affect the bank and its customers",
+    "How inflation affects the bank and its customers",
+    "Where the economy appears to be in the business cycle",
+    "What consumer spending tells the bank",
+    "Which products to offer and promote"
+   ],
+   "jq": [
+    "If rates are going to fall, why would we want customers locking in CDs at today's rates?",
+    "What would make you change this plan six months from now?"
+   ],
+   "jqa": [
+    "Explains that CDs keep customers and give the bank steady funding, short terms limit the cost, and CD rates stay below what the bank earns on loans.",
+    "Names indicators and triggers: rate decisions, inflation, unemployment, consumer spending and rising late payments."
+   ],
+   "sample": "Stop deposit outflows with a competitive high-yield savings account and 12-month CD special before rates fall; launch an auto refinance and \"rate-drop\" loan promotion as rates come down; offer small businesses a variable-rate line of credit so they benefit when rates fall; run free budgeting workshops for customers squeezed by inflation; review consumer spending, unemployment and delinquency data monthly and stress-test loans for a slowdown; measure deposit growth, loan volume and late payments.",
+   "look": [
+    "Defines interest-rate fluctuations; explains effects on borrowers, savers and the bank's margin; connects with CD and refinance timing.",
+    "Defines inflation; explains its squeeze on household budgets and loan repayment; connects with workshops and careful lending.",
+    "Defines the business cycle and its phases; places the area in a slowdown; connects with stress-testing and cautious growth.",
+    "Defines consumer spending as an indicator; connects the 18% drop in auto loans to what it signals; above and beyond: names data to watch monthly.",
+    "Defines competition; connects with online banks paying higher savings rates and the bank's local, personal advantage."
+   ]
+  },
+  {
+   "id": "HTDM-1",
+   "ev": "HTDM",
+   "n": 1,
+   "area": "Economics",
+   "title": "A big hotel moves in next door",
+   "company": "SUNSET HARBOR INN",
+   "you": "hospitality consultants",
+   "judge": "the owner of SUNSET HARBOR INN",
+   "where": "a meeting in the inn’s lobby",
+   "situation": [
+    "SUNSET HARBOR INN is a 40-room boutique inn on the water in a busy Lake Huron port town. It is known for local character, a free breakfast and staff who know guests by name. Summer weekends sell out; winter weekdays are often under 30 percent full.",
+    "A national chain is building a 200-room hotel with an indoor water park two miles away, opening next spring. Its rooms will start about $20 below the inn’s average rate. Meanwhile, travelers are watching budgets because gas and food prices are high.",
+    "The owner is considering cutting room rates to compete and has asked your team for advice."
+   ],
+   "ask": "Recommend how the inn should respond to the new competition and the economy, including whether to change its rates.",
+   "discuss": [
+    "How the new hotel changes supply and demand in the town",
+    "Whether and how to change rates",
+    "How economic conditions affect the inn’s guests",
+    "How to compete without simply cutting price"
+   ],
+   "open": "The owner will greet your team and ask for your recommendations. The owner will end the role-play by thanking your team.",
+   "pis": [
+    "Explain the principles of supply and demand",
+    "Describe types of competition",
+    "Explain how consumer income affects travel spending",
+    "Explain the concept of opportunity cost",
+    "Explain how the business cycle affects the hospitality industry"
+   ],
+   "jq": [
+    "If I don’t lower my rates, won’t I lose guests to the new hotel?",
+    "How should winter pricing be different from summer pricing?"
+   ],
+   "jqa": [
+    "Some guests will switch, but the inn serves a different guest; compete on experience and value, and use targeted offers instead of across-the-board cuts.",
+    "Flexible rates by demand: packages and midweek deals in winter, firm rates on sold-out summer weekends."
+   ],
+   "sample": "Hold summer rates, use demand-based winter packages, and differentiate on local experience (adults-focused stays, local partners, breakfast) rather than matching the chain on price.",
+   "look": [
+    "Defines supply and demand; explains that 200 new rooms raise supply; connects to rates; above and beyond: forecasts by season.",
+    "Describes monopolistic and direct competition; explains differentiation; connects to boutique versus chain; above and beyond: competitor comparison.",
+    "Explains that lower real income cuts discretionary travel; connects to gas and food prices; above and beyond: value packages.",
+    "Defines opportunity cost; explains what a rate cut gives up; above and beyond: compares a cut with spending on experiences.",
+    "Describes the cycle; explains travel as sensitive to slowdowns; above and beyond: a plan for a slow year."
+   ]
+  },
+  {
+   "id": "HTDM-2",
+   "ev": "HTDM",
+   "n": 2,
+   "area": "Economics",
+   "title": "Making winter pay",
+   "company": "HARBOR INN & SUITES",
+   "you": "revenue management consultants",
+   "judge": "the general manager of Harbor Inn & Suites",
+   "where": "a meeting in the general manager's office at Harbor Inn & Suites",
+   "situation": [
+    "HARBOR INN & SUITES is an 88-room hotel on a Lake St. Clair bay, an hour from downtown Detroit. From June through August it is 95% full at an average of $219 a night, mostly families and boaters.",
+    "From November through March, occupancy falls to 38% at an average of $119 a night. The hotel still pays a full staff and high heating bills in winter, so it loses money four months a year. Short-term rental homes nearby have also grown, and guests compare prices online before they book.",
+    "The general manager (judge) believes the hotel can make money year-round and has asked your team for a plan to improve winter profit without hurting summer business."
+   ],
+   "ask": "Recommend a plan to improve Harbor Inn & Suites' winter profit, including pricing and how the hotel should operate in the slow season.",
+   "open": "The general manager will greet your team and ask to hear your ideas. After you present and answer two questions, the general manager will end the role-play by thanking you for your work.",
+   "pis": [
+    "Explain the principles of supply and demand",
+    "Describe the functions of prices in markets",
+    "Explain the relationship between the economy and hospitality and tourism",
+    "Identify factors affecting a business's profit",
+    "Explain the concept of productivity"
+   ],
+   "src": "claude-bc",
+   "discuss": [
+    "How supply and demand change across the year",
+    "How the hotel should set its prices",
+    "How the economy affects travel to the hotel",
+    "Factors that affect the hotel's profit",
+    "How to get more done with the same staff"
+   ],
+   "jq": [
+    "Why not just drop the winter rate to $79 to fill rooms?",
+    "If the economy slows down next year, what happens to your plan?"
+   ],
+   "jqa": [
+    "Explains that a deep cut lowers revenue per room, may not create much new demand in winter, and cheapens the brand; packages that add value work better.",
+    "Expects leisure travel to soften, leans on nearby drive-in guests, corporate and sports groups, and keeps costs flexible."
+   ],
+   "sample": "Use seasonal pricing (higher summer rates with two-night minimums on peak weekends) and build winter demand with packages for new segments: ice-fishing and snowmobile weekends, youth sports tournament team blocks, corporate extended-stay rates and a dinner-and-spa staycation with local partners; cross-train staff and close one floor in the slowest weeks to cut heating and housekeeping; measure occupancy, revenue per available room and winter operating profit.",
+   "look": [
+    "Defines supply and demand; explains fixed room supply and swinging demand; connects with 95% summer and 38% winter occupancy.",
+    "Defines the functions of prices; explains why value-added packages beat deep discounts; connects with seasonal rates and minimum stays.",
+    "Defines the link between the economy and travel; explains that leisure travel slows first in a downturn; connects with drive-in markets and value packages.",
+    "Defines profit factors (revenue, fixed and variable costs); connects with winter staffing and heating costs.",
+    "Defines productivity; connects with cross-training and closing a floor so staff output matches demand."
+   ]
+  },
+  {
+   "id": "MTDM-1",
+   "ev": "MTDM",
+   "n": 1,
+   "area": "Marketing",
+   "title": "Taking the trail brand into winter",
+   "company": "TRAILMARK OUTFITTERS",
+   "you": "marketing managers",
+   "judge": "the chief executive officer",
+   "where": "a meeting at TRAILMARK OUTFITTERS’ headquarters",
+   "situation": [
+    "TRAILMARK OUTFITTERS makes hiking boots, backpacks and rain jackets sold online and through outdoor stores. Customers rate the products highly, but most buyers are over 35 and sales have been flat for two years.",
+    "The company is launching its first winter line: insulated jackets, base layers and snow boots designed for skiing, snowboarding and winter hiking. Research shows that customers ages 16 to 28 care about value, durability and brands they see their friends and favorite creators using.",
+    "The chief executive officer has asked your team to explain how marketing can make the winter line a success and bring younger customers to the brand."
+   ],
+   "ask": "Recommend how TRAILMARK should market its new winter line to reach younger customers without losing current ones.",
+   "discuss": [
+    "Why marketing matters to this launch",
+    "Which marketing functions the launch needs",
+    "How to understand and reach younger customers",
+    "How to keep the brand consistent for current customers"
+   ],
+   "open": "The chief executive officer will greet your team and ask for your recommendations. The chief executive officer will end the role-play by thanking your team.",
+   "pis": [
+    "Explain the marketing concept",
+    "Describe the functions of marketing",
+    "Explain the role of marketing in building a brand",
+    "Explain the importance of understanding customer needs",
+    "Explain how marketing creates value for customers"
+   ],
+   "jq": [
+    "Won’t marketing to younger people turn off our loyal older customers?",
+    "How will you know within the first season whether the launch worked?"
+   ],
+   "jqa": [
+    "Not if the core promise (durable, trail-tested gear) stays the same; the message and channels change, not the brand.",
+    "Sales by age group, new-customer share, reviews and returns compared with launch goals."
+   ],
+   "sample": "Keep the ‘trail-tested’ brand promise, add a winter story led by young athletes and creators, test pricing and bundles with the target age group, and measure new-customer sales.",
+   "look": [
+    "Defines the marketing concept as meeting customer needs at a profit; connects to younger customers; above and beyond: customer research before launch.",
+    "Describes channel management, pricing, product, promotion, information management and selling; connects each to the launch; above and beyond: a function-by-function plan.",
+    "Explains that marketing shapes how customers see the brand; connects to flat sales; above and beyond: brand promise stays consistent.",
+    "Explains that research reveals needs and wants; connects to value and durability; above and beyond: a test group of young customers.",
+    "Explains form, time, place and possession value; connects to the winter line; above and beyond: rental or trade-in program."
+   ]
+  },
+  {
+   "id": "MTDM-2",
+   "ev": "MTDM",
+   "n": 2,
+   "area": "Marketing",
+   "title": "Northwood DECA Day: Taking Halcyon global",
+   "company": "HALCYON HOME",
+   "you": "marketing management consultants",
+   "judge": "the chief executive officer (CEO) of Halcyon Home",
+   "where": "a meeting at Halcyon Home's headquarters",
+   "situation": [
+    "HALCYON HOME is a Michigan company that makes candles, room sprays and diffusers from soy wax and natural oils. Its products sell in 300 U.S. boutiques and on its website, and sales have grown 15% a year.",
+    "A large retailer in Canada and a distributor in the United Kingdom have both asked to carry Halcyon's products. Taking them on would nearly double sales, but it would mean new packaging rules, shipping costs and competing with well-known local brands.",
+    "The CEO (judge) started the company in a garage and admits, \"We've never really had a marketing department. We just make good candles.\" The CEO wants to understand how marketing would need to change before saying yes."
+   ],
+   "ask": "Explain why marketing matters as Halcyon grows into other countries, and recommend how Halcyon should organize its marketing activities for the expansion.",
+   "open": "The CEO will greet your team and ask to hear your ideas. After you present and answer two questions, the CEO will end the role-play by thanking you for your work.",
+   "pis": [
+    "Explain marketing and its importance in a global economy",
+    "Describe marketing functions and related activities",
+    "Explain the marketing concept",
+    "Explain the nature of marketing's relationship with customers",
+    "Identify ways that marketing contributes to a company's success"
+   ],
+   "jq": [
+    "Why not say yes to both partners now, while they are interested?",
+    "We have never had a marketing person. Who should do this work?"
+   ],
+   "src": "claude-bc",
+   "discuss": [
+    "The importance of marketing in a global economy",
+    "The marketing functions Halcyon must manage",
+    "How to keep Halcyon customer-focused as it grows",
+    "Which market to enter first, and why",
+    "How Halcyon will know the expansion is working"
+   ]
+  },
+  {
+   "id": "STDM-1",
+   "ev": "STDM",
+   "n": 1,
+   "area": "Market Planning",
+   "title": "Bringing families back to the rink",
+   "company": "LAKESHORE LIGHTNING",
+   "you": "members of the marketing staff",
+   "judge": "the team president of the LAKESHORE LIGHTNING",
+   "where": "a meeting at the team’s arena office",
+   "situation": [
+    "The LAKESHORE LIGHTNING is a minor-league hockey team. The team just finished a $4 million arena renovation that added a family zone, better concessions and a new video board.",
+    "Attendance has not followed. Average crowds are 2,300 in a 4,800-seat arena, and season-ticket sales to families fell 18 percent. Surveys show families think games are too expensive for a weeknight and don’t know about the new family zone. Weekend games draw better, but mostly adult groups.",
+    "The team president has asked your team to create a marketing plan to bring families back for the second half of the season, which has 16 home games left."
+   ],
+   "ask": "Create a marketing plan to increase family attendance over the 16 remaining home games.",
+   "discuss": [
+    "Which family segments to target",
+    "Ticket and package ideas",
+    "How to use the renovated arena in the plan",
+    "A budget of $60,000 and how to measure results"
+   ],
+   "open": "The team president will greet your team and ask to hear your marketing plan. The team president will end the role-play by thanking your team.",
+   "pis": [
+    "Explain the concept of marketing strategies",
+    "Explain the nature of target marketing",
+    "Explain the components of a marketing plan",
+    "Explain how to set measurable marketing goals",
+    "Explain the importance of a marketing budget"
+   ],
+   "jq": [
+    "How would you price a family package without hurting regular ticket sales?",
+    "Which one number should I check after each game?"
+   ],
+   "jqa": [
+    "Bundle tickets with food and family-zone access on selected games so the value is clear and regular prices stay the same.",
+    "Family tickets sold (or family package redemptions) per game against the goal."
+   ],
+   "sample": "Target youth hockey families and schools with weeknight ‘Family Four Packs,’ use the renovated family zone as the centerpiece, and track family attendance game by game.",
+   "look": [
+    "Defines strategy as target market plus mix; connects to families; above and beyond: different plans for weeknights and weekends.",
+    "Explains segmentation by age, interest and location; connects to youth hockey families; above and beyond: school partnerships.",
+    "Describes situation analysis, objectives, strategies, budget and evaluation; above and beyond: one-page plan.",
+    "Explains SMART goals; sets a family attendance target; above and beyond: game-by-game tracking.",
+    "Explains planning and controlling spending; splits the $60,000; above and beyond: reserve for the best channel."
+   ]
+  },
+  {
+   "id": "STDM-2",
+   "ev": "STDM",
+   "n": 2,
+   "area": "Market Planning",
+   "title": "Northwood DECA Day: Filling Harbor Lights",
+   "company": "HARBOR LIGHTS CONCERT SERIES",
+   "you": "marketing team for the Harbor Lights Concert Series",
+   "judge": "the director of the Harbor Lights Concert Series",
+   "where": "a planning meeting at the city's parks and recreation office",
+   "situation": [
+    "The HARBOR LIGHTS CONCERT SERIES is a city-run summer music series of 10 Thursday-night concerts at a lakeside amphitheater that holds 3,000 people. Tickets are $15, and the series features regional cover bands and local food trucks.",
+    "Attendance has fallen from an average of 2,400 per concert five years ago to 1,500 last summer. Surveys show most current fans are over 45. Younger adults, ages 18 to 30, say the music \"isn't for them\" and that they would rather go to a bigger festival an hour away.",
+    "The director (judge) has a $20,000 marketing budget and permission to change the lineup and format, but the series must still appeal to the loyal fans who come every week."
+   ],
+   "ask": "Present a marketing plan for next summer that grows attendance, including which audiences to target and how.",
+   "open": "The HARBOR LIGHTS CONCERT SERIES is a city-run summer music series of 10 Thursday-night concerts at a lakeside amphitheater that holds 3,000 people. Tickets are $15, and the series features regional cover bands and local food trucks. Attendance has fallen from an average of 2,400 per concert five years ago to 1,500 last summer. Surveys show most current fans are over 45. Younger adults, ages 18 to 30, say the music \"isn't for them\" and that they would rather go to a bigger festival an hour away. The director will greet your team and ask to hear your ideas. After you present and answer two questions, the HARBOR LIGHTS CONCERT SERIES is a city-run summer music series of 10 Thursday-night concerts at a lakeside amphitheater that holds 3,000 people. Tickets are $15, and the series features regional cover bands and local food trucks. Attendance has fallen from an average of 2,400 per concert five years ago to 1,500 last summer. Surveys show most current fans are over 45. Younger adults, ages 18 to 30, say the music \"isn't for them\" and that they would rather go to a bigger festival an hour away. The director will end the role-play by thanking you for your work.",
+   "pis": [
+    "Explain the concept of market and market identification",
+    "Identify market segments",
+    "Select target market",
+    "Conduct SWOT analysis for use in the marketing planning process",
+    "Explain the concept of marketing strategies"
+   ],
+   "jq": [
+    "If we add younger acts, won't our loyal fans stop coming?",
+    "How would you spend the $20,000?"
+   ],
+   "src": "claude-bc",
+   "discuss": [
+    "The current market for Harbor Lights",
+    "Segments the series could reach",
+    "Which target market(s) to focus on",
+    "The series' strengths, weaknesses, opportunities and threats",
+    "Marketing strategies to attract the target market(s) without losing loyal fans"
+   ]
+  },
+  {
+   "id": "TTDM-1",
+   "ev": "TTDM",
+   "n": 1,
+   "area": "Promotion",
+   "title": "Winter in the Thumb",
+   "company": "THUMB COAST VISITORS BUREAU",
+   "you": "tourism marketing specialists",
+   "judge": "the executive director",
+   "where": "a meeting at the visitors bureau",
+   "situation": [
+    "THUMB COAST VISITORS BUREAU promotes travel to a string of small towns along Michigan’s Thumb. Summer brings beachgoers and boaters, but winter visits fall by more than 70 percent and many shops close.",
+    "This winter the region has two new reasons to visit: a three-day ice-fishing and lantern festival in February and a newly certified dark-sky park for stargazing. Local hotels and restaurants have agreed to offer winter specials if visitors come.",
+    "The executive director has a $40,000 promotion budget and has asked your team to plan a winter promotional campaign aimed at travelers within a three-hour drive."
+   ],
+   "ask": "Plan a winter promotional campaign that brings visitors to the Thumb this winter.",
+   "discuss": [
+    "The campaign’s target travelers and message",
+    "Which promotional tools to use and why",
+    "How to spend the $40,000",
+    "How to measure the campaign’s results"
+   ],
+   "open": "The executive director will greet your team and ask to hear your campaign. The executive director will end the role-play by thanking your team.",
+   "pis": [
+    "Explain the role of promotion in marketing",
+    "Describe the elements of the promotional mix",
+    "Explain the use of social media in promotion",
+    "Describe the elements of an effective advertisement",
+    "Explain the role of publicity and public relations"
+   ],
+   "jq": [
+    "Why should someone drive three hours to the Thumb in February?",
+    "How will local businesses know the campaign is working?"
+   ],
+   "jqa": [
+    "A clear message: a unique winter experience (dark skies, lantern festival) they can’t get closer to home, packaged with lodging deals.",
+    "Shared tracking: package bookings, festival attendance, promo codes and hotel occupancy compared with last winter."
+   ],
+   "sample": "A ‘Dark Skies & Bright Lanterns’ campaign: short-form video and creator trips, digital ads to metro Detroit and Lansing, press stories, and bookable winter packages with a promo code.",
+   "look": [
+    "Defines promotion as communication to inform, persuade and remind; connects to low winter awareness; above and beyond: campaign goal.",
+    "Describes advertising, sales promotion, personal selling and publicity; chooses a mix; above and beyond: mix tied to the budget.",
+    "Explains reach, sharing and targeting; connects to dark-sky photos; above and beyond: creator visits.",
+    "Describes headline, visual, copy and call to action; gives a sample ad; above and beyond: promo code to track.",
+    "Explains earned media and relationships; connects to festival and dark-sky story; above and beyond: press trip."
+   ]
+  },
+  {
+   "id": "TTDM-2",
+   "ev": "TTDM",
+   "n": 2,
+   "area": "Promotion",
+   "title": "Winter on the Water",
+   "company": "BLUE WATER COAST VISITORS BUREAU",
+   "you": "promotion consultants",
+   "judge": "the executive director of the Blue Water Coast Visitors Bureau",
+   "where": "a meeting at the Blue Water Coast Visitors Bureau office",
+   "situation": [
+    "The BLUE WATER COAST VISITORS BUREAU promotes three lakeside towns on Lake St. Clair. Its 40 member businesses include hotels, restaurants, marinas and shops. Summer weekends sell out, but from December through February many businesses lose money.",
+    "This winter the towns are launching \"Winter on the Water\": a two-weekend winter festival with an ice sculpture walk, a holiday lights boat parade on the shore, ice fishing guides and restaurant specials. Most of the bureau's promotion is a printed summer visitor guide and a website, and most people in metro Detroit, an hour away, do not think of the area as a winter destination.",
+    "The bureau has $35,000 for winter promotion. The executive director (judge) wants your team's promotion plan."
+   ],
+   "ask": "Present a promotion plan that makes \"Winter on the Water\" a reason for metro Detroit families and couples to visit this winter.",
+   "open": "The executive director will greet your team and ask to hear your ideas. After you present and answer two questions, the executive director will end the role-play by thanking you for your work.",
+   "pis": [
+    "Explain the role of promotion as a marketing function",
+    "Explain the types of promotion (i.e., institutional, product)",
+    "Identify the elements of the promotional mix",
+    "Describe the concept of promotion in the hospitality and tourism industry",
+    "Explain promotional methods used by the hospitality and tourism industry"
+   ],
+   "src": "claude-bc",
+   "discuss": [
+    "How promotion supports the bureau's marketing",
+    "The types of promotion the bureau should use",
+    "The elements of the promotional mix you recommend",
+    "What makes promoting a destination different",
+    "Promotional methods hospitality and tourism businesses use"
+   ],
+   "jq": [
+    "Our hotels want us to just advertise their deals. Why spend money promoting the region?",
+    "How will we know the $35,000 worked?"
+   ],
+   "jqa": [
+    "Explains that institutional promotion builds the reason to visit that lifts every member, while product promotion turns interest into bookings; both are needed.",
+    "Names measures: winter hotel occupancy against last year, passport redemptions, website and social traffic, and festival attendance."
+   ],
+   "sample": "A \"Winter on the Water\" campaign that pairs institutional promotion of the coast as a winter getaway with product promotion of specific festival packages: short video and social media ads aimed at metro Detroit within a 90-minute drive, a press release and TV morning-show visit, a familiarization tour for travel writers and local creators, and a \"Winter Passport\" sales promotion that rewards guests for visiting member hotels and restaurants; co-op ads with members stretch the $35,000; measure hotel occupancy, passport redemptions and website visits.",
+   "look": [
+    "Defines promotion's role in marketing (inform, persuade, remind); connects with changing how metro Detroit sees the coast in winter.",
+    "Defines institutional and product promotion; connects with promoting the region's image and specific packages together.",
+    "Defines the promotional mix (advertising, public relations, sales promotion, personal selling, digital); connects with a balanced mix for $35,000.",
+    "Defines promotion in tourism; explains that guests buy an experience they cannot try first, so images and stories matter; connects with video and creator content.",
+    "Defines tourism promotion methods (familiarization tours, partnerships, co-op ads, passports); connects with member businesses sharing costs."
+   ]
+  },
+  {
+   "id": "AAM-1",
+   "ev": "AAM",
+   "n": 1,
+   "area": "Product/Service Management",
+   "scenario": 1,
+   "title": "Hoodies that come back",
+   "company": "KNOT & NEEDLE",
+   "you": "the assistant product manager",
+   "judge": "the owner",
+   "where": "the owner’s office at KNOT & NEEDLE",
+   "situation": [
+    "KNOT & NEEDLE is a regional apparel boutique with four stores and an online shop. Its private-label hoodie line is its best seller, but 14 percent of online hoodie orders are returned, mostly for fit and for fabric that pills after a few washes.",
+    "Customer comments also show strong interest in recycled or organic fabrics and in custom designs for schools, teams and clubs. The owner wants to grow the hoodie line next year but is unsure whether to fix the current product first, add sustainable fabrics, add custom orders, or all three.",
+    "The owner has asked you, the assistant product manager, for a recommendation."
+   ],
+   "ask": "Recommend how KNOT & NEEDLE should improve and expand its hoodie line next year.",
+   "open": "The owner will greet you and ask for your recommendation. The owner will end the role-play by thanking you.",
+   "pis": [
+    "Explain the nature of product planning",
+    "Describe factors used to make product-mix decisions",
+    "Explain the concept of the product life cycle",
+    "Explain the importance of product quality",
+    "Explain the role of branding in product decisions"
+   ],
+   "jq": [
+    "Which should we do first: fix quality or add new products?",
+    "How would custom school orders change our brand?"
+   ],
+   "jqa": [
+    "Fix fit and fabric first, because returns cost money and hurt reviews; expand once the core product is right.",
+    "They can strengthen the brand if quality and the label stay consistent; set minimums and a design review."
+   ],
+   "sample": "Fix fit and fabric first, add one recycled-fabric style as a test, then launch custom school and club orders with minimums, keeping the KNOT & NEEDLE label on all of it.",
+   "look": [
+    "Defines product planning; explains deciding what to make, keep or drop; connects to the hoodie line; above and beyond: a timeline.",
+    "Describes customer demand, cost, competition and fit with the brand; applies to three options; above and beyond: a simple scoring grid.",
+    "Describes introduction, growth, maturity and decline; places the hoodie in growth or maturity; above and beyond: how to extend it.",
+    "Explains that quality drives returns, reviews and repeat sales; connects to 14 percent returns; above and beyond: wash testing.",
+    "Explains brand identity and private label; connects to custom orders; above and beyond: co-branded labels."
+   ]
+  },
+  {
+   "id": "AAM-2",
+   "ev": "AAM",
+   "n": 2,
+   "area": "Product/Service Management",
+   "title": "Northwood DECA Day: The commuter line",
+   "company": "NORTHBOUND OUTFITTERS",
+   "you": "the assistant merchandising manager",
+   "judge": "the vice president of merchandising",
+   "where": "a merchandising meeting at company headquarters",
+   "situation": [
+    "NORTHBOUND OUTFITTERS is a 22-store outdoor apparel retailer in the Great Lakes region. Its best-known product for ten years has been the Northbound Puffer, a warm winter jacket. Puffer sales have been flat for three seasons, and two discount chains now sell look-alike jackets for half the price.",
+    "Northbound's customer research found a new opportunity: young professionals who walk, bike or take transit to work want clothing that is warm and rain-proof but looks professional at the office. Northbound currently sells nothing aimed at them.",
+    "The vice president of merchandising (judge) is considering a new commuter line for next fall and wants your recommendation on what to include, how it should fit with the rest of the store, and whether to back it with a lifetime repair guarantee like some competitors offer."
+   ],
+   "ask": "Recommend a plan for the new commuter line, including what products to add, how to position the line, and how it should affect the existing puffer.",
+   "open": "The vice president of merchandising will greet you and ask to hear your ideas. After you present and answer two questions, the vice president of merchandising will end the role-play by thanking you for your work.",
+   "pis": [
+    "Explain the concept of product mix",
+    "Identify the impact of product life cycles on marketing decisions",
+    "Describe factors used by marketers to position products/services",
+    "Explain the nature of product bundling",
+    "Explain warranties and guarantees"
+   ],
+   "jq": [
+    "Won't a new line take sales away from the puffer?",
+    "What would a lifetime repair guarantee cost us, and is it worth it?"
+   ],
+   "src": "claude-bc",
+   "scenario": 1
+  },
+  {
+   "id": "ASM-1",
+   "ev": "ASM",
+   "n": 1,
+   "area": "Economics",
+   "scenario": 1,
+   "title": "Plugging into electric repairs",
+   "company": "ROUTE 29 AUTO CARE",
+   "you": "the service manager",
+   "judge": "the owner",
+   "where": "the owner’s office at the shop",
+   "situation": [
+    "ROUTE 29 AUTO CARE is an independent repair shop with six service bays. Most of its work is oil changes, brakes and engine repair on gas-powered cars.",
+    "Electric and hybrid vehicles are a growing share of cars in the area, and they need fewer oil changes and engine repairs. At the same time, parts prices have risen and some customers are delaying repairs to save money. The shop’s revenue is flat.",
+    "A supplier has offered a training-and-equipment package for $60,000 that would let the shop service electric vehicles. The owner has asked you, the service manager, whether the shop should invest now or wait."
+   ],
+   "ask": "Explain the economic factors affecting the shop and recommend whether to invest in electric-vehicle service now.",
+   "open": "The owner will greet you and ask for your recommendation. The owner will end the role-play by thanking you.",
+   "pis": [
+    "Explain the principles of supply and demand",
+    "Explain the concept of opportunity cost",
+    "Explain the impact of inflation on business",
+    "Explain the impact of technology on the economy",
+    "Explain how businesses use economic indicators"
+   ],
+   "jq": [
+    "What if electric vehicles grow slower here than everyone says?",
+    "How would you tell customers about the new service?"
+   ],
+   "jqa": [
+    "Phase the investment (training first, equipment second) and track local registrations before the larger spend.",
+    "Tell current customers first (email, service reminders, a sign in the bays), then local advertising."
+   ],
+   "sample": "Phase in: train two technicians now, add equipment when local electric-vehicle registrations reach a set level, and protect gas-car revenue with maintenance plans.",
+   "look": [
+    "Defines supply and demand; explains changing demand for engine repairs; above and beyond: forecasts.",
+    "Defines opportunity cost; compares $60,000 on EV service with other uses; above and beyond: payback period.",
+    "Explains rising costs and delayed repairs; connects to flat revenue; above and beyond: maintenance plans.",
+    "Explains how new technology shifts industries and jobs; connects to EVs; above and beyond: technician career path.",
+    "Names indicators such as vehicle registrations, fuel prices and consumer confidence; above and beyond: a watch list."
+   ]
+  },
+  {
+   "id": "ASM-2",
+   "ev": "ASM",
+   "n": 2,
+   "area": "Customer Relations",
+   "title": "No surprises at the service counter",
+   "company": "LAKESIDE AUTO CARE",
+   "you": "the customer service manager",
+   "judge": "the owner of Lakeside Auto Care",
+   "where": "the owner's office at the Lakeside Auto Care shop",
+   "situation": [
+    "LAKESIDE AUTO CARE is an independent, six-bay auto repair shop that has served the same suburban community for 22 years. Most of its business comes from oil changes, brakes, tires and check-engine repairs, and about 70% of its customers are repeat customers.",
+    "Over the last year, the shop's online review rating has dropped from 4.7 stars to 3.9. The reviews repeat three complaints: the final bill was higher than the estimate, cars were not ready when promised, and nobody called back with updates. Repeat visits are down 15%, and a national quick-service chain opened two miles away.",
+    "The owner (judge) knows the mechanics do good work and believes the problem is how the shop treats customers before and after the repair. The owner has asked you, the customer service manager, for a plan the three service advisors at the front counter can start using next month."
+   ],
+   "ask": "Present a plan to rebuild positive customer relations at Lakeside Auto Care, including how the front counter should handle complaints and explain shop policies to customers.",
+   "open": "The owner will greet you and ask to hear your ideas. After you present and answer two questions, the owner will end the role-play by thanking you for your work.",
+   "pis": [
+    "Explain the nature of positive customer relations",
+    "Demonstrate a customer service mindset",
+    "Handle customer/client complaints",
+    "Interpret business policies to customers/clients",
+    "Build and maintain relationships with customers"
+   ],
+   "src": "claude-bc",
+   "scenario": 2,
+   "jq": [
+    "A customer is yelling at the counter because the bill is $180 more than the estimate. What does the advisor do right then?",
+    "How will we know in three months whether this is working?"
+   ],
+   "jqa": [
+    "Stays calm and listens, apologizes, explains what was found and the approval policy, and makes it right (honors the estimate if the work wasn't approved); then follows up.",
+    "Names measures: review rating, number of complaints, repeat-visit rate, on-time pickups and response time to reviews."
+   ],
+   "sample": "A \"No Surprises\" promise: a written estimate the customer approves by text before any extra work over $50, text updates at drop-off, diagnosis and pickup, and a posted, plain-language pricing and warranty policy; advisors are trained in a five-step complaint process (listen, apologize, solve, confirm, follow up) and may offer a set make-good; every review gets a reply within 24 hours and unhappy customers get a personal call and a win-back offer; success is measured by the review rating, complaints and repeat visits.",
+   "look": [
+    "Defines customer relations; explains that loyal repeat customers drive a repair shop; connects to the 4.7-to-3.9 drop and the 70% repeat base; above and beyond: puts a number on what a lost repeat customer is worth.",
+    "Defines a customer service mindset; explains it as putting the customer's experience first; connects with proactive updates and keeping promised times; above and beyond: a daily \"promise board\" at the counter.",
+    "Defines a complaint and the steps to handle one; connects with the bill-higher-than-estimate complaint; above and beyond: gives advisors a set amount they can use to make it right without asking.",
+    "Defines business policies; explains why customers need them explained clearly; connects with the estimate-approval and warranty policies; above and beyond: a one-page policy card handed out at drop-off.",
+    "Defines relationship building; explains follow-up and personal touches; connects with service reminders and win-back calls; above and beyond: tracks repeat visits by customer."
+   ]
+  },
+  {
+   "id": "BFS-1",
+   "ev": "BFS",
+   "n": 1,
+   "area": "Risk Management",
+   "scenario": 1,
+   "title": "Safer mobile deposits",
+   "company": "PINE HOLLOW COMMUNITY BANK",
+   "you": "the assistant branch manager",
+   "judge": "the branch manager",
+   "where": "the branch manager’s office",
+   "situation": [
+    "PINE HOLLOW COMMUNITY BANK is launching mobile check deposit for its teen and young-adult checking accounts next month. The feature is popular in surveys and should help the bank compete with online banks.",
+    "Banks in the region have reported a rise in check fraud, including scams in which young people are asked to deposit a check for a stranger and send money back before the check bounces. The bank’s compliance officer is concerned about losses and about harm to young customers.",
+    "The branch manager has asked you, the assistant branch manager, to recommend how the bank can manage the risks of the launch."
+   ],
+   "ask": "Recommend how the bank should manage the risks of launching mobile deposit for young customers.",
+   "open": "The branch manager will greet you and ask for your recommendation. The branch manager will end the role-play by thanking you.",
+   "pis": [
+    "Explain the nature of risk management",
+    "Describe types of business risk",
+    "Explain ways businesses control risk",
+    "Describe ways to protect customer information",
+    "Explain the purpose of internal controls"
+   ],
+   "jq": [
+    "Should we just delay the launch until fraud goes down?",
+    "How would you explain deposit holds to an upset teen customer?"
+   ],
+   "jqa": [
+    "Delay avoids the risk but gives up the benefit; launch with controls (limits, holds, education) and review after 60 days.",
+    "Explain that the hold protects them from a check that might bounce, give the release date, and offer help if it is urgent."
+   ],
+   "sample": "Launch with daily deposit limits and holds for new accounts, scam-awareness alerts in the app, staff training, and a 60-day review of fraud losses.",
+   "look": [
+    "Defines risk management; explains identifying and reducing losses; connects to the launch; above and beyond: a risk register.",
+    "Describes human, economic and natural risks; names fraud and reputation risk; above and beyond: rates likelihood and impact.",
+    "Explains avoid, reduce, transfer and accept; applies limits and holds; above and beyond: insurance coverage.",
+    "Describes authentication, alerts and education; connects to scams; above and beyond: in-app scam warning.",
+    "Explains checks and approvals that prevent error and fraud; connects to deposit review; above and beyond: monthly report."
+   ]
+  },
+  {
+   "id": "BFS-2",
+   "ev": "BFS",
+   "n": 2,
+   "area": "Risk Management",
+   "title": "Before the next fake invoice",
+   "company": "GREAT LAKES MARINE SUPPLY",
+   "you": "the financial analyst",
+   "judge": "the chief financial officer (CFO)",
+   "where": "the CFO's office at Great Lakes Marine Supply",
+   "situation": [
+    "GREAT LAKES MARINE SUPPLY is a family-owned distributor of boat parts and accessories with 60 employees and $14 million in yearly sales. It sells to about 400 marinas and repair shops across the Great Lakes region.",
+    "This year, three problems cost the company money. An accounts-payable clerk paid a fake $38,000 invoice after an email that looked like it came from a real supplier. A single overseas supplier, which provides 40% of the company's best-selling parts, shipped six weeks late during the busy spring season. And a customer complained that a sales rep promised rebates the company never approved.",
+    "Each problem was handled when it happened, but nobody looks at risk across the whole company. The CFO (judge) wants a plan to manage risk before the next boating season and has asked you for your recommendations."
+   ],
+   "ask": "Recommend a risk management plan that identifies Great Lakes Marine Supply's biggest risks and the controls the company should put in place.",
+   "open": "The CFO will greet you and ask to hear your ideas. After you present and answer two questions, the CFO will end the role-play by thanking you for your work.",
+   "pis": [
+    "Discuss the nature of enterprise risk management (ERM)",
+    "Discuss the nature of risk control (i.e., internal and external)",
+    "Explain the role of ethics in risk management",
+    "Describe the use of technology in risk management",
+    "Discuss legal considerations affecting risk management"
+   ],
+   "src": "claude-bc",
+   "scenario": 1,
+   "jq": [
+    "This sounds slow and expensive. Why not just buy more insurance?",
+    "Who should own this, and how often should we look at it?"
+   ],
+   "jqa": [
+    "Explains that insurance transfers some risk but does not prevent losses, premiums rise after claims, and simple controls such as a two-minute call-back cost almost nothing; uses a mix of avoid, reduce, transfer and accept.",
+    "Names an owner (the CFO or a risk committee), an owner for each risk, a quarterly review and a short report to the president."
+   ],
+   "sample": "Start an enterprise risk register ranked by likelihood and impact, owned by a small risk committee that reviews it quarterly; add internal controls (two-person approval and a phone call-back to a known number before paying any new vendor or changed bank details, separation of duties), external controls (a second supplier for the top 20 parts, fraud and cyber insurance), technology (multi-factor login, fraud alerts in the accounting system, phishing training) and a written rebate and ethics policy; measure unauthorized payments, late-supply weeks and policy exceptions.",
+   "look": [
+    "Defines ERM as managing all risks together; explains a risk register ranked by likelihood and impact; connects with fraud, supply and sales risks; above and beyond: names an owner for each risk.",
+    "Defines risk control; separates internal controls (approvals, separation of duties) from external ones (insurance, second supplier); connects to the $38,000 payment; above and beyond: a call-back rule with a dollar limit.",
+    "Defines ethics in risk management; explains how unapproved promises create risk; connects with a rebate policy and a speak-up process; above and beyond: annual sign-off by sales reps.",
+    "Defines the role of technology; explains fraud alerts, multi-factor login and training tools; connects to the fake invoice; above and beyond: tests employees with practice phishing emails.",
+    "Defines legal considerations; explains contract terms, data protection and consumer promises; connects with supplier contracts that include delivery penalties; above and beyond: legal review of rebate language."
+   ]
+  },
+  {
+   "id": "BSM-1",
+   "ev": "BSM",
+   "n": 1,
+   "area": "Marketing-Information Management",
+   "scenario": 1,
+   "title": "Why do customers leave after one clean?",
+   "company": "SPARKLE & SHINE PRO CLEANING",
+   "you": "the marketing coordinator",
+   "judge": "the owner",
+   "where": "the owner’s office",
+   "situation": [
+    "SPARKLE & SHINE PRO CLEANING provides home cleaning in three suburbs. New customers book easily through an online form, often with a first-clean discount.",
+    "The owner has noticed a problem: about 40 percent of new customers never book a second cleaning. The owner has guesses (price, scheduling, quality, the discount attracting bargain hunters) but no real information, and the company has never surveyed customers.",
+    "The owner has asked you, the marketing coordinator, to design a way to find out why customers don’t return and to explain how the company would use what it learns."
+   ],
+   "ask": "Design a plan to gather and use information about why first-time customers don’t book again.",
+   "open": "The owner will greet you and ask for your plan. The owner will end the role-play by thanking you.",
+   "pis": [
+    "Explain the nature of marketing research",
+    "Describe methods of collecting primary data",
+    "Explain the difference between primary and secondary data",
+    "Describe ways to avoid bias in research",
+    "Explain how businesses use customer data to make decisions"
+   ],
+   "jq": [
+    "Why can’t we just ask our cleaners what went wrong?",
+    "How soon after a cleaning should we ask for feedback?"
+   ],
+   "jqa": [
+    "Cleaners help, but they see only part of it and may be biased; customers’ own answers are needed.",
+    "Within 24 to 48 hours, while the visit is fresh, with a short survey and a follow-up call for those who don’t rebook."
+   ],
+   "sample": "Send a five-question survey 24 hours after every first clean, call a sample of customers who don’t rebook, compare results with booking data, and change one thing at a time.",
+   "look": [
+    "Defines marketing research; explains its purpose; connects to the 40 percent; above and beyond: research question.",
+    "Describes surveys, interviews and observation; chooses a survey and calls; above and beyond: sample questions.",
+    "Defines both; gives examples (customer survey versus industry reports); above and beyond: uses both.",
+    "Explains neutral wording and representative samples; above and beyond: someone other than the cleaner asks.",
+    "Explains turning data into action; connects to scheduling or pricing changes; above and beyond: tracks rebooking rate."
+   ]
+  },
+  {
+   "id": "BSM-2",
+   "ev": "BSM",
+   "n": 2,
+   "area": "Marketing-Information Management",
+   "title": "Northwood DECA Day: Is the medical market real?",
+   "company": "CLEARPATH CLEANING SERVICES",
+   "you": "the marketing coordinator",
+   "judge": "the owner of ClearPath Cleaning Services",
+   "where": "the owner's office at ClearPath Cleaning Services",
+   "situation": [
+    "CLEARPATH CLEANING SERVICES cleans offices for about 70 business clients in two counties. In the last year it lost three of its largest clients to a national competitor, and the owner wants to grow again by cleaning medical and dental offices, which pay more but have stricter cleaning standards.",
+    "The owner (judge) is ready to act fast: \"Let's just email a survey to every medical office in the county and see who wants us.\" The owner has already drafted three questions: (1) \"Don't you agree ClearPath is the best cleaning company in the area?\" (2) \"How much do you pay for cleaning and how happy are you with it?\" (3) \"Would you switch to a cheaper, better cleaning company?\"",
+    "Before spending any money, the owner wants your advice on how to find out whether medical offices are a real opportunity for ClearPath."
+   ],
+   "ask": "Recommend a research plan for deciding whether to enter the medical office market, including your feedback on the owner's draft questions.",
+   "open": "The owner will greet you and ask to hear your ideas. After you present and answer two questions, the owner will end the role-play by thanking you for your work.",
+   "pis": [
+    "Explain the nature of marketing research",
+    "Describe the need for marketing data",
+    "Identify sources of primary and secondary data",
+    "Describe data-collection methods",
+    "Evaluate questionnaire design"
+   ],
+   "src": "claude-bc",
+   "scenario": 1,
+   "jq": [
+    "Why not just send the survey? It's free and fast.",
+    "What would the research have to show for you to recommend entering the medical market?"
+   ]
+  },
+  {
+   "id": "ENT-1",
+   "ev": "ENT",
+   "n": 1,
+   "area": "Promotion",
+   "scenario": 1,
+   "title": "Microgreens at the door",
+   "company": "GREEN THUMB MICROGREENS",
+   "you": "a marketing consultant",
+   "judge": "the founder",
+   "where": "the founder’s greenhouse office",
+   "situation": [
+    "GREEN THUMB MICROGREENS grows microgreens in a small greenhouse and sells them to eight local restaurants and at two farmers markets. Restaurant chefs love the product, and market shoppers often ask whether they can buy it during the week.",
+    "The founder is launching a weekly home-delivery subscription: a box of three varieties for $15 a week, delivered within 15 miles. The goal is 100 subscribers in the first three months. The founder has $3,000 to spend on promotion and very little time.",
+    "The founder has asked you, a marketing consultant, to recommend how to promote the new subscription."
+   ],
+   "ask": "Recommend a promotional plan to reach 100 subscribers in three months with a $3,000 budget.",
+   "open": "The founder will greet you and ask to hear your plan. The founder will end the role-play by thanking you.",
+   "pis": [
+    "Explain the role of promotion in a new business",
+    "Describe the elements of the promotional mix",
+    "Explain the use of social media to promote a small business",
+    "Explain the importance of a consistent brand message",
+    "Explain how to evaluate whether promotion is working"
+   ],
+   "jq": [
+    "Should I give away free boxes to get started?",
+    "Which part of the plan would you cut if the budget drops to $1,500?"
+   ],
+   "jqa": [
+    "A limited number of free trial boxes to likely buyers (market regulars) can work if each has a sign-up code.",
+    "Keep low-cost, high-return items (market sign-ups, referrals, social media) and cut paid ads first."
+   ],
+   "sample": "Turn farmers market shoppers into subscribers with sign-up cards and samples, partner with restaurant chefs for social content, add a refer-a-friend credit, and track sign-ups by source.",
+   "look": [
+    "Defines promotion; explains building awareness for a new product; connects to the subscription; above and beyond: launch goal.",
+    "Describes advertising, sales promotion, personal selling and publicity; picks a mix; above and beyond: budget by element.",
+    "Explains low-cost reach and sharing; connects to chefs and recipes; above and beyond: posting schedule.",
+    "Explains that one clear message builds recognition; offers a sample tagline; above and beyond: same look on box and posts.",
+    "Explains tracking sign-ups by source and cost per subscriber; above and beyond: weekly review."
+   ]
+  },
+  {
+   "id": "ENT-2",
+   "ev": "ENT",
+   "n": 2,
+   "area": "Entrepreneurship",
+   "title": "Northwood DECA Day: Choosing the next venture",
+   "company": "COPPER KETTLE COFFEE",
+   "you": "the owner of Copper Kettle Coffee",
+   "judge": "the business advisor at the regional Small Business Development Center",
+   "where": "a meeting at the Small Business Development Center",
+   "situation": [
+    "You opened COPPER KETTLE COFFEE three years ago in a small downtown storefront. The café is profitable, has a loyal following and is known for its house cold brew. You have $15,000 in savings and want to start a second venture.",
+    "You are weighing three ideas: (1) a mobile coffee trailer for weddings, festivals and high school sports, (2) selling bottled Copper Kettle cold brew to local grocery stores, and (3) a monthly coffee-bean subscription shipped to customers' homes.",
+    "You have a meeting with a business advisor (judge) at the Small Business Development Center, who can help you apply for a small business loan if you choose a venture that makes sense."
+   ],
+   "ask": "Present which venture you would pursue, why it is the best opportunity, and how you would fund it.",
+   "open": "The café is profitable, has a loyal following and is known for its house cold brew. You have $15,000 in savings and want to start a second venture. You are weighing three ideas: (1) a mobile coffee trailer for weddings, festivals and high school sports, (2) selling bottled Copper Kettle cold brew to local grocery stores, and (3) a monthly coffee-bean subscription shipped to customers' homes. You have a meeting with a business advisor will greet you and ask to hear your ideas. After you present and answer two questions, the café is profitable, has a loyal following and is known for its house cold brew. You have $15,000 in savings and want to start a second venture. You are weighing three ideas: (1) a mobile coffee trailer for weddings, festivals and high school sports, (2) selling bottled Copper Kettle cold brew to local grocery stores, and (3) a monthly coffee-bean subscription shipped to customers' homes. You have a meeting with a business advisor will end the role-play by thanking you for your work.",
+   "pis": [
+    "Determine opportunities for venture creation",
+    "Describe idea-generation methods",
+    "Generate venture ideas",
+    "Determine feasibility of venture ideas",
+    "Describe processes used to acquire adequate financial resources for venture creation/start-up"
+   ],
+   "jq": [
+    "What is the biggest risk in the venture you chose, and how will you reduce it?",
+    "Why should a lender trust you with a loan?"
+   ],
+   "src": "claude-bc",
+   "scenario": 2
+  },
+  {
+   "id": "FMS-1",
+   "ev": "FMS",
+   "n": 1,
+   "area": "Economics",
+   "scenario": 1,
+   "title": "The discount grocer down the road",
+   "company": "FAMILY FARE MARKET",
+   "you": "the store manager",
+   "judge": "the owner",
+   "where": "the owner’s office",
+   "situation": [
+    "FAMILY FARE MARKET is an independent grocery store known for its meat counter, bakery and friendly service. It has served its town for 30 years.",
+    "In the past six months, egg and beef prices have swung sharply, and a national discount grocer opened two miles away. Store data shows customers buying more store-brand items, fewer premium cuts, and making smaller trips. Sales are down 6 percent.",
+    "The owner is worried and has asked you, the store manager, to explain what is happening and recommend how the store should respond."
+   ],
+   "ask": "Explain the economic forces affecting the store and recommend how it should respond.",
+   "open": "The owner will greet you and ask what you think is going on. The owner will end the role-play by thanking you.",
+   "pis": [
+    "Explain the principles of supply and demand",
+    "Explain how inflation affects consumer buying",
+    "Describe types of competition",
+    "Explain how consumers respond to price changes",
+    "Explain the role of the consumer in a market economy"
+   ],
+   "jq": [
+    "Should we try to match the discount grocer’s prices?",
+    "What should we do the next time egg prices jump?"
+   ],
+   "jqa": [
+    "Match on a few key everyday items that customers compare, and compete on service, quality and the meat counter for the rest.",
+    "Explain the reason to customers, offer substitutes, and adjust orders to avoid waste."
+   ],
+   "sample": "Match prices on a short list of everyday items, expand the store brand, promote value meals from the meat counter and bakery, and use service as the difference.",
+   "look": [
+    "Defines supply and demand; explains egg and beef swings; above and beyond: how supply shocks move price.",
+    "Defines inflation; explains trading down; connects to store brands; above and beyond: value messaging.",
+    "Describes direct and indirect competition; connects to the discount grocer; above and beyond: comparison of strengths.",
+    "Explains price sensitivity and substitutes; connects to smaller trips; above and beyond: key-item list.",
+    "Explains that consumer choices decide what businesses sell; above and beyond: customer feedback program."
+   ]
+  },
+  {
+   "id": "FMS-2",
+   "ev": "FMS",
+   "n": 2,
+   "area": "Promotion",
+   "title": "Northwood DECA Day: The FreshWay Kitchen launch",
+   "company": "FRESHWAY MARKET",
+   "you": "the marketing manager",
+   "judge": "the vice president of marketing",
+   "where": "a planning meeting at company headquarters",
+   "situation": [
+    "FRESHWAY MARKET is a six-store regional grocery chain known for fresh produce and friendly service. In March it will launch FreshWay Kitchen, a line of store-made, ready-to-heat dinners priced at $8.99 to $11.99. A large national grocer nearby already sells a similar line and promotes it heavily.",
+    "The vice president of marketing (judge) has a $25,000 budget for the first three months of the launch. A local food influencer with 90,000 followers has offered to post about FreshWay Kitchen in exchange for free meals and $3,000, and has suggested leaving out any \"ad\" label because \"it looks more natural.\"",
+    "The vice president wants your recommendation for how to promote the launch."
+   ],
+   "ask": "Present a promotional plan for the FreshWay Kitchen launch and advise the vice president on the influencer offer.",
+   "open": "The vice president of marketing will greet you and ask to hear your ideas. After you present and answer two questions, the vice president of marketing will end the role-play by thanking you for your work.",
+   "pis": [
+    "Explain the types of promotion",
+    "Identify the elements of the promotional mix",
+    "Explain the nature of a promotional plan",
+    "Explain the use of social media for digital marketing",
+    "Describe the use of business ethics in promotion"
+   ],
+   "jq": [
+    "The influencer post would reach 90,000 people. Why does the label matter?",
+    "How will we know which parts of the promotion worked?"
+   ],
+   "src": "claude-bc",
+   "scenario": 2
+  },
+  {
+   "id": "HRM-1",
+   "ev": "HRM",
+   "n": 1,
+   "area": "Human Resource Management",
+   "scenario": 1,
+   "title": "The 90-day exit door",
+   "company": "NORTHSHORE LOGISTICS",
+   "you": "the human resources manager",
+   "judge": "the vice president of operations",
+   "where": "the vice president’s office",
+   "situation": [
+    "NORTHSHORE LOGISTICS runs a large warehouse that stores and ships products for online retailers. It employs 220 warehouse associates on three shifts.",
+    "Turnover is a serious problem: 45 percent of new associates leave within their first 90 days. Exit comments mention a confusing first day, little training before working on the floor, and supervisors who are too busy to help. Each replacement costs the company about $4,000 to recruit and train. The busy holiday season begins in six weeks.",
+    "The vice president of operations has asked you, the human resources manager, to recommend a plan to keep new associates."
+   ],
+   "ask": "Recommend a plan to reduce turnover among new warehouse associates before the holiday season.",
+   "open": "The vice president will greet you and ask for your plan. The vice president will end the role-play by thanking you.",
+   "pis": [
+    "Explain the nature of human resource management",
+    "Explain the importance of employee orientation",
+    "Describe strategies to retain employees",
+    "Explain the role of training and development",
+    "Explain the purpose of performance feedback"
+   ],
+   "jq": [
+    "We are hiring 60 people for the holidays. How do we fit all this in six weeks?",
+    "How will we know the plan is working?"
+   ],
+   "jqa": [
+    "Start with the first day and first week (the biggest drop-off) and a peer trainer program; add the rest after peak.",
+    "Track 30-, 60- and 90-day retention, early exit reasons and cost per hire against the current 45 percent."
+   ],
+   "sample": "A structured first week (orientation, shadowing, a peer trainer), a 30-day check-in, and simple feedback from supervisors, with retention tracked at 30, 60 and 90 days.",
+   "look": [
+    "Defines HRM as managing people from hiring to exit; connects to turnover; above and beyond: cost of turnover.",
+    "Explains orientation’s purpose; connects to the confusing first day; above and beyond: first-day checklist.",
+    "Describes recognition, pay, schedules and belonging; above and beyond: 90-day bonus or milestone.",
+    "Explains training before floor work; above and beyond: peer trainers with a stipend.",
+    "Explains regular feedback; connects to busy supervisors; above and beyond: short weekly check-ins."
+   ]
+  },
+  {
+   "id": "HRM-2",
+   "ev": "HRM",
+   "n": 2,
+   "area": "Human Resource Management",
+   "title": "Northwood DECA Day: Staffing the new location",
+   "company": "BRICKHOUSE BURGER CO.",
+   "you": "the human resources manager",
+   "judge": "the chief operating officer (COO)",
+   "where": "the COO's office at the Brickhouse Burger Co. corporate office",
+   "situation": [
+    "BRICKHOUSE BURGER CO. is a fast-casual restaurant company with 12 locations. A 13th location opens in eight weeks and needs 35 new employees, most of them part-time high school and college students.",
+    "Across the company, 48% of new employees quit within their first 90 days. Managers say new hires get a uniform and a schedule, then learn by watching. Employees say they don't know what is expected of them and never hear how they are doing until something goes wrong.",
+    "The COO (judge) wants the new location to be a model for the company and has asked you to recommend how Brickhouse should hire, welcome and evaluate its new team."
+   ],
+   "ask": "Recommend a plan for recruiting, orienting and evaluating the employees for the new location that reduces early turnover.",
+   "open": "The COO will greet you and ask to hear your ideas. After you present and answer two questions, the COO will end the role-play by thanking you for your work.",
+   "pis": [
+    "Discuss the nature of human resources management",
+    "Recruit new employees",
+    "Orient new employees",
+    "Assess employee performance",
+    "Discuss the nature of human resources regulations"
+   ],
+   "src": "claude-bc",
+   "scenario": 1,
+   "jq": [
+    "Managers say they don't have time for a long orientation in a busy restaurant. What do you say?",
+    "Many of these hires are 16 and 17. What do we need to keep in mind?"
+   ]
+  },
+  {
+   "id": "MCS-1",
+   "ev": "MCS",
+   "n": 1,
+   "area": "Promotion",
+   "title": "Northwood DECA Day: Launching e-bikes",
+   "company": "BLUEWATER BIKE SHARE",
+   "you": "the account manager at the city's advertising agency",
+   "judge": "the program director of Bluewater Bike Share",
+   "where": "a client meeting at the Bluewater Bike Share office",
+   "situation": [
+    "BLUEWATER BIKE SHARE is a nonprofit bike-share program with 300 bikes at 40 stations in a mid-sized lakeshore city. In April it will add 150 electric bikes, which cost riders $0.20 more per minute than standard bikes.",
+    "Ridership is strong with college students but weak with commuters and older adults, who the program director (judge) believes would ride if they knew e-bikes make hills and longer trips easy. The program director has a $40,000 launch budget and wants ads on city buses, a website and social media.",
+    "The program's board wants the ads to say e-bikes are \"zero emission\" and \"the fastest way across town,\" but no one has checked whether those claims are true."
+   ],
+   "ask": "Present a communications plan for the e-bike launch and advise the program director on the proposed ad claims.",
+   "open": "The program director of Bluewater Bike Share will greet you and ask to hear your ideas. After you present and answer two questions, the program director of Bluewater Bike Share will end the role-play by thanking you for your work.",
+   "pis": [
+    "Explain types of advertising media",
+    "Explain components of advertisements",
+    "Describe word of mouth channels used to communicate with targeted audiences",
+    "Describe the use of technology in the promotion function",
+    "Describe the regulation of promotion"
+   ],
+   "jq": [
+    "The board really likes \"fastest way across town.\" Can we keep it?",
+    "Commuters are busy. How do we get them to actually try an e-bike?"
+   ],
+   "src": "claude-bc"
+  },
+  {
+   "id": "SEM-1",
+   "ev": "SEM",
+   "n": 1,
+   "area": "Market Planning",
+   "scenario": 1,
+   "title": "A fall season of comedy",
+   "company": "DOWNRIVER AMPHITHEATER",
+   "you": "the marketing manager",
+   "judge": "the general manager",
+   "where": "the general manager’s office",
+   "situation": [
+    "DOWNRIVER AMPHITHEATER is a 3,000-seat outdoor venue that hosts summer concerts. Its audience is mostly adults ages 30 to 55 who come for classic rock and country shows.",
+    "To use the venue in September and October, the general manager has booked an eight-night fall comedy series with heated seating sections and food trucks. Comedy fans in the region skew younger, and many have never heard of the venue. The goal is to average 1,800 tickets per show.",
+    "The general manager has asked you, the marketing manager, to build a marketing plan for the fall series."
+   ],
+   "ask": "Create a marketing plan to average 1,800 tickets per show for the eight-night fall comedy series.",
+   "open": "The general manager will greet you and ask to hear your plan. The general manager will end the role-play by thanking you.",
+   "pis": [
+    "Explain the concept of marketing strategies",
+    "Explain the nature of target marketing",
+    "Explain the components of a marketing plan",
+    "Explain the importance of setting marketing objectives",
+    "Explain how to budget for marketing activities"
+   ],
+   "jq": [
+    "How will we reach comedy fans who have never heard of us?",
+    "What would you do if the first two shows sell under 1,000 tickets?"
+   ],
+   "jqa": [
+    "Go where they are: comedy podcasts and creators, short-form video, and partners such as local colleges and breweries.",
+    "Review sales by channel, shift spending to what works, add a two-show discount or group offer."
+   ],
+   "sample": "Target younger comedy fans with creator and podcast promotion, a season pass and group packages, and a cozy fall-night experience, tracking sales by channel each week.",
+   "look": [
+    "Defines strategy; connects to a new audience; above and beyond: phases before and during the series.",
+    "Explains segmentation; picks comedy fans 21 to 35; above and beyond: second segment of current concert fans.",
+    "Describes analysis, objectives, strategy, budget and evaluation; above and beyond: one-page plan.",
+    "Explains SMART objectives; uses 1,800 per show; above and beyond: weekly sales goals.",
+    "Explains budgeting methods; allocates by channel; above and beyond: reserve for best performers."
+   ]
+  },
+  {
+   "id": "SEM-2",
+   "ev": "SEM",
+   "n": 2,
+   "area": "Market Planning",
+   "title": "Northwood DECA Day: Next season's fans",
+   "company": "GREAT LAKES THUNDER",
+   "you": "the director of marketing",
+   "judge": "the team president",
+   "where": "the team president's office at the arena",
+   "situation": [
+    "The GREAT LAKES THUNDER is a minor-league hockey team that plays 36 home games a season in a 5,200- seat arena. Average attendance has fallen to 62% of capacity. Most season ticket holders are over 50, and many have been coming since the team started 20 years ago.",
+    "A new entertainment complex with bowling, arcade games and live music opened ten minutes away and is drawing families and young adults on Friday and Saturday nights, the same nights the Thunder plays most home games.",
+    "The team president (judge) wants a plan for next season that identifies which new fans the Thunder should go after and how to win them."
+   ],
+   "ask": "Recommend which market segments the Thunder should target next season and the marketing strategy to attract them.",
+   "open": "The GREAT LAKES THUNDER is a minor-league hockey team that plays 36 home games a season in a 5,200- seat arena. Average attendance has fallen to 62% of capacity. Most season ticket holders are over 50, and many have been coming since the team started 20 years ago. A new entertainment complex with bowling, arcade games and live music opened ten minutes away and is drawing families and young adults on Friday and Saturday nights, the same nights the Thunder plays most home games. The team president will greet you and ask to hear your ideas. After you present and answer two questions, the GREAT LAKES THUNDER is a minor-league hockey team that plays 36 home games a season in a 5,200- seat arena. Average attendance has fallen to 62% of capacity. Most season ticket holders are over 50, and many have been coming since the team started 20 years ago. A new entertainment complex with bowling, arcade games and live music opened ten minutes away and is drawing families and young adults on Friday and Saturday nights, the same nights the Thunder plays most home games. The team president will end the role-play by thanking you for your work.",
+   "pis": [
+    "Explain the concept of market and market identification",
+    "Identify market segments",
+    "Select target market",
+    "Conduct SWOT analysis for use in the marketing planning process",
+    "Explain the concept of marketing strategies"
+   ],
+   "jq": [
+    "Why not just lower ticket prices for everyone?",
+    "How do we attract new fans without upsetting our loyal season ticket holders?"
+   ],
+   "src": "claude-bc",
+   "scenario": 1
+  }
+ ]
+}
