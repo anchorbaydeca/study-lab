@@ -235,10 +235,10 @@
    "ask": "Present a first-week plan that builds the interns’ professional habits from day one.",
    "open": "The operations manager will greet you, thank you for coming, and ask to hear your plan for the interns’ first week. The operations manager will end the role-play by thanking you for your work.",
    "pis": [
-    "Explain why a positive attitude matters at work",
-    "Demonstrate how to set personal goals",
-    "Explain the need for ongoing learning on the job",
-    "Describe ways to manage time at work"
+    "Analyze employer expectations in the business environment",
+    "Set personal goals",
+    "Demonstrate systematic behavior",
+    "Follow rules of conduct"
    ],
    "jq": [
     "How will we know by the end of the summer whether the plan worked?",
@@ -250,10 +250,10 @@
    ],
    "sample": "A first-week ‘Pro Week’: day-one expectations and a written goal for each intern, a weekly planner, a supervisor buddy, and a Friday check-in that sets week-two goals.",
    "look": [
-    "Defines attitude as the outlook a worker brings; explains that it shows in punctuality and follow-through; connects to last summer’s late arrivals; above and beyond: models it through supervisors.",
-    "Defines a SMART goal; shows how each intern writes one on day one; connects goals to deadlines in the print shop; above and beyond: weekly goal check-ins.",
-    "Explains that skills grow through feedback and training; connects to short daily skill sessions in each department; above and beyond: interns teach one skill to the group by Friday.",
-    "Describes planners, priority lists and breaking work into steps; connects to missed print deadlines; above and beyond: a shared deadline board in each department."
+    "Defines employer expectations (on time, reliable, meets deadlines, gives notice); connects to last summer's late arrivals and the intern who left; above and beyond: a one-page expectations sheet each intern signs on day one.",
+    "Defines a personal goal and the SMART test; connects with each intern writing a goal on day one and reviewing it at the Friday check-in.",
+    "Defines systematic behavior as planning and organizing work; connects with a weekly planner for print-order deadlines; above and beyond: a deadline board in the print shop.",
+    "Defines rules of conduct (attendance, phones, dress, notice); explains why they protect customers and coworkers; connects with a supervisor buddy who models them."
    ]
   },
   {
@@ -303,10 +303,10 @@
    "ask": "Explain why the shop is short on cash while sales are up, and recommend how the owner should decide on, and pay for, the new station.",
    "open": "The owner will begin by greeting you and asking what you think is going on with the shop’s money. The owner will end the role-play by thanking you for your advice.",
    "pis": [
-    "Explain the difference between profit and cash flow",
-    "Explain the purposes of a budget",
-    "Describe sources of financing for a small business",
-    "Explain the importance of accurate financial records"
+    "Describe the need for financial information",
+    "Maintain financial records",
+    "Explain the purposes and importance of credit",
+    "Make responsible financial decisions"
    ],
    "jq": [
     "If we do buy the station, how will we know it was worth the money?",
@@ -318,10 +318,10 @@
    ],
    "sample": "Build a monthly cash-flow budget first, shorten layaway terms, then finance the station with a small equipment loan or lease once the budget shows the payments fit.",
    "look": [
-    "Defines profit and cash flow; explains that layaway and prepaid inventory delay cash; connects to ‘busy but broke’; above and beyond: a 90-day cash forecast.",
-    "Defines a budget as a plan for money in and out; explains planning and control; connects to timing the purchase; above and beyond: a cash reserve target.",
-    "Describes savings, loans, equipment leasing and investors; compares cost and risk; connects to the $9,000 station; above and beyond: matches loan payments to added repair income.",
-    "Explains that records show where money goes and support loan applications; connects to the shoebox; above and beyond: monthly review with the owner."
+    "Defines financial information (cash flow, profit, budgets); explains how sales can rise while cash runs short (layaway, prepaid inventory); connects with a monthly cash-flow budget.",
+    "Defines financial records; explains why receipts in a shoebox hide where cash goes; connects with recording every sale, layaway payment and expense weekly.",
+    "Defines credit; explains how an equipment loan or lease spreads the $9,000 cost; connects with paying it from faster repairs; above and beyond: compares the payment to the added repair revenue.",
+    "Defines a responsible financial decision (weigh costs, benefits and timing); connects with buying the station only when the budget shows the payment fits."
    ]
   },
   {
@@ -382,10 +382,10 @@
    "ask": "Propose a plan that prepares new student tellers and keeps them on the team for the full school year.",
    "open": "The branch manager will greet you and ask for your ideas on preparing and keeping new student tellers. The branch manager will end the role-play by thanking you.",
    "pis": [
-    "Describe how to make a strong first impression",
-    "Explain the role of mentors in career growth",
-    "Identify career paths in financial services",
-    "Demonstrate responsible behavior at work"
+    "Maintain appropriate personal appearance",
+    "Follow chain of command",
+    "Explain employment opportunities in business",
+    "Adhere to company protocols and policies"
    ],
    "jq": [
     "How would you explain to a new teller why confidentiality matters so much here?",
@@ -397,10 +397,10 @@
    ],
    "sample": "A three-part plan: a first-shift checklist and dress and greeting standards, a senior-teller mentor for every new hire, and a monthly career talk with credit union staff.",
    "look": [
-    "Defines first impression; explains greeting, eye contact, dress and preparation; connects to new tellers’ first shift; above and beyond: a practiced greeting script.",
-    "Defines a mentor; explains how mentors share know-how and confidence; connects to ‘didn’t know who to ask’; above and beyond: pairs by schedule.",
-    "Names careers such as loan officer, member service, financial advisor; connects teller skills to each; above and beyond: job-shadow day at the main branch.",
-    "Explains reliability, honesty and confidentiality; connects to cash handling and member data; above and beyond: a signed teller code of conduct."
+    "Defines appropriate workplace appearance; connects with dress and greeting standards before the first shift.",
+    "Defines chain of command; explains who to ask and when; connects with a senior-teller mentor and a posted \"who to ask\" chart.",
+    "Names careers in financial services (member service, lending, marketing, technology); connects with a monthly career talk with credit union staff.",
+    "Defines protocols and policies; explains why they protect members' money and privacy; connects with a first-shift checklist; above and beyond: a short policy check before the first solo shift."
    ]
   },
   {
@@ -450,10 +450,10 @@
    "ask": "Recommend a plan to improve communication with guests and staff during the renovation.",
    "open": "The general manager will greet you and ask how the resort can fix its communication problems. The general manager will end the role-play by thanking you for your ideas.",
    "pis": [
-    "Explain the nature of effective communication",
-    "Demonstrate active listening",
-    "Explain how to choose the right channel for a message",
-    "Write clear, brief messages"
+    "Employ communication styles appropriate to target audience",
+    "Write informational messages",
+    "Provide legitimate responses to inquiries",
+    "Participate in a staff meeting"
    ],
    "jq": [
     "What should a desk agent say to a guest who is angry about the noise?",
@@ -465,10 +465,10 @@
    ],
    "sample": "Tell guests before arrival (email and text), post one daily update at the desk and on room TVs, and hold a short staff huddle each morning so everyone gives the same answer.",
    "look": [
-    "Defines communication as sender, message, channel, receiver and feedback; connects to staff giving different answers; above and beyond: one ‘source of truth’.",
-    "Explains hearing versus listening; models restating and asking questions; connects to upset guests; above and beyond: training role-play for desk staff.",
-    "Explains matching channel to audience and urgency; email before arrival, text for same-day changes, signs on site; above and beyond: guest’s preferred channel at booking.",
-    "Explains plain language and short sentences; gives a sample pre-arrival message; above and beyond: a template staff can reuse."
+    "Defines adapting style to the audience; connects with friendly, apologetic guest messages and short, specific staff updates.",
+    "Defines an informational message (who, what, when, why); connects with a pre-arrival email and text about construction and pool hours.",
+    "Defines a legitimate response (accurate, honest, consistent); connects with one daily fact sheet so every staff member gives the same answer.",
+    "Defines an effective staff meeting; connects with a five-minute morning huddle on the day's changes; above and beyond: each desk agent signs off on the update."
    ]
   },
   {
@@ -529,10 +529,10 @@
    "ask": "Recommend ways to strengthen customer relationships so customers choose the store over online delivery.",
    "open": "The store manager will greet you and ask for your ideas to keep customers coming back. The store manager will end the role-play by thanking you.",
    "pis": [
-    "Explain the nature of positive customer relations",
-    "Demonstrate a customer-service mindset",
-    "Explain how employees reinforce the company’s image",
-    "Explain how to handle a difficult customer"
+    "Demonstrate a customer service mindset",
+    "Develop rapport with customers",
+    "Respond to customer inquiries",
+    "Reinforce service orientation through communication"
    ],
    "jq": [
     "What would you say to a customer who tells you the website is cheaper?",
@@ -544,10 +544,10 @@
    ],
    "sample": "Launch a pet profile loyalty club that remembers each pet’s food and birthday, offer free local delivery for members, and train staff to give advice the website can’t.",
    "look": [
-    "Defines customer relations as the bond between a business and its customers; explains trust and repeat business; connects to long-time customers; above and beyond: pet profiles.",
-    "Explains putting the customer’s needs first; gives a greeting and follow-up example; above and beyond: staff empowered to fix problems on the spot.",
-    "Explains that every employee is the brand to the customer; connects to grooming staff; above and beyond: a shared service promise.",
-    "Explains listen, apologize, solve and follow up; connects to price complaints; above and beyond: a follow-up call or note."
+    "Defines a customer service mindset; connects with staff who advise on each pet's needs instead of just ringing up a sale.",
+    "Defines rapport; connects with pet profiles that remember names, food and birthdays; above and beyond: a birthday treat for members.",
+    "Defines responding to inquiries promptly and knowledgeably; connects with nutrition advice the website cannot give.",
+    "Defines reinforcing service through communication; connects with follow-up messages and member texts that keep the store top of mind."
    ]
   },
   {
@@ -608,10 +608,10 @@
    "ask": "Explain the risks the customer faces and recommend a plan to protect against them.",
    "open": "The customer will greet you, explain the situation, and ask what you recommend. The customer will end the role-play by thanking you.",
    "pis": [
-    "Explain the purpose of insurance",
-    "Describe common types of insurance coverage",
-    "Explain how deductibles and premiums affect insurance costs",
-    "Explain the importance of an emergency fund"
+    "Recommend types of insurance needed by people with different characteristics",
+    "Discuss why most states mandate auto liability coverage",
+    "Research factors that result in lower auto insurance premiums",
+    "Identify factors that influence the cost of renter's insurance and homeowners' insurance"
    ],
    "jq": [
     "Why shouldn’t I just pick the cheapest auto policy?",
@@ -623,10 +623,10 @@
    ],
    "sample": "Keep required auto coverage and add collision because of the loan, buy renters insurance, raise the deductible to an amount the customer can pay, and build the emergency fund to cover it.",
    "look": [
-    "Defines insurance as transferring risk for a premium; explains pooling; connects to the friend’s theft; above and beyond: insure what you can’t afford to lose.",
-    "Describes auto (liability, collision, comprehensive), renters and health; connects to the car loan and apartment; above and beyond: asks about the employer’s health plan.",
-    "Defines premium and deductible; explains the trade-off; connects to the $600 savings; above and beyond: compares two quotes.",
-    "Explains self-insuring small losses; connects deductible to the fund; above and beyond: automatic transfer each payday."
+    "Recommends coverage that fits this customer (auto with collision because of the loan, renters, health through work) and explains why life insurance can wait.",
+    "Explains that liability coverage pays for harm the driver causes to others and is required by law; connects with keeping the required coverage.",
+    "Names factors that lower premiums (driving record, higher deductible, safe-driving course, discounts, comparing quotes); connects with the customer's budget.",
+    "Names cost factors (coverage amount, deductible, location, value of belongings); connects with the friend's stolen laptop and bike."
    ]
   },
   {
@@ -693,11 +693,11 @@
    ],
    "open": "The owner will begin the role-play by greeting your team and asking for your recommendations. The owner will end the role-play by thanking your team for its work.",
    "pis": [
-    "Explain the nature of operations",
-    "Explain the purpose of quality control",
-    "Explain the role of inventory control",
-    "Describe the purchasing process",
-    "Explain how scheduling affects productivity"
+    "Explain the concept of production",
+    "Identify quality-control measures",
+    "Maintain inventory of supplies",
+    "Explain the nature and scope of purchasing",
+    "Streamline work processes"
    ],
    "jq": [
     "What is the first thing you would change next Monday?",
@@ -709,11 +709,11 @@
    ],
    "sample": "Add a second shift with cross-trained bakers, use standard recipes with checkpoints for quality, set reorder points and a weekly purchasing routine, and track on-time delivery and waste daily.",
    "look": [
-    "Defines operations as turning inputs into goods and services; connects to baking, packing and delivery; above and beyond: maps the morning flow.",
-    "Defines quality control; explains checkpoints and standards; connects to 9 percent waste; above and beyond: a daily waste log.",
-    "Explains tracking stock so supplies are on hand without excess; connects to the flour stockout; above and beyond: reorder points.",
-    "Describes identify need, choose supplier, order, receive, pay; connects to doubled volume; above and beyond: a second supplier as backup.",
-    "Explains matching people and equipment to demand; connects to missed deliveries; above and beyond: staggered shifts and a third van."
+    "Defines production (turning inputs into goods); connects with doubling output by adding a second shift.",
+    "Defines quality-control measures; connects with standard recipes, checkpoints and tracking the 9% waste.",
+    "Defines maintaining supply inventory; connects with reorder points so flour never runs out again.",
+    "Defines purchasing and its scope; connects with a weekly purchasing routine and supplier terms for double volume.",
+    "Defines streamlining; connects with cross-training, delivery routes and a production schedule that meets morning deliveries."
    ]
   },
   {
@@ -790,10 +790,10 @@
    "open": "The vice president will greet your team and ask for your recommendations. The vice president will end the role-play by thanking your team.",
    "pis": [
     "Explain the principles of supply and demand",
-    "Explain how price changes affect demand",
-    "Explain how inflation affects consumers and businesses",
-    "Explain the impact of international trade on business",
-    "Explain the concept of opportunity cost"
+    "Describe the economic impact of inflation on business",
+    "Discuss the measure of consumer spending as an economic indicator",
+    "Identify the effects of global trade on retailing",
+    "Explain current retail trends driven by global trade"
    ],
    "jq": [
     "Should we just raise prices 15 percent to cover the cost?",
@@ -805,11 +805,11 @@
    ],
    "sample": "Buy deeper in basics customers still need and shallower in trend items, spread price increases where demand is less sensitive, and test a domestic or lower-cost supplier for core cotton items.",
    "look": [
-    "Defines supply and demand; explains how cost increases shift supply; connects to cotton goods; above and beyond: a chart of expected price effects.",
-    "Defines price elasticity; explains basics versus trend items; connects to fewer items per trip; above and beyond: price tests in two stores.",
-    "Defines inflation; explains pressure on budgets and costs; connects to gas and groceries; above and beyond: value messaging.",
-    "Explains imports, trade costs and sourcing; connects to the 15 percent; above and beyond: a second sourcing country or domestic option.",
-    "Defines opportunity cost; explains choosing where to spend the open-to-buy; above and beyond: ranks categories by return."
+    "Defines supply and demand; explains higher costs and softer demand; connects with buying deeper in basics and shallower in trend items.",
+    "Defines inflation; explains the squeeze on families' budgets and on Thread & Tide's costs; connects with selective price increases.",
+    "Defines consumer spending as an indicator; connects with fewer items per trip and more sale items in the sales data.",
+    "Names effects of global trade on retailers (costs, assortment, lead times); connects with the 15% rise in imported cotton costs.",
+    "Names trends such as diversifying or moving suppliers closer to home; connects with testing a domestic or lower-cost supplier for core cotton items."
    ]
   },
   {
@@ -886,10 +886,10 @@
    "open": "The owner will greet your team and ask to hear your marketing plan. The owner will end the role-play by thanking your team.",
    "pis": [
     "Explain the concept of marketing strategies",
-    "Explain the nature of target marketing",
-    "Describe the elements of the marketing mix",
-    "Explain the purpose of a marketing budget",
-    "Explain how to measure marketing results"
+    "Develop customer profile",
+    "Set marketing goals and objectives",
+    "Forecast sales for marketing plan",
+    "Develop marketing plan"
    ],
    "jq": [
     "What if the sports complex is slower than expected the first month?",
@@ -901,11 +901,11 @@
    ],
    "sample": "Target sports families and coaches first, partner with the complex on tournament-day bundles, use a loyalty app and opening-week events, and track daily counts weekly.",
    "look": [
-    "Defines a marketing strategy as target market plus marketing mix; connects to the storefront; above and beyond: phases for months 1–3.",
-    "Defines segmentation; explains choosing sports families, coaches and staff; above and beyond: second target of nearby workers.",
-    "Describes product, price, place and promotion choices; connects to a grab-and-go menu; above and beyond: tournament bundles.",
-    "Explains planning and controlling spending; splits the $8,000; above and beyond: a reserve to shift to what works.",
-    "Explains goals, tracking and adjusting; connects to 150 a day; above and beyond: weekly dashboard of counts and app sign-ups."
+    "Defines a marketing strategy (target market plus marketing mix); connects with a storefront strategy built around sports families.",
+    "Builds a profile of the core customer (parents and coaches on tournament days, their times and needs); connects with menu and hours.",
+    "Sets measurable goals tied to 150 customers a day in three months; connects with weekly checkpoints.",
+    "Estimates daily customers and sales by week, using tournament schedules and truck history; connects with the 150-a-day target.",
+    "Lays out the plan (target, mix, budget, timeline, measures); connects with complex partnerships, a loyalty app and opening-week events."
    ]
   },
   {
@@ -969,11 +969,11 @@
    ],
    "open": "The client will greet your team and ask for your advice. The client will end the role-play by thanking your team.",
    "pis": [
-    "Explain the role of the central bank",
-    "Explain how interest rates affect borrowers and savers",
-    "Describe the phases of the business cycle",
-    "Explain the effects of inflation",
-    "Explain how economic indicators guide decisions"
+    "Explain the economic impact of interest-rate fluctuations",
+    "Describe the economic impact of inflation on business",
+    "Determine the impact of business cycles on business activities",
+    "Determine factors affecting business risk",
+    "Determine the relationship between government and business"
    ],
    "jq": [
     "What if rates go down next year instead of up?",
@@ -985,11 +985,11 @@
    ],
    "sample": "Use part of the cash to pay down the variable-rate line, keep a reserve for slow months, and invest a small portion only after the reserve is in place; review quarterly.",
    "look": [
-    "Explains that the central bank sets policy rates to manage inflation and employment; connects to rate news; above and beyond: why it acts.",
-    "Explains that higher rates raise borrowing costs and reward savers; connects to the variable line; above and beyond: payment estimate.",
-    "Describes expansion, peak, contraction and trough; connects to delayed projects; above and beyond: signs of each phase.",
-    "Defines inflation; explains effects on costs and customer budgets; above and beyond: price clauses in contracts.",
-    "Names indicators such as inflation, unemployment and housing starts; explains how they guide timing; above and beyond: a short watch list."
+    "Explains how a rate increase raises the cost of the variable-rate line and raises returns on cash; connects with paying down part of the line.",
+    "Defines inflation; explains higher material prices and homeowners delaying projects; connects with the client's slower jobs.",
+    "Defines the business cycle; places remodeling in a slowdown; connects with a cash reserve for slow months.",
+    "Names the client's risks (fewer jobs, higher costs, rising rates); connects with holding a reserve and reviewing quarterly.",
+    "Explains how government, including the central bank's rate decisions, affects business; connects with planning for another rate increase."
    ]
   },
   {
@@ -1066,10 +1066,10 @@
    "open": "The owner will greet your team and ask for your recommendations. The owner will end the role-play by thanking your team.",
    "pis": [
     "Explain the principles of supply and demand",
-    "Describe types of competition",
-    "Explain how consumer income affects travel spending",
-    "Explain the concept of opportunity cost",
-    "Explain how the business cycle affects the hospitality industry"
+    "Describe the functions of prices in markets",
+    "Explain the concept of competition",
+    "Determine the impact of business cycles on business activities",
+    "Explain the relationship between the economy and hospitality and tourism"
    ],
    "jq": [
     "If I don’t lower my rates, won’t I lose guests to the new hotel?",
@@ -1081,11 +1081,11 @@
    ],
    "sample": "Hold summer rates, use demand-based winter packages, and differentiate on local experience (adults-focused stays, local partners, breakfast) rather than matching the chain on price.",
    "look": [
-    "Defines supply and demand; explains that 200 new rooms raise supply; connects to rates; above and beyond: forecasts by season.",
-    "Describes monopolistic and direct competition; explains differentiation; connects to boutique versus chain; above and beyond: competitor comparison.",
-    "Explains that lower real income cuts discretionary travel; connects to gas and food prices; above and beyond: value packages.",
-    "Defines opportunity cost; explains what a rate cut gives up; above and beyond: compares a cut with spending on experiences.",
-    "Describes the cycle; explains travel as sensitive to slowdowns; above and beyond: a plan for a slow year."
+    "Defines supply and demand; contrasts sold-out summer weekends with winter weekdays under 30%; connects with holding summer rates.",
+    "Defines the functions of prices (signal value, ration supply, earn profit); explains why a $20 cut may not win guests from a water-park hotel.",
+    "Defines price and non-price competition; connects with competing on local character, breakfast and service.",
+    "Defines the business cycle; explains that travelers trim trips in a slowdown; connects with value packages for drive-in guests.",
+    "Explains how gas and food prices and consumer income affect travel; connects with timing winter promotions."
    ]
   },
   {
@@ -1161,11 +1161,11 @@
    ],
    "open": "The chief executive officer will greet your team and ask for your recommendations. The chief executive officer will end the role-play by thanking your team.",
    "pis": [
-    "Explain the marketing concept",
-    "Describe the functions of marketing",
-    "Explain the role of marketing in building a brand",
-    "Explain the importance of understanding customer needs",
-    "Explain how marketing creates value for customers"
+    "Explain marketing and its importance in a global economy",
+    "Explain factors that influence customer/client/business buying behavior",
+    "Discuss the relationship between promotion and marketing",
+    "Describe connections between company actions and results (e.g., influencing consumer buying behavior, gaining market share, etc.)",
+    "Discuss actions employees can take to achieve the company's desired results"
    ],
    "jq": [
     "Won’t marketing to younger people turn off our loyal older customers?",
@@ -1177,11 +1177,11 @@
    ],
    "sample": "Keep the ‘trail-tested’ brand promise, add a winter story led by young athletes and creators, test pricing and bundles with the target age group, and measure new-customer sales.",
    "look": [
-    "Defines the marketing concept as meeting customer needs at a profit; connects to younger customers; above and beyond: customer research before launch.",
-    "Describes channel management, pricing, product, promotion, information management and selling; connects each to the launch; above and beyond: a function-by-function plan.",
-    "Explains that marketing shapes how customers see the brand; connects to flat sales; above and beyond: brand promise stays consistent.",
-    "Explains that research reveals needs and wants; connects to value and durability; above and beyond: a test group of young customers.",
-    "Explains form, time, place and possession value; connects to the winter line; above and beyond: rental or trade-in program."
+    "Defines marketing; explains its role in growing a business; connects with flat sales and the new winter line.",
+    "Names factors (value, durability, friends, creators); connects with what 16-to-28-year-olds say they want.",
+    "Explains that promotion is one part of the marketing mix; connects with creator-led promotion alongside product and price decisions.",
+    "Links specific actions (creator partnerships, bundles) to results (new-customer sales, share of younger buyers); connects with measuring them.",
+    "Names actions for the team (test pricing with the target group, keep the \"trail-tested\" promise); connects with protecting current customers."
    ]
   },
   {
@@ -1246,10 +1246,10 @@
    "open": "The team president will greet your team and ask to hear your marketing plan. The team president will end the role-play by thanking your team.",
    "pis": [
     "Explain the concept of marketing strategies",
-    "Explain the nature of target marketing",
-    "Explain the components of a marketing plan",
-    "Explain how to set measurable marketing goals",
-    "Explain the importance of a marketing budget"
+    "Describe the nature of target marketing in marketing communications",
+    "Explain the nature of marketing plans",
+    "Explain the role of situation analysis in the marketing planning process",
+    "Explain the nature of sales forecasts"
    ],
    "jq": [
     "How would you price a family package without hurting regular ticket sales?",
@@ -1261,11 +1261,11 @@
    ],
    "sample": "Target youth hockey families and schools with weeknight ‘Family Four Packs,’ use the renovated family zone as the centerpiece, and track family attendance game by game.",
    "look": [
-    "Defines strategy as target market plus mix; connects to families; above and beyond: different plans for weeknights and weekends.",
-    "Explains segmentation by age, interest and location; connects to youth hockey families; above and beyond: school partnerships.",
-    "Describes situation analysis, objectives, strategies, budget and evaluation; above and beyond: one-page plan.",
-    "Explains SMART goals; sets a family attendance target; above and beyond: game-by-game tracking.",
-    "Explains planning and controlling spending; splits the $60,000; above and beyond: reserve for the best channel."
+    "Defines a marketing strategy (target market plus marketing mix); connects with a family-focused weeknight strategy.",
+    "Defines target marketing; connects with youth hockey families and schools as the target.",
+    "Defines a marketing plan and its parts; connects with a 16-game plan with goals, tactics, budget and measures.",
+    "Defines situation analysis; connects with the renovation, price perception and low awareness of the family zone.",
+    "Defines a sales forecast; connects with projected family attendance game by game."
    ]
   },
   {
@@ -1329,11 +1329,11 @@
    ],
    "open": "The executive director will greet your team and ask to hear your campaign. The executive director will end the role-play by thanking your team.",
    "pis": [
-    "Explain the role of promotion in marketing",
-    "Describe the elements of the promotional mix",
-    "Explain the use of social media in promotion",
-    "Describe the elements of an effective advertisement",
-    "Explain the role of publicity and public relations"
+    "Explain the purpose of tourism promotion",
+    "Identify the elements of the promotional mix",
+    "Explain the use of social media for digital marketing",
+    "Explain the use of storytelling in promoting tourism",
+    "Identify types of public-relations activities"
    ],
    "jq": [
     "Why should someone drive three hours to the Thumb in February?",
@@ -1345,11 +1345,11 @@
    ],
    "sample": "A ‘Dark Skies & Bright Lanterns’ campaign: short-form video and creator trips, digital ads to metro Detroit and Lansing, press stories, and bookable winter packages with a promo code.",
    "look": [
-    "Defines promotion as communication to inform, persuade and remind; connects to low winter awareness; above and beyond: campaign goal.",
-    "Describes advertising, sales promotion, personal selling and publicity; chooses a mix; above and beyond: mix tied to the budget.",
-    "Explains reach, sharing and targeting; connects to dark-sky photos; above and beyond: creator visits.",
-    "Describes headline, visual, copy and call to action; gives a sample ad; above and beyond: promo code to track.",
-    "Explains earned media and relationships; connects to festival and dark-sky story; above and beyond: press trip."
+    "Defines the purpose (build awareness and the desire to visit); connects with changing how travelers see the Thumb in winter.",
+    "Names the elements; connects with video, digital ads, public relations and bookable packages within $40,000.",
+    "Explains social media's role; connects with short-form video and creator trips.",
+    "Explains storytelling; connects with a \"dark skies and bright lanterns\" story that makes winter feel special.",
+    "Names public-relations activities (press releases, media visits, events); connects with stories about the festival and the dark-sky park."
    ]
   },
   {
@@ -1420,11 +1420,11 @@
    "ask": "Recommend how KNOT & NEEDLE should improve and expand its hoodie line next year.",
    "open": "The owner will greet you and ask for your recommendation. The owner will end the role-play by thanking you.",
    "pis": [
-    "Explain the nature of product planning",
-    "Describe factors used to make product-mix decisions",
-    "Explain the concept of the product life cycle",
-    "Explain the importance of product quality",
-    "Explain the role of branding in product decisions"
+    "Explain the nature and scope of the product/service management function",
+    "Describe the uses of grades and standards in marketing",
+    "Identify product opportunities",
+    "Explain new product-development processes",
+    "Explain the nature of product/service branding"
    ],
    "jq": [
     "Which should we do first: fix quality or add new products?",
@@ -1436,11 +1436,11 @@
    ],
    "sample": "Fix fit and fabric first, add one recycled-fabric style as a test, then launch custom school and club orders with minimums, keeping the KNOT & NEEDLE label on all of it.",
    "look": [
-    "Defines product planning; explains deciding what to make, keep or drop; connects to the hoodie line; above and beyond: a timeline.",
-    "Describes customer demand, cost, competition and fit with the brand; applies to three options; above and beyond: a simple scoring grid.",
-    "Describes introduction, growth, maturity and decline; places the hoodie in growth or maturity; above and beyond: how to extend it.",
-    "Explains that quality drives returns, reviews and repeat sales; connects to 14 percent returns; above and beyond: wash testing.",
-    "Explains brand identity and private label; connects to custom orders; above and beyond: co-branded labels."
+    "Defines product/service management; connects with deciding what to fix, add or hold in the hoodie line.",
+    "Defines grades and standards; connects with fit and fabric standards to cut the 14% return rate.",
+    "Identifies opportunities from customer comments (sustainable fabric, custom school and club orders).",
+    "Explains the steps (idea, screen, test, launch); connects with testing one recycled-fabric style first.",
+    "Defines branding; connects with keeping the KNOT & NEEDLE label on every product, custom orders included."
    ]
   },
   {
@@ -1494,10 +1494,10 @@
    "open": "The owner will greet you and ask for your recommendation. The owner will end the role-play by thanking you.",
    "pis": [
     "Explain the principles of supply and demand",
-    "Explain the concept of opportunity cost",
-    "Explain the impact of inflation on business",
-    "Explain the impact of technology on the economy",
-    "Explain how businesses use economic indicators"
+    "Identify factors affecting a business's profit",
+    "Determine factors affecting business risk",
+    "Describe the economic impact of inflation on business",
+    "Explain how organizations adapt to today's markets"
    ],
    "jq": [
     "What if electric vehicles grow slower here than everyone says?",
@@ -1509,11 +1509,11 @@
    ],
    "sample": "Phase in: train two technicians now, add equipment when local electric-vehicle registrations reach a set level, and protect gas-car revenue with maintenance plans.",
    "look": [
-    "Defines supply and demand; explains changing demand for engine repairs; above and beyond: forecasts.",
-    "Defines opportunity cost; compares $60,000 on EV service with other uses; above and beyond: payback period.",
-    "Explains rising costs and delayed repairs; connects to flat revenue; above and beyond: maintenance plans.",
-    "Explains how new technology shifts industries and jobs; connects to EVs; above and beyond: technician career path.",
-    "Names indicators such as vehicle registrations, fuel prices and consumer confidence; above and beyond: a watch list."
+    "Explains falling demand for gas-car service and rising demand for electric-vehicle service; connects with timing the investment.",
+    "Names profit factors (service mix, parts costs, delayed repairs); connects with flat revenue.",
+    "Weighs the risk of investing too early against too late; connects with phasing the $60,000.",
+    "Defines inflation; explains higher parts prices and customers delaying repairs; connects with maintenance plans.",
+    "Explains adapting with new services and training; connects with training two technicians now."
    ]
   },
   {
@@ -1578,11 +1578,11 @@
    "ask": "Recommend how the bank should manage the risks of launching mobile deposit for young customers.",
    "open": "The branch manager will greet you and ask for your recommendation. The branch manager will end the role-play by thanking you.",
    "pis": [
-    "Explain the nature of risk management",
-    "Describe types of business risk",
-    "Explain ways businesses control risk",
-    "Describe ways to protect customer information",
-    "Explain the purpose of internal controls"
+    "Discuss the nature of risk control (i.e., internal and external)",
+    "Describe the use of technology in risk management",
+    "Explain the role of operations and compliance in risk management programs",
+    "Discuss the nature of risk measurement",
+    "Explain the role of ethics in risk management"
    ],
    "jq": [
     "Should we just delay the launch until fraud goes down?",
@@ -1594,11 +1594,11 @@
    ],
    "sample": "Launch with daily deposit limits and holds for new accounts, scam-awareness alerts in the app, staff training, and a 60-day review of fraud losses.",
    "look": [
-    "Defines risk management; explains identifying and reducing losses; connects to the launch; above and beyond: a risk register.",
-    "Describes human, economic and natural risks; names fraud and reputation risk; above and beyond: rates likelihood and impact.",
-    "Explains avoid, reduce, transfer and accept; applies limits and holds; above and beyond: insurance coverage.",
-    "Describes authentication, alerts and education; connects to scams; above and beyond: in-app scam warning.",
-    "Explains checks and approvals that prevent error and fraud; connects to deposit review; above and beyond: monthly report."
+    "Separates internal controls (deposit limits, holds on new accounts) from external ones (scam alerts, shared fraud data).",
+    "Explains in-app alerts, fraud detection and limits; connects with launching mobile deposit safely.",
+    "Connects with the compliance officer, written procedures and staff training before launch.",
+    "Defines risk measurement; connects with tracking fraud losses and rates at a 60-day review with set thresholds.",
+    "Explains the bank's duty to protect young customers from scams; connects with clear warnings rather than only limiting losses."
    ]
   },
   {
@@ -1663,11 +1663,11 @@
    "ask": "Design a plan to gather and use information about why first-time customers don’t book again.",
    "open": "The owner will greet you and ask for your plan. The owner will end the role-play by thanking you.",
    "pis": [
-    "Explain the nature of marketing research",
-    "Describe methods of collecting primary data",
-    "Explain the difference between primary and secondary data",
-    "Describe ways to avoid bias in research",
-    "Explain how businesses use customer data to make decisions"
+    "Explain the nature and scope of the marketing-information management function",
+    "Identify data monitored for marketing decision making",
+    "Explain characteristics of effective data-collection instruments",
+    "Discuss the nature of sampling plans (i.e., who, how many, how chosen)",
+    "Identify sources of error in a research project (e.g., response errors, interviewer errors, non-response errors, sample design)"
    ],
    "jq": [
     "Why can’t we just ask our cleaners what went wrong?",
@@ -1679,11 +1679,11 @@
    ],
    "sample": "Send a five-question survey 24 hours after every first clean, call a sample of customers who don’t rebook, compare results with booking data, and change one thing at a time.",
    "look": [
-    "Defines marketing research; explains its purpose; connects to the 40 percent; above and beyond: research question.",
-    "Describes surveys, interviews and observation; chooses a survey and calls; above and beyond: sample questions.",
-    "Defines both; gives examples (customer survey versus industry reports); above and beyond: uses both.",
-    "Explains neutral wording and representative samples; above and beyond: someone other than the cleaner asks.",
-    "Explains turning data into action; connects to scheduling or pricing changes; above and beyond: tracks rebooking rate."
+    "Defines marketing-information management; connects with turning guesses about lost customers into real information.",
+    "Names data to watch (rebooking rate, reasons, ratings, discount use); connects with comparing survey results to booking data.",
+    "Explains short, clear, neutral questions; connects with a five-question survey after every first clean.",
+    "Explains who to ask, how many and how they are chosen; connects with calling a sample of customers who did not rebook.",
+    "Names sources of error (non-response, biased wording, only hearing from happy customers); connects with how the plan reduces each."
    ]
   },
   {
@@ -1736,11 +1736,11 @@
    "ask": "Recommend a promotional plan to reach 100 subscribers in three months with a $3,000 budget.",
    "open": "The founder will greet you and ask to hear your plan. The founder will end the role-play by thanking you.",
    "pis": [
-    "Explain the role of promotion in a new business",
-    "Describe the elements of the promotional mix",
-    "Explain the use of social media to promote a small business",
-    "Explain the importance of a consistent brand message",
-    "Explain how to evaluate whether promotion is working"
+    "Explain the role of promotion as a marketing function",
+    "Identify the elements of the promotional mix",
+    "Describe word-of-mouth channels used to communicate with targeted audiences",
+    "Explain the nature of direct marketing channels",
+    "Identify communications channels used in sales promotion"
    ],
    "jq": [
     "Should I give away free boxes to get started?",
@@ -1752,11 +1752,11 @@
    ],
    "sample": "Turn farmers market shoppers into subscribers with sign-up cards and samples, partner with restaurant chefs for social content, add a refer-a-friend credit, and track sign-ups by source.",
    "look": [
-    "Defines promotion; explains building awareness for a new product; connects to the subscription; above and beyond: launch goal.",
-    "Describes advertising, sales promotion, personal selling and publicity; picks a mix; above and beyond: budget by element.",
-    "Explains low-cost reach and sharing; connects to chefs and recipes; above and beyond: posting schedule.",
-    "Explains that one clear message builds recognition; offers a sample tagline; above and beyond: same look on box and posts.",
-    "Explains tracking sign-ups by source and cost per subscriber; above and beyond: weekly review."
+    "Defines promotion's role (inform, persuade, remind); connects with turning chefs' and shoppers' interest into subscriptions.",
+    "Names the elements; connects with a mix that fits $3,000 and the founder's limited time.",
+    "Explains word-of-mouth channels; connects with a refer-a-friend credit and chef endorsements.",
+    "Explains direct marketing; connects with sign-up cards at farmers markets and email follow-up.",
+    "Names sales-promotion channels; connects with free samples and a first-box offer, tracked by source."
    ]
   },
   {
@@ -1810,10 +1810,10 @@
    "open": "The owner will greet you and ask what you think is going on. The owner will end the role-play by thanking you.",
    "pis": [
     "Explain the principles of supply and demand",
-    "Explain how inflation affects consumer buying",
-    "Describe types of competition",
-    "Explain how consumers respond to price changes",
-    "Explain the role of the consumer in a market economy"
+    "Describe the functions of prices in markets",
+    "Explain the concept of competition",
+    "Describe the economic impact of inflation on business",
+    "Discuss the measure of consumer spending as an economic indicator"
    ],
    "jq": [
     "Should we try to match the discount grocer’s prices?",
@@ -1825,11 +1825,11 @@
    ],
    "sample": "Match prices on a short list of everyday items, expand the store brand, promote value meals from the meat counter and bakery, and use service as the difference.",
    "look": [
-    "Defines supply and demand; explains egg and beef swings; above and beyond: how supply shocks move price.",
-    "Defines inflation; explains trading down; connects to store brands; above and beyond: value messaging.",
-    "Describes direct and indirect competition; connects to the discount grocer; above and beyond: comparison of strengths.",
-    "Explains price sensitivity and substitutes; connects to smaller trips; above and beyond: key-item list.",
-    "Explains that consumer choices decide what businesses sell; above and beyond: customer feedback program."
+    "Explains how supply swings moved egg and beef prices; connects with which items to feature.",
+    "Defines the functions of prices; explains why shoppers trade down to store brands; connects with price-matching a short list.",
+    "Defines price and non-price competition; connects with competing on service, the meat counter and the bakery.",
+    "Defines inflation; explains smaller trips and fewer premium cuts; connects with value meals.",
+    "Defines consumer spending as an indicator; connects with the 6% sales drop and the store's own data."
    ]
   },
   {
@@ -1882,11 +1882,11 @@
    "ask": "Recommend a plan to reduce turnover among new warehouse associates before the holiday season.",
    "open": "The vice president will greet you and ask for your plan. The vice president will end the role-play by thanking you.",
    "pis": [
-    "Explain the nature of human resource management",
-    "Explain the importance of employee orientation",
-    "Describe strategies to retain employees",
-    "Explain the role of training and development",
-    "Explain the purpose of performance feedback"
+    "Explain human resources management functions",
+    "Orient new employees",
+    "Prepare a training plan",
+    "Implement employee-development program",
+    "Assess effectiveness of employee-relations activities"
    ],
    "jq": [
     "We are hiring 60 people for the holidays. How do we fit all this in six weeks?",
@@ -1898,11 +1898,11 @@
    ],
    "sample": "A structured first week (orientation, shadowing, a peer trainer), a 30-day check-in, and simple feedback from supervisors, with retention tracked at 30, 60 and 90 days.",
    "look": [
-    "Defines HRM as managing people from hiring to exit; connects to turnover; above and beyond: cost of turnover.",
-    "Explains orientation’s purpose; connects to the confusing first day; above and beyond: first-day checklist.",
-    "Describes recognition, pay, schedules and belonging; above and beyond: 90-day bonus or milestone.",
-    "Explains training before floor work; above and beyond: peer trainers with a stipend.",
-    "Explains regular feedback; connects to busy supervisors; above and beyond: short weekly check-ins."
+    "Names HR functions (staffing, training, development, employee relations); connects with the 45% early turnover.",
+    "Defines orientation; connects with a structured first day and week before associates work the floor alone.",
+    "Lays out what, who, when and how; connects with shadowing and a peer trainer in the first week.",
+    "Explains putting development into practice; connects with peer trainers, check-ins and growth paths for associates.",
+    "Explains measuring the program; connects with retention at 30, 60 and 90 days against the $4,000 cost of each replacement."
    ]
   },
   {
@@ -1985,11 +1985,11 @@
    "ask": "Create a marketing plan to average 1,800 tickets per show for the eight-night fall comedy series.",
    "open": "The general manager will greet you and ask to hear your plan. The general manager will end the role-play by thanking you.",
    "pis": [
+    "Explain the concept of market and market identification",
+    "Identify ways to segment markets for marketing communications",
+    "Explain the nature of marketing planning",
     "Explain the concept of marketing strategies",
-    "Explain the nature of target marketing",
-    "Explain the components of a marketing plan",
-    "Explain the importance of setting marketing objectives",
-    "Explain how to budget for marketing activities"
+    "Explain the nature of sales forecasts"
    ],
    "jq": [
     "How will we reach comedy fans who have never heard of us?",
@@ -2001,11 +2001,11 @@
    ],
    "sample": "Target younger comedy fans with creator and podcast promotion, a season pass and group packages, and a cozy fall-night experience, tracking sales by channel each week.",
    "look": [
-    "Defines strategy; connects to a new audience; above and beyond: phases before and during the series.",
-    "Explains segmentation; picks comedy fans 21 to 35; above and beyond: second segment of current concert fans.",
-    "Describes analysis, objectives, strategy, budget and evaluation; above and beyond: one-page plan.",
-    "Explains SMART objectives; uses 1,800 per show; above and beyond: weekly sales goals.",
-    "Explains budgeting methods; allocates by channel; above and beyond: reserve for best performers."
+    "Defines market identification; connects with the venue's current audience compared with younger comedy fans.",
+    "Names ways to segment (age, interests, media habits, location); connects with reaching comedy fans who have never heard of the venue.",
+    "Defines marketing planning; connects with the steps from goal to tactics for the eight-night series.",
+    "Defines a marketing strategy; connects with creator and podcast promotion, a season pass and group packages.",
+    "Defines a sales forecast; connects with tracking weekly sales toward 1,800 tickets a show."
    ]
   },
   {
