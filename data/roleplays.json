@@ -2097,6 +2097,14 @@
    "built": [
     "BLTDM"
    ]
+  },
+  {
+   "area": "Entrepreneurship",
+   "pdf": "pdf/guides/entrepreneurship.pdf",
+   "pages": 37,
+   "built": [
+    "ENT"
+   ]
   }
  ]
 }
