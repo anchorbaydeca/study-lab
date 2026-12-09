@@ -370,6 +370,31 @@ table.dt{border-collapse:collapse;width:100%;font-size:13.5px;font-variant-numer
 .bar,.bar i,.mvsteps button i{border-radius:99px!important}
 .lbr.me{border-radius:8px!important}
 @media (max-width:640px){#calc{border-radius:14px 14px 0 0!important}}
+/* Role-play prep */
+.entry{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.choice{text-align:left;font:inherit;color:var(--fg);background:var(--surface);border:1px solid var(--rule);border-radius:12px!important;padding:22px;cursor:pointer;display:flex;flex-direction:column;align-items:flex-start;gap:10px;min-height:180px;min-width:0}
+.choice:hover,.choice:focus-visible{border-color:var(--red)}
+.choice h2{font-size:20px;letter-spacing:0}
+.choice .go{color:var(--red);font-weight:700;font-size:13px;margin-top:auto}
+.rpev{display:grid;gap:6px;padding:14px 0;border-top:1px solid var(--rule)}
+.rplist .rpev:first-child{border-top:0;padding-top:4px}
+.rpev .nm{font-weight:700}
+.rpev .meta{font-size:13px;color:var(--muted)}
+.rpcases{display:flex;flex-wrap:wrap;gap:8px}
+.rpcases .btn{text-transform:none;letter-spacing:0;font-size:13px;text-align:left}
+.tmrcard{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap}
+.tmr{display:grid;gap:6px}
+.tmv{font-size:48px;font-weight:700;font-variant-numeric:tabular-nums;line-height:1}
+.tmv.end{color:var(--red)}
+.tbtns{gap:8px}
+.rptext{display:grid;gap:10px}.rptext p{margin:0}.rptext ul{margin:0;padding-left:20px}
+.pilist{margin:0;padding-left:22px}.pilist li{margin:4px 0;font-weight:500}
+details.judge{border-top:1px solid var(--rule);padding-top:12px}
+details.judge summary{cursor:pointer;font-weight:700;color:var(--red);min-height:32px}
+.crit{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(170px,1fr))}
+.crit div{display:grid;gap:2px}.crit b{color:var(--red)}.crit span{font-size:14px}
+a.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
+@media (max-width:520px){.tbtns .btn{flex:1 1 100%}.tmv{font-size:42px}}
 </style>
 
 <div class="sample">Progress saves to your Study Lab account · sign in with the same email and password on any device</div>
@@ -616,7 +641,7 @@ function buildSession(){
 /* ---------- views ---------- */
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 function home(){
-  document.querySelector('main').classList.remove('wide'); session=null; const c=counts(), ra=recentAcc(), st=streak(), nl=newLeft(), queued=c.due+Math.min(nl,c.unseen);
+  document.querySelector('main').classList.remove('wide'); session=null; stopTimer(); clearRpHash(); const c=counts(), ra=recentAcc(), st=streak(), nl=newLeft(), queued=c.due+Math.min(nl,c.unseen);
   const nextB=BENCH.find(b=>b.d>Date.now());
   const qb={missed:0,right:0,new:0}; for(const x of DATA.q){const t=status(x.id); qb[t==='fixing'?'missed':t]++}
   const qs={seen:DATA.q.filter(x=>S.cards[x.id]).length,mature:DATA.q.filter(x=>S.cards[x.id]&&S.cards[x.id].ivl>=Math.min(7,capDays())).length};
@@ -629,6 +654,7 @@ function home(){
     <p class="muted" style="margin:0;font-size:14px">Every Study Lab student is on the chapter leaderboard. Enter your first name and last initial so your cards show under your name.</p>
     <div class="row"><input type="text" id="hn" maxlength="30" placeholder="Jordan S." autocomplete="off" style="max-width:240px"><button class="btn" id="hns">Save name</button></div>
     <div class="err" id="hne"></div></section>`:''}
+  ${navTabs('exam')}
   ${MODE==='local'?'<div class="notice">You’re studying without signing in because the sign-in service couldn’t be reached. Progress saves on this device and moves into your account the next time you sign in here.</div>':''}
   <section class="row" style="justify-content:space-between;align-items:flex-end">
     <div style="display:grid;gap:6px"><h1>Today’s ${esc(cname(me().cluster))} plan</h1>
@@ -678,7 +704,7 @@ function home(){
     <p class="muted" style="margin:0;font-size:14px">${MODE==='cloud'?'Signed in as '+esc(me().email||'your school email')+'. ':''}<span data-sync>${syncText()}</span></p>
     ${MODE==='local'||ADV?`<div class="row">${MODE==='local'?'<button class="btn" id="signin2">Sign in</button>':''}${ADV?'<button class="btn ghost" id="adv">Advisor dashboard</button>':''}</div>`:''}
   </section>`;
-  FLASH='';
+  FLASH=''; bindNav();
   app.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{S.mode=b.dataset.mode;save();home()});
   const g=document.getElementById('go'); if(g)g.onclick=()=>{session=buildSession();next()};
   bindFront(home);
@@ -1152,7 +1178,7 @@ document.addEventListener('keydown',e=>{
   if(k===' '){const f=document.getElementById('fl'); if(f&&f.onclick){e.preventDefault();f.click()}}
   if((k==='enter'||k==='n')&&!e.target.matches('button,[role=button]')){const nx=document.getElementById('nx'); if(nx){e.preventDefault();nx.click()}}
 });
-document.getElementById('home-link').onclick=()=>{if(P.cur&&DATA)home()};
+document.getElementById('home-link').onclick=()=>{if(P.cur&&DATA)hub()};
 
 /* ---------- advisor dashboard ----------
    Only advisors (listed in Firebase under /advisors) can open it; students can read only
@@ -1282,7 +1308,7 @@ function showLocal(em,why){const lo=app.querySelector('#lo'); if(!lo)return;
     const sid=await sidFor(e); P.users[sid]=Object.assign(P.users[sid]||{cluster:(app.querySelector('#cl')||{}).value||'marketing',front:'t'},{sid,email:e,local:true});
     P.cur=sid; MODE='local'; saveProfile(); showWho(); loadCluster(me().cluster)}}
 async function bootUser(sid){
-  MODE='cloud'; const pend=PENDING; PENDING=null;
+  MODE='cloud'; ENTERED=false; const pend=PENDING; PENDING=null;
   const u=P.users[sid]=Object.assign(P.users[sid]||{cluster:'marketing',front:'t'},{sid}); delete u.local;
   if(pend&&pend.email)u.email=pend.email;
   P.cur=sid; saveProfile(); showWho(); app.innerHTML='<p class="muted">Loading your account…</p>';
@@ -1293,6 +1319,94 @@ async function bootUser(sid){
   ADVP=CLOUD.isAdvisor(sid);
   ADVP.then(v=>{ADV=v; if(!v||P.cur!==sid)return; if(location.hash==='#advisor'&&DATA)advisor(); else if(document.getElementById('bmiss'))home()});
   loadCluster(u.cluster)}
+
+/* ---------- Role-play prep (Dec 2026) ---------- */
+const RPDAY=new Date('2026-12-15T08:00:00');
+let RPD=null, RPF=null, ENTERED=false, TMR=null;
+const RPTYPE={principles:'Principles',pfl:'Personal Financial Literacy',tdm:'Team Decision Making',series:'Individual Series'};
+const RPGROUPS=[['marketing','Marketing'],['finance','Finance'],['hospitality','Hospitality & Tourism'],['bma','Business Management & Administration'],['entrepreneurship','Entrepreneurship'],['pfl','Personal Financial Literacy'],['principles','Principles events']];
+const rpTimes=t=>t==='tdm'?[30,15]:[10,10];
+const ucf=s=>String(s).charAt(0).toUpperCase()+String(s).slice(1);
+function clearRpHash(){if(/^#(roleplays|rp\/)/.test(location.hash))history.replaceState(null,'',location.pathname+location.search)}
+function navTabs(on){return `<div><div class="seg" role="group" aria-label="Study Lab section"><button data-nav="exam" aria-pressed="${on==='exam'}">Exam prep</button><button data-nav="rp" aria-pressed="${on==='rp'}">Role-play prep</button></div></div>`}
+function bindNav(){app.querySelectorAll('[data-nav]').forEach(b=>b.onclick=()=>{if(b.dataset.nav==='rp')rpHome(true); else{stopTimer();clearRpHash();home();scrollTo(0,0)}})}
+async function rpData(){if(RPD)return RPD; const d=await fetch('data/roleplays.json').then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}); RPD=d; return d}
+function entry(){if(ENTERED)return home(); ENTERED=true; const h=location.hash;
+  if(h==='#roleplays')rpHome(true); else if(h.startsWith('#rp/'))rpCase(decodeURIComponent(h.slice(4))); else hub()}
+function hub(){stopTimer(); clearRpHash(); document.querySelector('main').classList.remove('wide');
+  app.innerHTML=`<section style="display:grid;gap:6px"><h1>What are you preparing for today?</h1><span class="muted">${daysTo(RPDAY)} days to the District 7 Conference (${fmt(RPDAY)})</span></section>
+  <div class="entry">
+    <button class="choice" id="ch-exam" type="button"><h2>Study for the exam</h2><span class="muted">Your ${esc(cname(me().cluster))} cards, timed practice sets, mock exams and concept lessons.</span><span class="go">Go to exam prep</span></button>
+    <button class="choice" id="ch-rp" type="button"><h2>Prepare for role-plays</h2><span class="muted">Sample cases for every District event, prep and presentation timers, and printable student and judge packets.</span><span class="go">Go to role-play prep</span></button>
+  </div>`;
+  document.getElementById('ch-exam').onclick=()=>{home();scrollTo(0,0)}; document.getElementById('ch-rp').onclick=()=>rpHome(true)}
+const rpMatch=(e,f)=>!f||(f==='principles'?e.type==='principles':e.cl===f);
+async function rpHome(top){stopTimer(); document.querySelector('main').classList.remove('wide');
+  let d; try{d=await rpData()}catch(e){app.innerHTML='<div class="notice">The role-plays could not load. Check your connection and refresh the page.</div>';return}
+  if(location.hash!=='#roleplays')history.replaceState(null,'','#roleplays');
+  if(RPF==null){const c=me()&&me().cluster; RPF=c==='bacore'?'principles':(RPGROUPS.some(g=>g[0]===c)?c:'')}
+  const evs=d.events.filter(e=>rpMatch(e,RPF));
+  app.innerHTML=`${navTabs('rp')}
+  <section style="display:grid;gap:6px"><h1>Role-play prep</h1><span class="muted">${daysTo(RPDAY)} days to the District 7 Conference (${fmt(RPDAY)})</span></section>
+  <section class="card" style="display:grid;gap:12px">
+    <div style="display:grid;gap:4px"><h2>Sample role-plays</h2><p class="muted" style="margin:0;font-size:14px">Chapter-written practice cases for every event Anchor Bay competes in at District, limited to the instructional areas you may see there. Open a case to read it, run the timers and download the packets.</p></div>
+    <div class="chips">${RPGROUPS.map(g=>{const n=d.events.filter(e=>rpMatch(e,g[0])).length; return n?`<button class="chip" data-rpf="${g[0]}" aria-pressed="${RPF===g[0]}">${esc(g[1])}<span class="c">${n}</span></button>`:''}).join('')}<button class="chip" data-rpf="" aria-pressed="${!RPF}">All events<span class="c">${d.events.length}</span></button></div>
+    <div class="rplist">${evs.map(e=>{const cs=d.cases.filter(c=>c.ev===e.ev), t=rpTimes(e.type);
+      return `<div class="rpev"><span class="nm">${esc(e.name)} (${esc(e.ev)})</span>
+        <span class="meta">${esc(RPTYPE[e.type])} · ${t[0]} min prep, ${t[1]} min to present · ${e.areas.length>1?`Scenario 1: ${esc(e.areas[0])} · Scenario 2: ${esc(e.areas[1])}`:esc(e.areas[0])}</span>
+        <div class="rpcases">${cs.map(c=>`<button class="btn ghost sm" data-case="${esc(c.id)}">Case ${c.n}: ${esc(c.title)}</button>`).join('')||'<span class="muted" style="font-size:13px">Cases coming soon.</span>'}</div></div>`}).join('')}</div>
+  </section>`;
+  bindNav();
+  app.querySelectorAll('[data-rpf]').forEach(b=>b.onclick=()=>{RPF=b.dataset.rpf;rpHome()});
+  app.querySelectorAll('[data-case]').forEach(b=>b.onclick=()=>rpCase(b.dataset.case));
+  if(top)scrollTo(0,0)}
+async function rpCase(id){stopTimer();
+  let d; try{d=await rpData()}catch(e){app.innerHTML='<div class="notice">The role-plays could not load. Check your connection and refresh the page.</div>';return}
+  const c=d.cases.find(x=>x.id===id); if(!c)return rpHome(true); const e=d.events.find(x=>x.ev===c.ev), tdm=e.type==='tdm', t=rpTimes(e.type);
+  history.replaceState(null,'','#rp/'+encodeURIComponent(id));
+  const iaHere=DATA&&DATA.q.some(q=>q.ia===c.area), pdf=k=>`pdf/roleplays/${encodeURIComponent(c.id)}-${k}.pdf`;
+  app.innerHTML=`${navTabs('rp')}
+  <div><button class="btn ghost sm" id="rpback">All role-plays</button></div>
+  <section style="display:grid;gap:6px"><h1>${esc(e.name)}</h1><b>Practice Case ${c.n}: ${esc(c.title)}</b><span class="muted" style="font-size:13px">${esc(RPTYPE[e.type])} · Instructional area: ${esc(c.area)}${c.scenario?` (Scenario ${c.scenario})`:''} · ${t[0]} min prep, ${t[1]} min to present</span></section>
+  <section class="card tmrcard">
+    <div class="tmr"><h2>Timer</h2><div class="tmv" id="tmv" aria-live="off">${t[0]}:00</div><span class="muted" id="tml" style="font-size:13px">Prep time</span></div>
+    <div class="row tbtns"><button class="btn" id="tprep">Start prep (${t[0]} min)</button><button class="btn ghost" id="tpres">Start presentation (${t[1]} min)</button><button class="btn ghost" id="tpause" disabled>Pause</button></div>
+  </section>
+  <section class="card" style="display:grid;gap:12px">
+    <div style="display:grid;gap:4px"><h2>Printable packets</h2><p class="muted" style="margin:0;font-size:14px">The student packet has the case, a notes page, the Role-Play Worksheet, an evidence page for each indicator and a script outline. Print it or fill it in on a tablet.</p></div>
+    <div class="row"><a class="btn" href="${pdf('student')}" target="_blank" rel="noopener">Student packet (PDF)</a></div>
+    <details class="judge"><summary>For your practice judge (parent, teammate or officer)</summary>
+      <div style="display:grid;gap:10px;margin-top:10px"><p style="margin:0;font-size:14px">The judge packet has the judge’s role, two questions to ask, a strong sample solution and the scoring form. Give it to whoever judges your practice round, and read it yourself only after you present.</p>
+      <div class="row"><a class="btn ghost" href="${pdf('judge')}" target="_blank" rel="noopener">Judge packet (PDF)</a></div></div></details>
+  </section>
+  <section class="card rptext"><h2>The situation</h2>
+    <p>You are to assume the ${tdm?'roles':'role'} of ${esc(c.you)} at ${esc(c.company)}. ${esc(ucf(c.judge))} (judge) has asked ${tdm?'your team':'you'} for help.</p>
+    ${c.situation.map(p=>`<p>${esc(p)}</p>`).join('')}
+    <p><b>The ask:</b> ${esc(c.ask)}</p>
+    ${c.discuss?`<p><b>${esc(ucf(c.judge))} wants your team to discuss:</b></p><ul>${c.discuss.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}
+    <p>The role-play will take place in ${esc(c.where)}. ${esc(c.open)}</p></section>
+  <section class="card" style="display:grid;gap:10px"><h2>Performance indicators</h2>
+    <ol class="pilist">${c.pis.map(p=>`<li>${esc(p)}</li>`).join('')}</ol>
+    <p class="muted" style="margin:0;font-size:14px">For each one: Define it, Explain how it works, Connect it to this case and your solution, then go Above &amp; Beyond.</p>
+    ${iaHere?`<div class="row"><button class="btn ghost sm" id="rpia">Practice ${esc(c.area)} questions</button></div>`:''}
+  </section>
+  <section class="card" style="display:grid;gap:12px"><h2>How you’ll be scored</h2>
+    <div class="crit"><div><b>Unique</b><span class="muted">A fresh idea beyond the obvious first answer.</span></div><div><b>Practical</b><span class="muted">Realistic for this business’s time, money and people.</span></div><div><b>Effective</b><span class="muted">Solves the problem, with a way to measure it.</span></div></div>
+    <p class="muted" style="margin:0;font-size:14px">The judge also scores your Career Competencies (Critical Thinking, Communication and Decision Making) and gives an overall impression score.${tdm?' Both team members must take part.':''} After you present, the judge asks two questions.</p>
+  </section>`;
+  bindNav(); document.getElementById('rpback').onclick=()=>rpHome(true);
+  const ia=document.getElementById('rpia'); if(ia)ia.onclick=()=>{stopTimer();openBank({type:'q',ia:c.area,st:'all',rt:'any'},true)};
+  timerBind(t[0],t[1]); scrollTo(0,0)}
+function stopTimer(){if(TMR&&TMR.iv)clearInterval(TMR.iv); TMR=null}
+const tmFmt=s=>{s=Math.max(0,Math.ceil(s)); return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
+function timerBind(pr,pt){const v=document.getElementById('tmv'), l=document.getElementById('tml'), pb=document.getElementById('tpause');
+  const paint=()=>{if(!TMR)return; if(!document.body.contains(v)){stopTimer();return}
+    const left=TMR.end?(TMR.end-Date.now())/1000:TMR.left; v.textContent=tmFmt(left); v.classList.toggle('end',left<=60);
+    if(TMR.end&&left<=0){clearInterval(TMR.iv); TMR.iv=0; TMR.end=0; TMR.left=0; l.textContent=TMR.label+': time is up'; pb.disabled=true; pb.textContent='Pause'}};
+  const start=(min,label)=>{stopTimer(); TMR={label,left:min*60,end:Date.now()+min*6e4,iv:0}; l.textContent=label; pb.disabled=false; pb.textContent='Pause'; TMR.iv=setInterval(paint,250); paint()};
+  document.getElementById('tprep').onclick=()=>start(pr,'Prep time');
+  document.getElementById('tpres').onclick=()=>start(pt,'Presentation');
+  pb.onclick=()=>{if(!TMR)return; if(TMR.end){TMR.left=(TMR.end-Date.now())/1000; TMR.end=0; clearInterval(TMR.iv); TMR.iv=0; pb.textContent='Resume'; paint()} else if(TMR.left>0){TMR.end=Date.now()+TMR.left*1000; TMR.iv=setInterval(paint,250); pb.textContent='Pause'}}}
 
 /* ---------- boot ---------- */
 const sel=document.getElementById('cluster'), whoB=document.getElementById('who');
@@ -1307,7 +1421,7 @@ async function loadCluster(cl){
   migrate();
   try{const d=cache[cl]||await fetch('data/'+cl+'.json').then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}); cache[cl]=d;
     if(!me()||me().cluster!==cl)return;
-    DATA=d; DATAKEY=cl; home(); if(dirty)markDirty();
+    DATA=d; DATAKEY=cl; entry(); if(dirty)markDirty();
     if(MODE==='cloud'&&ADVP)ADVP.then(v=>{if(!v&&me()&&me().cluster===cl&&DATAKEY===cl)boardPut(me().sid,cl,S).catch(e=>console.warn('Study Lab board',e))});
     if(location.hash==='#advisor'&&ADV)advisor()}
   catch(e){console.error('Study Lab load error',e);app.innerHTML='<div class="notice">The question set could not load. Check your connection and refresh the page.</div>'}}
