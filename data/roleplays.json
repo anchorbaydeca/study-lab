@@ -286,6 +286,46 @@
    "src": "claude-bc"
   },
   {
+   "id": "PBM-3",
+   "ev": "PBM",
+   "n": 3,
+   "area": "Professional Development",
+   "title": "Getting hired this summer",
+   "company": "MAPLE RIDGE STAFFING",
+   "you": "the recruiting assistant",
+   "judge": "the branch manager of Maple Ridge Staffing",
+   "where": "the branch manager's office at Maple Ridge Staffing",
+   "situation": [
+    "MAPLE RIDGE STAFFING places workers in jobs at local businesses, including summer jobs for teens at amusement parks, grocery stores, camps and restaurants. Each spring it holds a teen hiring event where employers interview on the spot.",
+    "Last year, 300 teens came to the event, but only 90 were hired. Employers said many applicants did not know what jobs they wanted, brought no resume, gave one-word answers in interviews and never followed up. Several employers have said they may skip this year's event.",
+    "The branch manager (judge) wants to offer a free workshop the week before the hiring event and has asked you, the recruiting assistant, to plan what teens should learn."
+   ],
+   "ask": "Plan a workshop that prepares teens to get hired at Maple Ridge Staffing's summer hiring event.",
+   "open": "The branch manager will greet you and ask to hear your ideas. After you present and answer two questions, the branch manager will end the role-play by thanking you for your work.",
+   "pis": [
+    "Utilize job-search strategies",
+    "Prepare a resume",
+    "Interview for a job",
+    "Write a follow-up letter after job interviews"
+   ],
+   "jq": [
+    "Most of these teens have never had a job. What should they put on a resume?",
+    "How will we know the workshop was worth it?"
+   ],
+   "jqa": [
+    "School, grades or favorite classes, sports, clubs, volunteering, babysitting or yard work, and skills such as reliability, teamwork and technology.",
+    "Compares the number and rate of teens hired with last year (90 of 300), surveys employers about applicant preparation, and asks teens what helped."
+   ],
+   "sample": "A two-hour \"Get Hired This Summer\" workshop: a job-search station where teens choose two or three target jobs and research the employers coming to the event; a resume lab with a one-page template that counts school, sports, clubs and volunteering as experience; mock interviews with practice questions and feedback on handshake, eye contact and answering with examples; and a follow-up station where each teen drafts a thank-you email to send within 24 hours; measure hires and employer feedback after the event.",
+   "look": [
+    "Defines job-search strategies (identify target jobs, research employers, use networks and job boards, prepare before applying); connects with researching the employers coming to the event.",
+    "Defines a resume and its parts (contact, objective or summary, education, experience, skills, activities); connects with a one-page template that counts school, sports and volunteering.",
+    "Explains how to interview (prepare, dress, greet, answer with examples, ask a question, close); connects with mock interviews to fix one-word answers.",
+    "Defines a follow-up letter and what it includes (thanks, interest, a reminder of a strength); connects with a thank-you email within 24 hours; above and beyond: tracks how many teens send one."
+   ],
+   "src": "claude-d7"
+  },
+  {
    "id": "PEN-1",
    "ev": "PEN",
    "n": 1,
@@ -431,6 +471,46 @@
     "How could we stay in touch with interested students after the event?"
    ],
    "src": "claude-bc"
+  },
+  {
+   "id": "PFN-3",
+   "ev": "PFN",
+   "n": 3,
+   "area": "Professional Development",
+   "title": "No more April mistakes",
+   "company": "BAYSIDE TAX & BOOKKEEPING",
+   "you": "the office coordinator",
+   "judge": "the owner of Bayside Tax & Bookkeeping",
+   "where": "the owner's office at Bayside Tax & Bookkeeping",
+   "situation": [
+    "BAYSIDE TAX & BOOKKEEPING is a small firm that prepares tax returns and keeps the books for families and small businesses. From February through mid-April it hires six seasonal assistants, many of them college students, to scan documents, enter information and schedule appointments.",
+    "Last season went badly. Client documents were misfiled, two returns were entered with the wrong client's numbers, assistants waited for the owner to answer every small question, and three appointments were double-booked during the busiest week. The firm caught the errors before any return was filed, but it lost several clients.",
+    "The owner (judge) is hiring the seasonal assistants again and has asked you, the office coordinator, to recommend how to prepare them so the busy season runs smoothly."
+   ],
+   "ask": "Recommend how Bayside Tax & Bookkeeping should prepare its seasonal assistants to work accurately and independently this tax season.",
+   "open": "The owner will greet you and ask to hear your ideas. After you present and answer two questions, the owner will end the role-play by thanking you for your work.",
+   "pis": [
+    "Demonstrate systematic behavior",
+    "Make decisions",
+    "Demonstrate problem-solving skills",
+    "Explain the need for ongoing education as a worker"
+   ],
+   "jq": [
+    "An assistant notices that a client's W-2 is missing from the file the day before the appointment. What should they do?",
+    "These are seasonal workers. Why spend time on ongoing education for people who leave in April?"
+   ],
+   "jqa": [
+    "Checks the scan log and other folders, contacts the client to request a copy, notes it in the problem log and tells the owner if it is not resolved before the appointment.",
+    "Because accuracy matters every day, rules change each year, and well-trained assistants are more likely to return next season, saving training time."
+   ],
+   "sample": "A two-day training before the season with a written daily workflow (check in documents, scan, file in one naming system, enter, double-check against the source, log), a shared calendar with one person approving appointments, a decision guide that says which questions assistants may decide themselves and which go to the owner, a problem log reviewed at a 10-minute daily huddle, and short refresher sessions on new tax-season updates; measure errors caught, appointment problems and client complaints.",
+   "look": [
+    "Defines systematic behavior (planning and organizing work into steps); connects with a written daily workflow and one file-naming system so documents are not misfiled.",
+    "Defines decision making and its steps (define the problem, list options, choose, act, evaluate); connects with a decision guide that tells assistants what they may decide themselves.",
+    "Defines problem solving; connects with a problem log and daily huddle so issues are fixed before they repeat; above and beyond: the double-check step that catches wrong numbers.",
+    "Explains why workers need ongoing education (tax rules, software and procedures change every year); connects with short refresher sessions during the season."
+   ],
+   "src": "claude-d7"
   },
   {
    "id": "PHT-1",
@@ -946,6 +1026,54 @@
    ]
   },
   {
+   "id": "ETDM-3",
+   "ev": "ETDM",
+   "n": 3,
+   "area": "Market Planning",
+   "title": "A climbing gym for a small town",
+   "company": "TRUE NORTH BOULDERING",
+   "you": "co-founders of True North Bouldering",
+   "judge": "the angel investor",
+   "where": "a meeting with an angel investor at the investor's office",
+   "situation": [
+    "TRUE NORTH BOULDERING is a climbing gym your team plans to open in a former warehouse in a Michigan town of 45,000. Bouldering is climbing on short walls without ropes, over thick mats. The gym would offer day passes, monthly memberships, youth programs and a small fitness area.",
+    "A large climbing gym with ropes and a cafe is 25 minutes away and charges $95 a month. Your survey of 400 local residents found strong interest from college students, families with children ages 8 to 14, and adults looking for a fun workout, but those groups want different things and different hours. You need to sign 350 members in the first year to break even.",
+    "An angel investor (judge) is considering investing $150,000 and has asked your team to present your marketing plan before deciding."
+   ],
+   "ask": "Present a marketing plan for True North Bouldering's first year that shows the investor who the gym will serve and how it will reach 350 members.",
+   "open": "The investor will greet your team and ask to hear your ideas. After you present and answer two questions, the investor will end the role-play by thanking your team for your work.",
+   "pis": [
+    "Identify market segments",
+    "Select target market",
+    "Conduct SWOT analysis for use in the marketing planning process",
+    "Conduct competitive analysis",
+    "Develop marketing plan"
+   ],
+   "jq": [
+    "Why shouldn't you target everyone? More customers means more money.",
+    "What will you do if you only have 150 members after six months?"
+   ],
+   "jqa": [
+    "Explains that a small budget reaches more buyers when it is focused; trying to please every group with different needs and hours makes the message weak; the gym can add segments once the first one is won.",
+    "Checks which channels and segments are joining, adjusts price or offers, expands partnerships and programs, and controls costs; shows the investor the measure that triggers each change."
+   ],
+   "sample": "Segment the market (college students, families with kids 8 to 14, adults seeking fitness), then target families and youth first because they fill after-school hours and buy programs and birthday parties, with college students as a second target through a student rate; win on location, price ($65 a month) and youth programs the bigger gym lacks; a SWOT shows strengths (local, beginner-friendly), weaknesses (no ropes, small budget), opportunities (schools, scouts, college) and threats (the larger gym, seasonality); the plan includes a founding-member rate, school and scout partnerships, birthday parties, social video and a referral reward, with monthly member targets to reach 350.",
+   "look": [
+    "Defines market segments and how to identify them (demographic, geographic, psychographic, behavioral); connects with the three groups in the survey.",
+    "Defines a target market and how to choose one (size, fit, ability to reach, profit); connects with choosing families and youth first; above and beyond: a second target with its own offer.",
+    "Defines SWOT and separates internal (strengths, weaknesses) from external (opportunities, threats); connects with a SWOT for the new gym.",
+    "Defines competitive analysis (who competes, their prices, strengths and weaknesses); connects with the larger gym 25 minutes away and how True North will be different.",
+    "Defines a marketing plan and its parts (goals, target market, marketing mix, budget, timeline, measures); connects with monthly targets toward 350 members."
+   ],
+   "src": "claude-d7",
+   "discuss": [
+    "Which market segments to target first and why",
+    "How True North will compete with the larger gym",
+    "The gym's strengths, weaknesses, opportunities and threats",
+    "The marketing plan's main actions and timeline"
+   ]
+  },
+  {
    "id": "FTDM-1",
    "ev": "FTDM",
    "n": 1,
@@ -1163,7 +1291,7 @@
    "pis": [
     "Explain marketing and its importance in a global economy",
     "Explain factors that influence customer/client/business buying behavior",
-    "Discuss the relationship between promotion and marketing",
+    "Describe marketing functions and related activities",
     "Describe connections between company actions and results (e.g., influencing consumer buying behavior, gaining market share, etc.)",
     "Discuss actions employees can take to achieve the company's desired results"
    ],
@@ -1179,7 +1307,7 @@
    "look": [
     "Defines marketing; explains its role in growing a business; connects with flat sales and the new winter line.",
     "Names factors (value, durability, friends, creators); connects with what 16-to-28-year-olds say they want.",
-    "Explains that promotion is one part of the marketing mix; connects with creator-led promotion alongside product and price decisions.",
+    "Names the marketing functions (product/service management, pricing, channel management, promotion, marketing-information management, market planning, selling); connects each one used in the plan, such as testing price with the target group and creator-led promotion.",
     "Links specific actions (creator partnerships, bundles) to results (new-customer sales, share of younger buyers); connects with measuring them.",
     "Names actions for the team (test pricing with the target group, keep the \"trail-tested\" promise); connects with protecting current customers."
    ]
@@ -1222,6 +1350,54 @@
    ]
   },
   {
+   "id": "MTDM-3",
+   "ev": "MTDM",
+   "n": 3,
+   "area": "Marketing",
+   "title": "Winning back the pizza night",
+   "company": "PARKSIDE PIZZA CO.",
+   "you": "marketing consultants",
+   "judge": "the chief executive officer (CEO) of Parkside Pizza Co.",
+   "where": "a meeting in the CEO's office at the Parkside Pizza Co. headquarters",
+   "situation": [
+    "PARKSIDE PIZZA CO. is a 22-location pizza chain in Michigan and Ohio known for its thick-crust Detroit-style pizza and family-friendly dining rooms. It has been in business for 35 years.",
+    "Sales have fallen 12% in two years. Delivery apps now bring national chains and new local pizza shops to every customer's phone, and younger customers rarely eat in the dining rooms. Parkside's own app is hard to use, its delivery fees are higher than competitors', and store managers say employees rarely mention new menu items or the loyalty program. At the same time, customers who do order say the pizza is better than anything else they can get.",
+    "The CEO (judge) has hired your team of marketing consultants to recommend how Parkside should use marketing to grow sales again."
+   ],
+   "ask": "Recommend a marketing plan that brings customers back to Parkside Pizza Co. and grows sales in the next year.",
+   "open": "The CEO will greet your team and ask to hear your ideas. After you present and answer two questions, the CEO will end the role-play by thanking your team for your work.",
+   "pis": [
+    "Explain marketing and its importance in a global economy",
+    "Describe marketing functions and related activities",
+    "Explain factors that influence customer/client/business buying behavior",
+    "Discuss actions employees can take to achieve the company's desired results",
+    "Describe connections between company actions and results (e.g., influencing consumer buying behavior, gaining market share, etc.)"
+   ],
+   "jq": [
+    "Delivery apps bring us orders. Why push customers to our own app?",
+    "How will we know within three months that this is working?"
+   ],
+   "jqa": [
+    "Explains that apps charge high commissions, own the customer relationship and show competitors next to Parkside; direct orders keep more profit and let Parkside reward loyalty, while staying on apps for new customers is still sensible.",
+    "Names measures: direct app orders, loyalty sign-ups and repeat rate, average order, sales by store compared with last year, and customer survey scores."
+   ],
+   "sample": "Use every marketing function: research why customers choose apps and competitors; simplify Parkside's app and lower delivery fees with a loyalty reward for ordering direct; price family bundles for game nights; promote the \"real Detroit-style\" story through social video and local sports partnerships; keep dining rooms for family events; train employees to mention the loyalty program and new items with a store contest; connect each action to a measured result (app orders, loyalty sign-ups, average order and market share) reviewed monthly.",
+   "look": [
+    "Defines marketing (creating, communicating and delivering value to customers); explains its importance in a competitive, global market; connects with a 35-year brand losing sales to apps and national chains.",
+    "Names the marketing functions (marketing-information management, product/service management, pricing, channel management, promotion, selling, market planning); connects each to a recommended action.",
+    "Names factors that influence buying (convenience, price and fees, habits, reviews, friends, technology); connects with why customers choose delivery apps.",
+    "Names actions employees can take (suggest items, promote the loyalty program, deliver great service, share customer feedback); connects with a store contest and training.",
+    "Links specific company actions to results (a simpler app leads to more direct orders; lower fees lead to repeat orders); connects with monthly measures of sales and market share."
+   ],
+   "src": "claude-d7",
+   "discuss": [
+    "Why customers are choosing other pizza options",
+    "Which marketing activities Parkside should change",
+    "What store employees can do to help",
+    "How to measure whether the plan is working"
+   ]
+  },
+  {
    "id": "STDM-1",
    "ev": "STDM",
    "n": 1,
@@ -1246,7 +1422,7 @@
    "open": "The team president will greet your team and ask to hear your marketing plan. The team president will end the role-play by thanking your team.",
    "pis": [
     "Explain the concept of marketing strategies",
-    "Describe the nature of target marketing in marketing communications",
+    "Explain the concept of market and market identification",
     "Explain the nature of marketing plans",
     "Explain the role of situation analysis in the marketing planning process",
     "Explain the nature of sales forecasts"
@@ -1262,7 +1438,7 @@
    "sample": "Target youth hockey families and schools with weeknight ‘Family Four Packs,’ use the renovated family zone as the centerpiece, and track family attendance game by game.",
    "look": [
     "Defines a marketing strategy (target market plus marketing mix); connects with a family-focused weeknight strategy.",
-    "Defines target marketing; connects with youth hockey families and schools as the target.",
+    "Defines a market and market identification; connects with identifying youth hockey families and schools as the market to win back.",
     "Defines a marketing plan and its parts; connects with a 16-game plan with goals, tactics, budget and measures.",
     "Defines situation analysis; connects with the renovation, price perception and low awareness of the family zone.",
     "Defines a sales forecast; connects with projected family attendance game by game."
@@ -1306,6 +1482,54 @@
    ]
   },
   {
+   "id": "STDM-3",
+   "ev": "STDM",
+   "n": 3,
+   "area": "Market Planning",
+   "title": "A new stadium to fill",
+   "company": "LAKESHORE FC",
+   "you": "the marketing team for Lakeshore FC",
+   "judge": "the president of Lakeshore FC",
+   "where": "a meeting in the president's office at Lakeshore FC",
+   "situation": [
+    "LAKESHORE FC is a semi-professional soccer team that plays 12 home games each summer. For eight years it has played at a high school field, averaging 1,400 fans a game with $12 tickets.",
+    "Next season the team moves into a new 5,000-seat stadium with lights, a beer garden and a kids' zone, built by the city. Ticket prices will rise to $18–$35, and the city expects at least 3,500 fans a game. Many current fans live near the high school, 20 minutes from the new stadium. Area youth soccer clubs have 6,000 players, and a large office park and a college are within two miles of the stadium.",
+    "The president (judge) has asked your team to present a marketing plan for the first season in the new stadium."
+   ],
+   "ask": "Present a marketing plan that grows Lakeshore FC's attendance from 1,400 to 3,500 fans a game in its first season at the new stadium.",
+   "open": "The president will greet your team and ask to hear your ideas. After you present and answer two questions, the president will end the role-play by thanking your team for your work.",
+   "pis": [
+    "Explain the concept of market and market identification",
+    "Explain the role of situation analysis in the marketing planning process",
+    "Explain the nature of marketing planning",
+    "Explain the concept of marketing strategies",
+    "Explain the nature of sales forecasts"
+   ],
+   "jq": [
+    "Our longtime fans are upset about higher prices. Should we keep tickets at $12?",
+    "What if attendance is only 2,200 after the first four games?"
+   ],
+   "jqa": [
+    "Explains the trade-off: the stadium's costs and new features justify higher prices, but a loyalty offer such as a price freeze on season tickets for current fans protects the base without lowering all prices.",
+    "Uses the forecast and tracking to find which markets are behind, shifts promotion and offers toward them, adds group and theme nights, and updates the forecast for the remaining games."
+   ],
+   "sample": "Identify three markets (current fans, youth soccer families, and young professionals from the office park and college); a situation analysis covers the stadium's new features, higher prices, the longer drive for current fans and the 6,000 youth players; the planning steps run from goals (3,500 a game) to strategies: a season-ticket price freeze for current fans, youth club nights with group tickets and on-field walkouts, after-work beer garden nights for professionals, and student pricing; the forecast builds game by game from season tickets, group sales and walk-up, tracked weekly against the goal.",
+   "look": [
+    "Defines a market and market identification; connects with identifying current fans, youth soccer families and nearby professionals and students.",
+    "Defines situation analysis (internal and external factors now); connects with the new stadium, higher prices, the longer drive and nearby youth clubs.",
+    "Defines marketing planning as the process from goals to strategies, actions, budget and measures; connects with a first-season plan for the move.",
+    "Defines a marketing strategy (target market plus marketing mix); connects with a different offer for each market.",
+    "Defines a sales forecast; connects with a game-by-game estimate built from season tickets, group sales and walk-up toward 3,500 a game."
+   ],
+   "src": "claude-d7",
+   "discuss": [
+    "Which markets the team should focus on",
+    "What the team knows about its current situation",
+    "The plan's strategies and timeline",
+    "How many tickets the team can expect to sell and how to track it"
+   ]
+  },
+  {
    "id": "TTDM-1",
    "ev": "TTDM",
    "n": 1,
@@ -1329,11 +1553,11 @@
    ],
    "open": "The executive director will greet your team and ask to hear your campaign. The executive director will end the role-play by thanking your team.",
    "pis": [
-    "Explain the purpose of tourism promotion",
+    "Describe the concept of promotion in the hospitality and tourism industry",
     "Identify the elements of the promotional mix",
-    "Explain the use of social media for digital marketing",
-    "Explain the use of storytelling in promoting tourism",
-    "Identify types of public-relations activities"
+    "Explain promotional methods used by the hospitality and tourism industry",
+    "Explain the relationship between promotion and brand",
+    "Explain the types of promotion (i.e., institutional, product)"
    ],
    "jq": [
     "Why should someone drive three hours to the Thumb in February?",
@@ -1345,11 +1569,11 @@
    ],
    "sample": "A ‘Dark Skies & Bright Lanterns’ campaign: short-form video and creator trips, digital ads to metro Detroit and Lansing, press stories, and bookable winter packages with a promo code.",
    "look": [
-    "Defines the purpose (build awareness and the desire to visit); connects with changing how travelers see the Thumb in winter.",
+    "Defines promotion in hospitality and tourism (building awareness and the desire to visit); connects with changing how travelers see the Thumb in winter.",
     "Names the elements; connects with video, digital ads, public relations and bookable packages within $40,000.",
-    "Explains social media's role; connects with short-form video and creator trips.",
-    "Explains storytelling; connects with a \"dark skies and bright lanterns\" story that makes winter feel special.",
-    "Names public-relations activities (press releases, media visits, events); connects with stories about the festival and the dark-sky park."
+    "Names methods (digital and social ads, creator trips, packages, events, public relations); connects with short-form video, creator trips and bookable winter packages.",
+    "Explains how promotion builds the brand image; connects with a \"dark skies and bright lanterns\" story that gives the Thumb a winter brand.",
+    "Separates institutional promotion (the Thumb as a winter destination) from product promotion (the festival and hotel packages); connects with using both in the campaign."
    ]
   },
   {
@@ -1423,7 +1647,7 @@
     "Explain the nature and scope of the product/service management function",
     "Describe the uses of grades and standards in marketing",
     "Identify product opportunities",
-    "Explain new product-development processes",
+    "Determine quality of merchandise to offer",
     "Explain the nature of product/service branding"
    ],
    "jq": [
@@ -1439,7 +1663,7 @@
     "Defines product/service management; connects with deciding what to fix, add or hold in the hoodie line.",
     "Defines grades and standards; connects with fit and fabric standards to cut the 14% return rate.",
     "Identifies opportunities from customer comments (sustainable fabric, custom school and club orders).",
-    "Explains the steps (idea, screen, test, launch); connects with testing one recycled-fabric style first.",
+    "Defines merchandise quality decisions (fabric, construction, fit and price fit the target customer); connects with fabric and fit standards that stop pilling and cut returns before adding a recycled-fabric test style.",
     "Defines branding; connects with keeping the KNOT & NEEDLE label on every product, custom orders included."
    ]
   },
@@ -1473,6 +1697,49 @@
    ],
    "src": "claude-bc",
    "scenario": 1
+  },
+  {
+   "id": "AAM-3",
+   "ev": "AAM",
+   "n": 3,
+   "area": "Customer Relations",
+   "title": "One brand, three counters",
+   "company": "HARBOR THREAD CO.",
+   "you": "the customer experience manager",
+   "judge": "the owner of Harbor Thread Co.",
+   "where": "the owner's office at the Harbor Thread Co. flagship store",
+   "situation": [
+    "HARBOR THREAD CO. is a family-owned apparel and accessories retailer with three stores in lakeshore towns and an online shop. It is known for quality denim, sweaters and leather accessories, and its tagline is \"Made to last, fitted for you.\" Free alterations on denim are part of that promise.",
+    "Last spring the company changed its return policy: full refunds within 14 days, store credit only after that. Since then, customer complaints have tripled. Shoppers say each store explains the policy differently, one store stopped offering free alterations when it got busy, and a customer who was refused a refund posted a long review that has been shared hundreds of times. Online reviews have dropped from 4.8 to 4.2 stars.",
+    "The owner (judge) does not plan to change the policy but knows the way it is explained and the service around it must change. The owner has asked you, the customer experience manager, for a plan all three stores can use before the holiday season."
+   ],
+   "ask": "Present a plan that makes service consistent across all three Harbor Thread stores, including how staff explain the return policy and handle upset customers.",
+   "open": "The owner will greet you and ask to hear your ideas. After you present and answer two questions, the owner will end the role-play by thanking you for your work.",
+   "pis": [
+    "Interpret business policies to customers/clients",
+    "Handle difficult customers",
+    "Identify company's brand promise",
+    "Determine ways of reinforcing the company's image through employee performance",
+    "Describe the use of technology in customer relationship management"
+   ],
+   "jq": [
+    "A customer comes in on day 20 with a sweater that still has its tags and demands cash back. What should the associate say?",
+    "Why spend money on a customer system instead of just training staff better?"
+   ],
+   "jqa": [
+    "Stays calm, explains the policy and the reason for it, offers what the policy allows (exchange or store credit, free alteration if fit is the issue), and calls a manager if the customer is still upset; never argues.",
+    "Explains that training sets the behavior and the system makes it consistent: the next associate sees sizes, history and past problems, follow-ups happen automatically, and the company can measure repeat visits and complaints."
+   ],
+   "sample": "Restate the brand promise (\"Made to last, fitted for you\") and build every standard around it: one script that explains the return policy at checkout and on the receipt (what, why, and what the customer can still do: exchange, store credit, free alterations), a calm four-step method for upset customers (listen, acknowledge, explain options, follow up) with a manager make-good limit, free alterations guaranteed at every store with a set turnaround, a customer profile in the point-of-sale system that records sizes, purchases and alteration notes, a reply to every review within 24 hours, and monthly mystery-shopper checks; measure complaints, review rating and repeat purchases.",
+   "look": [
+    "Defines a business policy and why customers need it explained clearly; connects with explaining the 14-day refund and store-credit policy the same way at checkout, on the receipt and online; above and beyond: tells customers what they CAN do (exchange, credit, alterations).",
+    "Defines a difficult customer and the steps to handle one (stay calm, listen, acknowledge, offer options, follow up); connects with the customer who was refused a refund; above and beyond: a set make-good a manager can offer without calling the owner.",
+    "Defines a brand promise as what customers can always expect; identifies Harbor Thread's (\"Made to last, fitted for you\" and free alterations); connects with why skipping alterations breaks the promise.",
+    "Explains how employee behavior shapes the company's image; connects with consistent scripts, dress and alteration standards at all three stores; above and beyond: mystery-shopper checks and recognition for staff who live the promise.",
+    "Defines customer relationship management technology; explains customer profiles, purchase history and review alerts; connects with storing sizes and alteration notes in the point-of-sale system; above and beyond: an automatic thank-you and fit check two weeks after purchase."
+   ],
+   "src": "claude-d7",
+   "scenario": 2
   },
   {
    "id": "ASM-1",
@@ -1580,7 +1847,7 @@
    "pis": [
     "Discuss the nature of risk control (i.e., internal and external)",
     "Describe the use of technology in risk management",
-    "Explain the role of operations and compliance in risk management programs",
+    "Discuss legal considerations affecting risk management",
     "Discuss the nature of risk measurement",
     "Explain the role of ethics in risk management"
    ],
@@ -1596,7 +1863,7 @@
    "look": [
     "Separates internal controls (deposit limits, holds on new accounts) from external ones (scam alerts, shared fraud data).",
     "Explains in-app alerts, fraud detection and limits; connects with launching mobile deposit safely.",
-    "Connects with the compliance officer, written procedures and staff training before launch.",
+    "Defines legal considerations (consumer protection, fraud and privacy rules, deposit-hold disclosures); connects with clear terms and the compliance officer's review before launch.",
     "Defines risk measurement; connects with tracking fraud losses and rates at a 60-day review with set thresholds.",
     "Explains the bank's duty to protect young customers from scams; connects with clear warnings rather than only limiting losses."
    ]
@@ -1643,6 +1910,49 @@
     "Defines the role of technology; explains fraud alerts, multi-factor login and training tools; connects to the fake invoice; above and beyond: tests employees with practice phishing emails.",
     "Defines legal considerations; explains contract terms, data protection and consumer promises; connects with supplier contracts that include delivery penalties; above and beyond: legal review of rebate language."
    ]
+  },
+  {
+   "id": "BFS-3",
+   "ev": "BFS",
+   "n": 3,
+   "area": "Professional Development",
+   "title": "Building the next finance team",
+   "company": "NORTHPOINT PRECISION",
+   "you": "the assistant finance manager",
+   "judge": "the chief financial officer (CFO) of Northpoint Precision",
+   "where": "the CFO's office at Northpoint Precision headquarters",
+   "situation": [
+    "NORTHPOINT PRECISION is a 300-employee manufacturer of parts for electric vehicles. It has doubled in size in four years and now has a nine-person finance department that handles accounting, budgeting, cash management and reporting to the company's board of directors.",
+    "Two problems worry the CFO. The controller, who has run month-end closing and board reports for 20 years, retires in 18 months, and nobody else knows the whole process. And of the five staff accountants hired in the last two years, three have already left; in exit interviews they said they could not see a path to advance and had no time or support for certifications.",
+    "The CFO (judge) wants to grow and keep finance talent inside the company and has asked you, the assistant finance manager, to recommend a professional development plan for the department."
+   ],
+   "ask": "Recommend a professional development plan that prepares Northpoint Precision's finance staff to grow into leadership roles and keeps them at the company.",
+   "open": "The CFO will greet you and ask to hear your ideas. After you present and answer two questions, the CFO will end the role-play by thanking you for your work.",
+   "pis": [
+    "Explain the role and responsibilities of financial management personnel",
+    "Identify skills needed to enhance career progression",
+    "Explain professional designations in the field of business finance (e.g., CF, CFA, CCM, CTP, CFM, etc.)",
+    "Utilize resources that can contribute to professional development (e.g., trade journals/periodicals, professional/trade associations, classes/seminars, trade shows, and mentors)",
+    "Discuss opportunities for building professional relationships in finance"
+   ],
+   "jq": [
+    "If we pay for their certifications, won't they just take them to another company?",
+    "How will I know in a year whether this plan is working?"
+   ],
+   "jqa": [
+    "Explains that people leave when they see no path; ties funding to a stay agreement or payback period, pairs it with promotions and mentoring, and notes that turnover already costs more than certifications.",
+    "Names measures: turnover of staff accountants, certifications earned, internal promotions, successors ready to run the close, and employee survey results."
+   ],
+   "sample": "Publish a finance career ladder (staff accountant, senior accountant, finance manager, controller, CFO) with the responsibilities and skills for each step; name two successors for the controller and have them shadow and then lead parts of the month-end close and board report over 18 months; pay for one certification per person per year (such as CMA, CTP or CFA) with study time built in; give each new hire a senior mentor; fund membership in a professional association and one conference or seminar a year; measure turnover, certifications earned and internal promotions.",
+   "look": [
+    "Defines financial management personnel (CFO, controller, treasurer, financial analysts) and their responsibilities (planning, reporting, cash and risk, advising leaders); connects with the controller's month-end close and board reports.",
+    "Names skills that move people up (technical accounting, analysis, communication, leadership, technology); connects with a career ladder that lists them for each level; above and beyond: a yearly skills review with each employee.",
+    "Defines professional designations and names relevant ones (e.g., CPA, CMA, CFA, CTP); explains what they signal; connects with paying for one certification per person; above and beyond: study time and a bonus when earned.",
+    "Names professional development resources (associations, journals, seminars, trade shows, mentors); connects with mentors for new hires and a conference budget; above and beyond: staff share one thing they learned at a monthly meeting.",
+    "Explains why relationships matter in finance (mentors, peers, bankers, auditors); connects with association membership and local finance networking events; above and beyond: rotating staff into meetings with the auditors and the bank."
+   ],
+   "src": "claude-d7",
+   "scenario": 2
   },
   {
    "id": "BSM-1",
@@ -1718,6 +2028,49 @@
    ]
   },
   {
+   "id": "BSM-3",
+   "ev": "BSM",
+   "n": 3,
+   "area": "Operations",
+   "title": "Too many tents, not enough trucks",
+   "company": "LAKESHORE EVENT RENTALS",
+   "you": "the operations manager",
+   "judge": "the owner of Lakeshore Event Rentals",
+   "where": "the owner's office at the Lakeshore Event Rentals warehouse",
+   "situation": [
+    "LAKESHORE EVENT RENTALS rents tents, tables, chairs, linens and lighting for weddings, graduation parties and company events. It has 22 employees, four delivery trucks and one warehouse, and May through September brings in 80% of its yearly revenue.",
+    "Last summer the business grew 30%, and operations could not keep up. Two weddings were double-booked for the same large tent, nine deliveries arrived late, and customers complained about stained linens and chairs that were missing from their orders. Orders are still taken by phone and written on paper calendars, and customer credit card numbers are kept in a binder at the front desk.",
+    "The owner (judge) expects even more orders next season and has asked you, the operations manager, to recommend how the business should run before the first booking in March."
+   ],
+   "ask": "Recommend changes to Lakeshore Event Rentals' operations that prevent double-bookings, late deliveries and quality problems next season.",
+   "open": "The owner will greet you and ask to hear your ideas. After you present and answer two questions, the owner will end the role-play by thanking you for your work.",
+   "pis": [
+    "Explain the nature of operations",
+    "Describe the use of technology in operations",
+    "Identify quality-control measures",
+    "Streamline work processes",
+    "Explain information privacy, security, and confidentiality considerations in business"
+   ],
+   "jq": [
+    "A new system costs money and my crew is used to paper. How do you get them to use it?",
+    "It's a Saturday in June and a delivery is running two hours late. What should happen?"
+   ],
+   "jqa": [
+    "Explains training before the season, one simple screen per job, a champion on each crew, and showing the crew that it ends the problems that cause angry customers and overtime; keeps paper only as a backup in the first month.",
+    "Calls the customer right away with an honest new time, sends the nearest available crew or truck, offers a make-good, and reviews the cause on Monday so the schedule can be fixed."
+   ],
+   "sample": "Move to an online booking and inventory system that shows real-time availability of every tent, table and chair so nothing is double-booked, with delivery routes and times scheduled in the same system; add a quality checkpoint after cleaning (linens inspected, chairs counted, a packing checklist signed by two people before a truck leaves); streamline the warehouse by staging next-day orders the evening before and grouping deliveries by area; take payments through a secure card processor, shred the binder and limit customer data to staff who need it; measure on-time delivery, order accuracy and complaints.",
+   "look": [
+    "Defines operations as the daily activities that turn inputs into the service customers buy; connects with booking, cleaning, loading and delivering rentals.",
+    "Explains how technology improves operations (real-time inventory, scheduling, routing, digital signatures); connects with ending paper calendars and double-booked tents; above and beyond: customers see availability and book online.",
+    "Defines quality control; names measures such as inspection checklists, standards and counts; connects with stained linens and missing chairs; above and beyond: a two-person sign-off before a truck leaves.",
+    "Defines streamlining as removing wasted steps; connects with staging orders the night before and grouping deliveries by area; above and beyond: tracks load time per order.",
+    "Defines privacy, security and confidentiality; explains the legal and trust risk of card numbers in a binder; connects with a secure payment processor and limited access to customer data."
+   ],
+   "src": "claude-d7",
+   "scenario": 2
+  },
+  {
    "id": "ENT-1",
    "ev": "ENT",
    "n": 1,
@@ -1788,6 +2141,49 @@
     "Why should a lender trust you with a loan?"
    ],
    "src": "claude-bc",
+   "scenario": 2
+  },
+  {
+   "id": "ENT-3",
+   "ev": "ENT",
+   "n": 3,
+   "area": "Entrepreneurship",
+   "title": "One van or two?",
+   "company": "SPOKE & WRENCH",
+   "you": "the owner of Spoke & Wrench",
+   "judge": "the business advisor at the regional Small Business Development Center",
+   "where": "a meeting room at the regional Small Business Development Center",
+   "situation": [
+    "SPOKE & WRENCH is a mobile bike-repair business that you started two years ago. You drive a converted van to customers' homes, schools and offices and fix bikes on the spot. Last year you earned $92,000 in revenue, and you are now booked three weeks out from April through October.",
+    "You want to grow. A second fully equipped van would cost about $48,000, and you would need to hire a second mechanic for about $45,000 a year. Right now you keep your schedule in your phone, track parts in a notebook and do every repair yourself, and you have never hired anyone. A local bank has offered a small-business loan, and an uncle has offered to invest $20,000 for a share of the business.",
+    "You have scheduled a meeting with a business advisor (judge) at the Small Business Development Center to talk through whether and how to expand."
+   ],
+   "ask": "Present your plan for whether and how Spoke & Wrench should add a second van and a second mechanic.",
+   "open": "The business advisor will greet you and ask to hear your ideas. After you present and answer two questions, the business advisor will end the role-play by thanking you for your work.",
+   "pis": [
+    "Explain considerations in making the decision to hire staff",
+    "Explain the need for business systems and procedures",
+    "Assess risks associated with venture",
+    "Identify capital resources needed for the venture",
+    "Assess the costs/benefits associated with resources"
+   ],
+   "jq": [
+    "Why not just raise your prices and stay a one-person business?",
+    "Your uncle's money doesn't have to be paid back. Why not take it instead of the loan?"
+   ],
+   "jqa": [
+    "Weighs it fairly: higher prices may cut demand and still cap income at one person's hours; growth adds risk but builds a business that can run without you; a price increase can be part of the plan.",
+    "Explains that equity means giving up part of ownership and future profits and possibly control; a loan is paid back but you keep the business; compares the cost of each and what the uncle would expect."
+   ],
+   "sample": "Expand in stages: first add an online booking and parts-tracking system and written repair procedures so a second mechanic can work the same way; hire one mechanic for the April–October season, starting in the existing van on peak days, and buy or lease a used second van only after demand holds for a season; list the capital needed (van, tools, parts stock, software) and compare the cost of each with the revenue it adds; finance the van with the bank loan rather than giving up ownership; manage risks with insurance, a cash reserve for the slow winter and a hiring plan with a trial period.",
+   "look": [
+    "Names hiring considerations (workload and demand, cost of wages and taxes, training, finding the right skills, legal requirements, the owner's time); connects with being booked three weeks out.",
+    "Explains why systems and procedures matter (consistency, training, growth without the owner doing everything); connects with online scheduling, parts tracking and written repair steps.",
+    "Assesses the venture's risks (seasonal demand, debt payments, a bad hire, van breakdowns, safety and liability); connects with insurance, a cash reserve and a trial period.",
+    "Identifies capital resources (second van, tools, parts inventory, software); connects with the $48,000 van; above and beyond: compares buying new, buying used and leasing.",
+    "Compares costs and benefits (van and wages against added revenue, loan interest against giving up ownership); connects with deciding between the bank loan and the uncle's investment; above and beyond: a break-even estimate."
+   ],
+   "src": "claude-d7",
    "scenario": 2
   },
   {
@@ -1864,6 +2260,49 @@
    "scenario": 2
   },
   {
+   "id": "FMS-3",
+   "ev": "FMS",
+   "n": 3,
+   "area": "Promotion",
+   "title": "From the cider mill to the grocery aisle",
+   "company": "ORCHARD LANE CIDER CO.",
+   "you": "the marketing manager",
+   "judge": "the president of Orchard Lane Cider Co.",
+   "where": "the president's office at the Orchard Lane cider mill",
+   "situation": [
+    "ORCHARD LANE CIDER CO. is a 90-year-old family cider mill in northern Michigan. Each fall, thousands of visitors come for fresh cider, cinnamon donuts and orchard tours, and the mill gives part of its profits to the local food bank.",
+    "Next fall, for the first time, its bottled cider and a frozen \"donut kit\" will be sold in 40 grocery stores across Michigan. Shoppers there have never visited the mill, the products sit next to national brands with large ad budgets, and the grocery chain charges for extra shelf space and in-store displays. The marketing team also wants to print \"all natural\" and \"fresh-pressed\" on the labels and in ads.",
+    "The president (judge) has a $60,000 promotion budget for the launch and has asked you, the marketing manager, for a plan."
+   ],
+   "ask": "Recommend how Orchard Lane Cider Co. should promote its cider and donut kits in grocery stores during their first season.",
+   "open": "The president will greet you and ask to hear your ideas. After you present and answer two questions, the president will end the role-play by thanking you for your work.",
+   "pis": [
+    "Explain the types of promotion (i.e., institutional, product)",
+    "Describe the regulation of promotion",
+    "Explain the nature of direct marketing channels",
+    "Explain the importance of company involvement in community activities",
+    "Coordinate activities in the promotional mix"
+   ],
+   "jq": [
+    "Our competitors spend millions on TV. Why would shoppers pick us?",
+    "Can we just print \"all natural\" since our cider is only apples?"
+   ],
+   "jqa": [
+    "Explains that Orchard Lane competes on its story, freshness and Michigan roots, not ad volume; sampling and community promotion turn trial into loyal buyers at a far lower cost.",
+    "Explains that claims must be truthful and able to be proven; checks the labeling rules and the company's process (pasteurization, any preservatives) with legal and food-safety advisers before using the words."
+   ],
+   "sample": "Pair institutional promotion (the 90-year family mill and its food bank giving) with product promotion (the cider and donut kits): in-store sampling weekends and shelf displays in the top stores, a QR code on every bottle leading to an email and text club with recipes and coupons, social video from the orchard, and a \"Buy a jug, give a meal\" partnership with the food bank; check every label and ad claim with the company's food-safety and legal advisers so \"fresh-pressed\" and \"all natural\" are accurate under food labeling and advertising rules; run everything on one calendar timed to harvest and measure sales by store.",
+   "look": [
+    "Separates institutional promotion (the mill, its history and values) from product promotion (cider and donut kits); connects with using both so shoppers trust a brand they've never visited.",
+    "Explains that promotion is regulated (truthful advertising, food labeling rules, required substantiation of claims); connects with checking \"all natural\" and \"fresh-pressed\" before they go on labels and ads.",
+    "Defines direct marketing and its channels (email, text, mail, social, QR codes); connects with an email and text club from a code on every bottle; above and beyond: coupons that measure repeat purchases.",
+    "Explains why community involvement matters (goodwill, trust, local loyalty); connects with the food bank partnership and Michigan roots; above and beyond: a giving tracker shoppers can see.",
+    "Explains coordinating the promotional mix (one message, one calendar, each tool supports the others); connects with sampling, displays, social and email timed to harvest season within $60,000."
+   ],
+   "src": "claude-d7",
+   "scenario": 2
+  },
+  {
    "id": "HRM-1",
    "ev": "HRM",
    "n": 1,
@@ -1937,6 +2376,49 @@
    ]
   },
   {
+   "id": "HRM-3",
+   "ev": "HRM",
+   "n": 3,
+   "area": "Emotional Intelligence",
+   "title": "Two offices, one team",
+   "company": "GREAT LAKES FREIGHT SOLUTIONS",
+   "you": "the human resources manager",
+   "judge": "the vice president of operations",
+   "where": "the vice president's office at the Great Lakes Freight Solutions headquarters",
+   "situation": [
+    "GREAT LAKES FREIGHT SOLUTIONS arranges truck shipments for manufacturers across the Midwest. Six months ago it bought a smaller competitor and moved that company's 25 dispatchers into its own office of 40 dispatchers.",
+    "The two groups have not come together. The original team says the new dispatchers ignore procedures; the new team says nobody listens to their ideas and that the best routes are kept for the original staff. Team meetings have turned into arguments, two shift leads stopped speaking to each other, and five of the new dispatchers have quit. Customers have started to notice missed pickups when the two groups fail to hand off loads.",
+    "The vice president of operations (judge) has asked you, the human resources manager, to recommend how to bring the two groups together as one team."
+   ],
+   "ask": "Recommend how Great Lakes Freight Solutions can resolve the conflict between the two dispatch groups and build one team.",
+   "open": "The vice president will greet you and ask to hear your ideas. After you present and answer two questions, the vice president will end the role-play by thanking you for your work.",
+   "pis": [
+    "Use conflict-resolution skills",
+    "Overcome problems and difficulties associated with office politics/turf wars",
+    "Foster open, honest communication",
+    "Show empathy for others",
+    "Lead change"
+   ],
+   "jq": [
+    "One of the shift leads says she will quit if she has to work with the other lead. What do you do?",
+    "How will you know the two groups have become one team?"
+   ],
+   "jqa": [
+    "Meets with her privately, listens and acknowledges her concerns, explains the expectation and the mediation process, sets a follow-up, and documents it; supports her without letting one person block the change.",
+    "Names measures: lower turnover, fewer missed pickups and handoff errors, better engagement survey scores, and mixed teams meeting their shared goals."
+   ],
+   "sample": "Start with listening sessions led by HR in which each group (and the two shift leads, separately, then together) is heard; mediate the shift-lead conflict using a structured process; replace \"old\" and \"new\" teams with mixed teams that share goals and a fair, transparent load-assignment system; adopt one set of procedures built from the best of both companies and explain the reason for every change; hold weekly huddles with an open-question board; train shift leads in coaching and conflict skills; recognize cross-team wins; measure turnover, missed pickups and an engagement survey at 30, 60 and 90 days.",
+   "look": [
+    "Defines conflict resolution and its steps (identify the issue, hear both sides, find common interests, agree on a solution, follow up); connects with mediating the two shift leads.",
+    "Defines office politics and turf wars; explains how unfair load assignments and \"us versus them\" groups hurt results; connects with a transparent assignment system and mixed teams.",
+    "Explains open, honest communication (two-way, timely, safe to disagree); connects with listening sessions, weekly huddles and explaining the reason behind each procedure.",
+    "Defines empathy as understanding another person's feelings and point of view; connects with acknowledging the new dispatchers' loss of their old company and the original team's worry about change.",
+    "Defines leading change; explains steps such as a clear vision, involving people and early wins; connects with building one set of procedures from both companies; above and beyond: a 30-60-90 day plan with measures."
+   ],
+   "src": "claude-d7",
+   "scenario": 2
+  },
+  {
    "id": "MCS-1",
    "ev": "MCS",
    "n": 1,
@@ -1986,7 +2468,7 @@
    "open": "The general manager will greet you and ask to hear your plan. The general manager will end the role-play by thanking you.",
    "pis": [
     "Explain the concept of market and market identification",
-    "Identify ways to segment markets for marketing communications",
+    "Explain the nature of marketing plans",
     "Explain the nature of marketing planning",
     "Explain the concept of marketing strategies",
     "Explain the nature of sales forecasts"
@@ -2002,7 +2484,7 @@
    "sample": "Target younger comedy fans with creator and podcast promotion, a season pass and group packages, and a cozy fall-night experience, tracking sales by channel each week.",
    "look": [
     "Defines market identification; connects with the venue's current audience compared with younger comedy fans.",
-    "Names ways to segment (age, interests, media habits, location); connects with reaching comedy fans who have never heard of the venue.",
+    "Defines a marketing plan and its parts (goals, target market, strategy, tactics, budget, measures); connects with a plan for the eight-night series.",
     "Defines marketing planning; connects with the steps from goal to tactics for the eight-night series.",
     "Defines a marketing strategy; connects with creator and podcast promotion, a season pass and group packages.",
     "Defines a sales forecast; connects with tracking weekly sales toward 1,800 tickets a show."
@@ -2038,6 +2520,49 @@
    ],
    "src": "claude-bc",
    "scenario": 1
+  },
+  {
+   "id": "SEM-3",
+   "ev": "SEM",
+   "n": 3,
+   "area": "Promotion",
+   "title": "Filling the stands for year one",
+   "company": "MICHIGAN MAJORS",
+   "you": "the promotions manager",
+   "judge": "the general manager of the Michigan Majors",
+   "where": "the general manager's office at the Michigan Majors team office",
+   "situation": [
+    "The MICHIGAN MAJORS are a new professional pickleball team in a national league that starts its first season in May. The team will play eight home weekends in a 3,500-seat arena in suburban Detroit, with tickets from $18 to $65.",
+    "Pickleball is the fastest-growing sport in the country, and more than 200,000 people play in southeast Michigan, but few of them know that professional teams exist. The team has sold only 400 season tickets so far. Local clubs, parks departments and senior centers have offered to help, and two players on the roster grew up in Michigan.",
+    "The general manager (judge) has a $75,000 promotion budget for the first season and has asked you, the promotions manager, for a plan to fill the arena."
+   ],
+   "ask": "Present a promotional plan for the Michigan Majors' first season that turns local pickleball players into ticket buyers.",
+   "open": "The general manager will greet you and ask to hear your ideas. After you present and answer two questions, the general manager will end the role-play by thanking you for your work.",
+   "pis": [
+    "Explain the nature of a promotional plan",
+    "Identify the elements of the promotional mix",
+    "Describe word-of-mouth channels used to communicate with targeted audiences",
+    "Identify communications channels used in sales promotion",
+    "Identify ways to track marketing-communications activities"
+   ],
+   "jq": [
+    "Why not spend most of the budget on TV and radio ads to reach the most people?",
+    "It's three weeks before the opener and only 1,200 tickets are sold. What do you change?"
+   ],
+   "jqa": [
+    "Explains that most people who see mass media don't play pickleball; targeted channels and word of mouth reach players who are most likely to buy, cost less and can be tracked.",
+    "Checks the tracking to see which channels are selling, shifts money into them, adds a time-limited group offer through clubs, and uses players and ambassadors for a final push."
+   ],
+   "sample": "A \"Play Here, Watch Pros\" plan with goals (average 2,500 fans a weekend), a target of local club and park players, and a budget: clinics with the Michigan-born players at local clubs, club captains as paid ambassadors with group-ticket codes, short social videos and targeted digital ads, a free open-play session on the arena courts before each home weekend, and group and family ticket packs sold through clubs and parks departments; every channel gets its own promo code or link so sales can be tracked weekly and money moved to what works.",
+   "look": [
+    "Defines a promotional plan and its parts (goals, target audience, message, promotional mix, schedule, budget, measures); connects with a first-season plan within $75,000.",
+    "Names the elements (advertising, personal selling, sales promotion, public relations, direct and digital marketing); connects with how each one is used to reach local players.",
+    "Defines word of mouth and its channels (referrals, ambassadors, reviews, social sharing, community groups); connects with club captains and local players who spread the word.",
+    "Defines sales promotion and names channels to deliver it (club partners, parks departments, social media, email, in-arena); connects with group packs and promo codes.",
+    "Explains ways to track promotion (promo codes, unique links, ticket sales by channel, social engagement, surveys); connects with moving the budget to the channels that sell tickets."
+   ],
+   "src": "claude-d7",
+   "scenario": 2
   }
  ],
  "guides": [
