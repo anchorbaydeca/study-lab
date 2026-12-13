@@ -2630,6 +2630,125 @@
    "built": [
     "ENT"
    ]
+  },
+  {
+   "area": "Financial Analysis",
+   "pdf": "pdf/guides/financial-analysis.pdf",
+   "pages": 3,
+   "built": [
+    "PEN"
+   ]
+  },
+  {
+   "area": "Managing Risk",
+   "pdf": "pdf/guides/managing-risk.pdf",
+   "pages": 3,
+   "built": [
+    "PFL"
+   ]
+  },
+  {
+   "area": "Product/Service Management",
+   "pdf": "pdf/guides/product-service-management.pdf",
+   "pages": 4,
+   "built": [
+    "AAM"
+   ]
+  },
+  {
+   "area": "Risk Management",
+   "pdf": "pdf/guides/risk-management.pdf",
+   "pages": 2,
+   "built": [
+    "BFS"
+   ]
+  },
+  {
+   "area": "Marketing-Information Management",
+   "pdf": "pdf/guides/marketing-information-management.pdf",
+   "pages": 3,
+   "built": [
+    "BSM"
+   ]
+  },
+  {
+   "area": "Human Resource Management",
+   "pdf": "pdf/guides/human-resources-management.pdf",
+   "pages": 5,
+   "built": [
+    "HRM"
+   ],
+   "title": "Human Resources Management"
+  },
+  {
+   "area": "Emotional Intelligence",
+   "pdf": "pdf/guides/emotional-intelligence.pdf",
+   "pages": 5,
+   "built": [
+    "HRM"
+   ]
+  },
+  {
+   "area": "Promotion",
+   "pdf": "pdf/guides/promotion-marketing-supplement.pdf",
+   "pages": 3,
+   "built": [
+    "FMS",
+    "SEM"
+   ],
+   "title": "Promotion: Marketing Supplement",
+   "supp": true
+  },
+  {
+   "area": "Promotion",
+   "pdf": "pdf/guides/promotion-entrepreneurship-supplement.pdf",
+   "pages": 1,
+   "built": [
+    "ENT"
+   ],
+   "title": "Promotion: Entrepreneurship Supplement",
+   "supp": true
+  },
+  {
+   "area": "Professional Development",
+   "pdf": "pdf/guides/professional-development-finance-supplement.pdf",
+   "pages": 2,
+   "built": [
+    "BFS"
+   ],
+   "title": "Professional Development: Finance Supplement",
+   "supp": true
+  },
+  {
+   "area": "Market Planning",
+   "pdf": "pdf/guides/market-planning-entrepreneurship-supplement.pdf",
+   "pages": 1,
+   "built": [
+    "ETDM"
+   ],
+   "title": "Market Planning: Entrepreneurship Supplement",
+   "supp": true
+  },
+  {
+   "area": "Operations",
+   "pdf": "pdf/guides/operations-marketing-supplement.pdf",
+   "pages": 1,
+   "built": [
+    "BSM"
+   ],
+   "title": "Operations: Marketing Supplement",
+   "supp": true
+  },
+  {
+   "area": "Customer Relations",
+   "pdf": "pdf/guides/customer-relations-marketing-supplement.pdf",
+   "pages": 1,
+   "built": [
+    "AAM",
+    "ASM"
+   ],
+   "title": "Customer Relations: Marketing Supplement",
+   "supp": true
   }
  ]
 }

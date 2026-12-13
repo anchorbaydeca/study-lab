@@ -1362,12 +1362,13 @@ async function rpHome(top){stopTimer(); document.querySelector('main').classList
   app.querySelectorAll('[data-case]').forEach(b=>b.onclick=()=>rpCase(b.dataset.case));
   if(top)scrollTo(0,0)}
 function guideFor(g,list){const b=g.built||[], o=list.filter(x=>!b.includes(x.split(' ')[0]));
+  if(g.supp)return `Supplement for ${esc(b.join(' and '))}; use it with the ${esc(g.area)} guide`;
   return `Built for ${esc(b.join(' and '))}`+(o.length?`; also covers the area for ${esc(o.join(', '))}`:'')}
 function rpGuides(d,evs){const used={}; for(const e of evs)e.areas.forEach((a,i)=>{(used[a]=used[a]||[]).push(e.ev+(e.areas.length>1?` (Scenario ${i+1})`:''))});
   const have=(d.guides||[]).filter(g=>used[g.area]), missing=Object.keys(used).filter(a=>!(d.guides||[]).some(g=>g.area===a)).sort();
   return `<section class="card" style="display:grid;gap:12px" id="guides">
     <div style="display:grid;gap:4px"><h2>Study guides</h2><p class="muted" style="margin:0;font-size:14px">One guide per instructional area, with every performance indicator you could see at District broken into what to define and what to explain. Print them or read them on your phone.</p></div>
-    <div class="rplist">${have.map(g=>`<div class="rpev"><span class="nm">${esc(g.area)}</span><span class="meta">${guideFor(g,used[g.area])} · ${g.pages} pages</span><div class="rpcases"><a class="btn ghost sm" href="${esc(g.pdf)}" target="_blank" rel="noopener">Open the ${esc(g.area)} guide (PDF)</a></div></div>`).join('')||'<p class="muted" style="margin:0;font-size:14px">No guides for these events yet.</p>'}</div>
+    <div class="rplist">${have.map(g=>`<div class="rpev"><span class="nm">${esc(g.title||g.area)}</span><span class="meta">${guideFor(g,used[g.area])} · ${g.pages} page${g.pages===1?'':'s'}</span><div class="rpcases"><a class="btn ghost sm" href="${esc(g.pdf)}" target="_blank" rel="noopener">Open the ${esc(g.title||g.area)} ${g.supp?'':'guide '}(PDF)</a></div></div>`).join('')||'<p class="muted" style="margin:0;font-size:14px">No guides for these events yet.</p>'}</div>
     ${missing.length?`<p class="muted" style="margin:0;font-size:13px">Coming next: ${esc(missing.join(', '))}.</p>`:''}
   </section>`}
 async function rpCase(id){stopTimer();
