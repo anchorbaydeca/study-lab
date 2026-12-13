@@ -293,15 +293,15 @@
    "title": "Getting hired this summer",
    "company": "MAPLE RIDGE STAFFING",
    "you": "the recruiting assistant",
-   "judge": "the branch manager of Maple Ridge Staffing",
-   "where": "the branch manager's office at Maple Ridge Staffing",
+   "judge": "the high school intern at Maple Ridge Staffing",
+   "where": "the front office at Maple Ridge Staffing",
    "situation": [
-    "MAPLE RIDGE STAFFING places workers in jobs at local businesses, including summer jobs for teens at amusement parks, grocery stores, camps and restaurants. Each spring it holds a teen hiring event where employers interview on the spot.",
-    "Last year, 300 teens came to the event, but only 90 were hired. Employers said many applicants did not know what jobs they wanted, brought no resume, gave one-word answers in interviews and never followed up. Several employers have said they may skip this year's event.",
-    "The branch manager (judge) wants to offer a free workshop the week before the hiring event and has asked you, the recruiting assistant, to plan what teens should learn."
+    "MAPLE RIDGE STAFFING places workers in jobs at local businesses, including summer jobs for teens at amusement parks, grocery stores, camps and restaurants. You are a recruiting assistant who screens applications and schedules interviews for employers.",
+    "This spring the agency has a high school intern (judge) who wants a summer job of their own. The intern has applied to ten jobs through job apps and heard nothing back, and admits to using an AI app to write a resume in five minutes. Employers have told you that many teen resumes now sound the same, many applicants give one-word answers in interviews, and almost nobody follows up afterward.",
+    "The intern (judge) has asked you how to actually get hired this summer."
    ],
-   "ask": "Plan a workshop that prepares teens to get hired at Maple Ridge Staffing's summer hiring event.",
-   "open": "The branch manager will greet you and ask to hear your ideas. After you present and answer two questions, the branch manager will end the role-play by thanking you for your work.",
+   "ask": "Explain to the intern how to search for, apply for, interview for and follow up on a summer job.",
+   "open": "The intern will greet you and ask you to explain. After you explain and answer two questions, the intern will end the role-play by thanking you.",
    "pis": [
     "Utilize job-search strategies",
     "Prepare a resume",
@@ -309,19 +309,19 @@
     "Write a follow-up letter after job interviews"
    ],
    "jq": [
-    "Most of these teens have never had a job. What should they put on a resume?",
-    "How will we know the workshop was worth it?"
+    "Can't I just have an AI app write my resume? It's faster.",
+    "I applied to ten jobs online and never heard back. What should I do differently?"
    ],
    "jqa": [
-    "School, grades or favorite classes, sports, clubs, volunteering, babysitting or yard work, and skills such as reliability, teamwork and technology.",
-    "Compares the number and rate of teens hired with last year (90 of 300), surveys employers about applicant preparation, and asks teens what helped."
+    "Explains that AI can help with a first draft, but the resume must be accurate, specific and in your own words; employers notice generic resumes, and you have to be able to talk about everything on it in the interview.",
+    "Targets fewer, better-fit jobs, tailors each application, follows up with a call or visit, uses personal connections and goes to hiring events."
    ],
-   "sample": "A two-hour \"Get Hired This Summer\" workshop: a job-search station where teens choose two or three target jobs and research the employers coming to the event; a resume lab with a one-page template that counts school, sports, clubs and volunteering as experience; mock interviews with practice questions and feedback on handshake, eye contact and answering with examples; and a follow-up station where each teen drafts a thank-you email to send within 24 hours; measure hires and employer feedback after the event.",
+   "sample": "Target two or three kinds of jobs and research the employers instead of applying everywhere; use networks (family, coaches, teachers) and hiring events as well as job apps; write a one-page resume in your own words that counts school, sports, clubs and volunteering, and use any AI tool only as a starting draft you check and personalize; prepare for interviews with examples (\"Tell me about a time…\"), dress the part and ask one question; send a short thank-you email within 24 hours.",
    "look": [
-    "Defines job-search strategies (identify target jobs, research employers, use networks and job boards, prepare before applying); connects with researching the employers coming to the event.",
-    "Defines a resume and its parts (contact, objective or summary, education, experience, skills, activities); connects with a one-page template that counts school, sports and volunteering.",
-    "Explains how to interview (prepare, dress, greet, answer with examples, ask a question, close); connects with mock interviews to fix one-word answers.",
-    "Defines a follow-up letter and what it includes (thanks, interest, a reminder of a strength); connects with a thank-you email within 24 hours; above and beyond: tracks how many teens send one."
+    "Defines job-search strategies (target jobs, research employers, use networks, job apps and hiring events); connects with the intern's ten applications and no replies.",
+    "Defines a resume and its parts (contact, summary, education, experience, skills, activities); connects with writing it in your own words so it stands out from generic AI-written resumes.",
+    "Explains how to interview (prepare, dress, greet, answer with examples, ask a question, close); connects with fixing one-word answers.",
+    "Defines a follow-up letter and what it includes (thanks, interest, a reminder of a strength); connects with a thank-you email within 24 hours."
    ],
    "src": "claude-d7"
   },
@@ -371,38 +371,38 @@
    "area": "Financial Analysis",
    "title": "From shoebox to bank loan",
    "company": "BAYSIDE SCREEN PRINTING",
-   "you": "the part-time business assistant",
-   "judge": "the owner of Bayside Screen Printing",
-   "where": "the owner's work space at Bayside Screen Printing",
+   "you": "the owner of Bayside Screen Printing",
+   "judge": "the new part-time bookkeeping assistant",
+   "where": "the work space at Bayside Screen Printing",
    "situation": [
-    "BAYSIDE SCREEN PRINTING makes custom T-shirts and hoodies for schools, sports teams and local businesses. The owner started it in a garage two years ago, and sales have grown from $40,000 to $110,000 a year.",
-    "The owner keeps receipts in a box, uses one checking account for both personal and business money, and checks the account balance to decide whether the business is doing well. Last month a large order for a school took longer than expected, and the owner nearly could not pay a supplier on time.",
-    "Now the owner wants a $25,000 bank loan for a second printing press. The bank asked for an income statement and a balance sheet, and the owner does not have either. The owner has asked you, the part-time business assistant, what needs to change."
+    "BAYSIDE SCREEN PRINTING makes custom T-shirts and hoodies for schools, sports teams and local businesses. You started it in your garage two years ago, and sales have grown from $40,000 to $110,000 a year.",
+    "Until now you kept receipts in a box, used one checking account for both personal and business money, and checked the account balance to decide whether the business was doing well. Last month you nearly could not pay a supplier on time, and the bank has asked for an income statement and a balance sheet before it will consider a $25,000 loan for a second printing press.",
+    "You have hired a part-time bookkeeping assistant (judge), a college student, who starts today. The new assistant wants to understand why the business needs all of this record-keeping and how it connects to the loan."
    ],
-   "ask": "Explain to the owner how to get Bayside Screen Printing's finances in order so the business can make better decisions and qualify for the loan.",
-   "open": "The owner will greet you and ask to hear your ideas. After you present and answer two questions, the owner will end the role-play by thanking you for your work.",
+   "ask": "Explain to the new bookkeeping assistant why finance, credit, financial information and accounting matter to Bayside Screen Printing.",
+   "open": "The new assistant will greet you and ask you to explain. After you explain and answer two questions, the new assistant will end the role-play by thanking you.",
    "pis": [
     "Explain the role of finance in business",
     "Explain the purposes and importance of credit",
     "Describe the need for financial information",
     "Explain the concept of accounting"
    ],
-   "src": "claude-bc",
    "jq": [
-    "I know how much money I make. It's right there in my account. Why do I need all this paperwork?",
-    "What if the bank says no?"
+    "You always know how much money is in the account. Why do you need me to record everything?",
+    "What happens if the bank still says no?"
    ],
    "jqa": [
-    "Explains that a balance mixes personal and business money and ignores bills not yet paid; the bank, taxes and good pricing decisions require real statements.",
-    "Offers options: equipment financing, a small-business microloan, leasing a press or saving, while improving records to reapply."
+    "Explains that the balance mixes personal and business money and ignores bills not yet paid; the bank, taxes and pricing decisions need real statements built from complete records.",
+    "Offers options: equipment financing, a small-business microloan, leasing a press or saving, while the better records strengthen a second application."
    ],
-   "sample": "Open a separate business checking account and credit card, record every sale and expense in simple accounting software each week, and produce a monthly income statement, balance sheet and cash flow summary; use those statements to show the bank how the press will pay for itself and to build business credit by paying suppliers on time; set a goal to apply for the loan within 60 days.",
+   "sample": "Finance is how the business plans for, gets and manages money, including the decision to borrow $25,000 for a press; credit lets the business buy the press now and pay it back from the added orders, but the bank lends only when records prove the business can repay; an account balance is not profit, so the assistant will record every sale and expense weekly in a separate business account; accounting turns those records into the monthly income statement and balance sheet the owner and the bank use to decide.",
    "look": [
     "Defines finance as planning, getting and managing money; explains its role in growth decisions; connects with the $25,000 press decision.",
     "Defines credit; explains why lenders need proof of repayment ability; connects with the loan and paying suppliers on time to build business credit.",
     "Defines financial information; explains why an account balance is not profit; connects with the near-miss supplier payment.",
-    "Defines accounting; explains recording, classifying and summarizing transactions; connects with weekly bookkeeping and monthly statements."
-   ]
+    "Defines accounting; explains recording, classifying and summarizing transactions; connects with the assistant's weekly bookkeeping and the monthly statements."
+   ],
+   "src": "claude-d7"
   },
   {
    "id": "PFN-1",
@@ -477,18 +477,18 @@
    "ev": "PFN",
    "n": 3,
    "area": "Professional Development",
-   "title": "No more April mistakes",
+   "title": "Your first tax season",
    "company": "BAYSIDE TAX & BOOKKEEPING",
-   "you": "the office coordinator",
-   "judge": "the owner of Bayside Tax & Bookkeeping",
-   "where": "the owner's office at Bayside Tax & Bookkeeping",
+   "you": "the returning seasonal assistant",
+   "judge": "the new seasonal assistant",
+   "where": "the front office at Bayside Tax & Bookkeeping",
    "situation": [
-    "BAYSIDE TAX & BOOKKEEPING is a small firm that prepares tax returns and keeps the books for families and small businesses. From February through mid-April it hires six seasonal assistants, many of them college students, to scan documents, enter information and schedule appointments.",
-    "Last season went badly. Client documents were misfiled, two returns were entered with the wrong client's numbers, assistants waited for the owner to answer every small question, and three appointments were double-booked during the busiest week. The firm caught the errors before any return was filed, but it lost several clients.",
-    "The owner (judge) is hiring the seasonal assistants again and has asked you, the office coordinator, to recommend how to prepare them so the busy season runs smoothly."
+    "BAYSIDE TAX & BOOKKEEPING prepares tax returns and keeps the books for families and small businesses. From February through mid-April it hires six seasonal assistants to scan documents, enter information and schedule appointments. You are returning for your second season.",
+    "Last season went badly: client documents were misfiled, two returns were entered with the wrong client's numbers, assistants waited for the owner to answer every small question, and three appointments were double-booked. This year the firm also switched to a new online client portal and e-signature software that every assistant must learn.",
+    "A new seasonal assistant (judge) starts Monday and has asked you how to do well this season."
    ],
-   "ask": "Recommend how Bayside Tax & Bookkeeping should prepare its seasonal assistants to work accurately and independently this tax season.",
-   "open": "The owner will greet you and ask to hear your ideas. After you present and answer two questions, the owner will end the role-play by thanking you for your work.",
+   "ask": "Explain to the new seasonal assistant how to work accurately and independently during tax season.",
+   "open": "The new assistant will greet you and ask you to explain. After you explain and answer two questions, the new assistant will end the role-play by thanking you.",
    "pis": [
     "Demonstrate systematic behavior",
     "Make decisions",
@@ -496,19 +496,19 @@
     "Explain the need for ongoing education as a worker"
    ],
    "jq": [
-    "An assistant notices that a client's W-2 is missing from the file the day before the appointment. What should they do?",
-    "These are seasonal workers. Why spend time on ongoing education for people who leave in April?"
+    "How do I know when to ask the owner and when to figure it out myself?",
+    "It's only a three-month job. Why do I need to keep learning?"
    ],
    "jqa": [
-    "Checks the scan log and other folders, contacts the client to request a copy, notes it in the problem log and tells the owner if it is not resolved before the appointment.",
-    "Because accuracy matters every day, rules change each year, and well-trained assistants are more likely to return next season, saving training time."
+    "Explains the decision steps: if it follows a written procedure, decide; if it involves client money, tax rules or anything unclear, check first; log it either way.",
+    "Because accuracy matters every day, the portal and tax rules are new this year, and learning now makes the work faster and leads to being asked back or recommended for other jobs."
    ],
-   "sample": "A two-day training before the season with a written daily workflow (check in documents, scan, file in one naming system, enter, double-check against the source, log), a shared calendar with one person approving appointments, a decision guide that says which questions assistants may decide themselves and which go to the owner, a problem log reviewed at a 10-minute daily huddle, and short refresher sessions on new tax-season updates; measure errors caught, appointment problems and client complaints.",
+   "sample": "Follow the same steps for every client (check in documents, scan, file with one naming system, enter, double-check against the source, log); know which decisions you can make yourself and which go to the owner; write problems in the problem log and bring them to the 10-minute daily huddle; and keep learning the new portal and each year's tax updates, because rules and software change every season.",
    "look": [
-    "Defines systematic behavior (planning and organizing work into steps); connects with a written daily workflow and one file-naming system so documents are not misfiled.",
-    "Defines decision making and its steps (define the problem, list options, choose, act, evaluate); connects with a decision guide that tells assistants what they may decide themselves.",
-    "Defines problem solving; connects with a problem log and daily huddle so issues are fixed before they repeat; above and beyond: the double-check step that catches wrong numbers.",
-    "Explains why workers need ongoing education (tax rules, software and procedures change every year); connects with short refresher sessions during the season."
+    "Defines systematic behavior (planning and organizing work into steps); connects with one workflow and file-naming system so documents are not misfiled.",
+    "Defines decision making and its steps (define the problem, list options, choose, act, evaluate); connects with knowing what an assistant may decide without the owner.",
+    "Defines problem solving; connects with the problem log and the double-check that catches wrong numbers.",
+    "Explains why workers need ongoing education (rules, software and procedures change); connects with learning the new client portal and e-signature software."
    ],
    "src": "claude-d7"
   },
@@ -638,37 +638,37 @@
    "title": "Your best night out",
    "company": "NORTHSTAR CINEMAS",
    "you": "the guest services supervisor",
-   "judge": "the general manager",
-   "where": "the general manager's office at Northstar Cinemas",
+   "judge": "the new part-time employee",
+   "where": "the lobby of Northstar Cinemas before the doors open",
    "situation": [
     "NORTHSTAR CINEMAS is a 10-screen movie theater with reclining seats and a full concession stand. Its slogan and brand promise is \"Your best night out.\"",
-    "Recent online reviews tell a different story: long concession lines, sticky floors, employees on their phones, and a rude answer when a guest asked for help with a broken recliner. A new theater with a restaurant and bowling is opening 10 minutes away next spring.",
-    "Most of the theater's 45 employees are part-time high school and college students. The general manager (judge) wants the staff to deliver the brand promise and to handle unhappy guests better, and has asked you for a plan."
+    "Recent online reviews tell a different story: long concession lines, sticky floors, employees on their phones, and a rude answer when a guest asked for help with a broken recliner. A new theater with a restaurant and bowling is opening 10 minutes away next spring, and most of Northstar's 45 employees are part-time high school and college students.",
+    "A new part-time employee (judge) is starting a first shift tonight at the concession stand. Before the doors open, the new employee asks you why everyone keeps talking about \"Your best night out\" and what to do when a guest is upset."
    ],
-   "ask": "Present a plan for how Northstar's employees can deliver the brand promise and handle unhappy guests.",
-   "open": "The general manager will greet you and ask to hear your ideas. After you present and answer two questions, the general manager will end the role-play by thanking you for your work.",
+   "ask": "Explain to the new employee how Northstar treats its guests, what the brand promise means for the job, and how to handle an unhappy guest.",
+   "open": "The new employee will greet you and ask you to explain. After you explain and answer two questions, the new employee will end the role-play by thanking you.",
    "pis": [
     "Explain the nature of positive customer relations",
     "Identify company's brand promise",
     "Handle difficult customers",
     "Determine ways of reinforcing the company's image through employee performance"
    ],
-   "src": "claude-bc",
    "jq": [
-    "If we let employees give away free things, won't people take advantage?",
-    "How do we get part-time teenage employees to care about our brand?"
+    "A guest is yelling at me about a broken recliner during the movie. What do I actually say?",
+    "I'm just working the concession stand. How does what I do change what people think of the theater?"
    ],
    "jqa": [
-    "Sets limits, logs every make-good for the manager to review, and shows that keeping a guest is worth far more than $15.",
-    "Explains why it matters, recognizes good work, involves them in setting standards and has managers model it."
+    "Stays calm, listens, apologizes, offers a different seat or a free pass the theater allows, gets a supervisor if needed, and follows up before the guest leaves.",
+    "Explains that guests judge the whole theater by every employee they meet; a friendly greeting, a fast line and a clean counter show up in reviews and in whether guests come back."
    ],
-   "sample": "\"Best Night Out\" standards for every shift: greet every guest, phones away, 10-minute theater checks; train every employee in a simple five-step way to handle upset guests and let them fix problems on the spot with a free popcorn or pass up to $15, logged for the manager; recognize employees named in good reviews; use mystery shoppers; measure review ratings and complaints.",
+   "sample": "Positive customer relations keep guests coming back, which matters more with a new competitor opening; the brand promise is \"Your best night out,\" so every employee is part of keeping it; with an upset guest, listen, apologize, solve it or get a supervisor, and follow up, using the free popcorn or pass the theater allows; and small habits such as greeting every guest, keeping phones away and checking the theater shape what people say in reviews.",
    "look": [
     "Defines positive customer relations; explains why loyal guests matter with a new competitor coming; connects to the reviews.",
-    "Defines a brand promise; explains that employees must keep it; connects with \"Your best night out\" standards.",
+    "Defines a brand promise; explains that every employee keeps it or breaks it; connects with \"Your best night out.\"",
     "Defines a difficult customer and the steps to handle one; connects with the broken-recliner guest.",
-    "Defines how employee performance shapes image; connects with training, recognition and mystery shoppers."
-   ]
+    "Defines how employee performance shapes the company's image; connects with greeting guests, phones away and theater checks."
+   ],
+   "src": "claude-d7"
   },
   {
    "id": "PFL-1",
@@ -1488,7 +1488,7 @@
    "area": "Market Planning",
    "title": "A new stadium to fill",
    "company": "LAKESHORE FC",
-   "you": "the marketing team for Lakeshore FC",
+   "you": "marketing team for Lakeshore FC",
    "judge": "the president of Lakeshore FC",
    "where": "a meeting in the president's office at Lakeshore FC",
    "situation": [
@@ -1922,7 +1922,7 @@
    "judge": "the chief financial officer (CFO) of Northpoint Precision",
    "where": "the CFO's office at Northpoint Precision headquarters",
    "situation": [
-    "NORTHPOINT PRECISION is a 300-employee manufacturer of parts for electric vehicles. It has doubled in size in four years and now has a nine-person finance department that handles accounting, budgeting, cash management and reporting to the company's board of directors.",
+    "NORTHPOINT PRECISION is a 300-employee manufacturer of parts for electric vehicles. It has doubled in size in four years and now has a nine-person finance department that handles accounting, budgeting, cash management and reporting to the company's board of directors. This year it is also adding automated reporting software that will take over much of the routine data entry.",
     "Two problems worry the CFO. The controller, who has run month-end closing and board reports for 20 years, retires in 18 months, and nobody else knows the whole process. And of the five staff accountants hired in the last two years, three have already left; in exit interviews they said they could not see a path to advance and had no time or support for certifications.",
     "The CFO (judge) wants to grow and keep finance talent inside the company and has asked you, the assistant finance manager, to recommend a professional development plan for the department."
    ],
@@ -1946,7 +1946,7 @@
    "sample": "Publish a finance career ladder (staff accountant, senior accountant, finance manager, controller, CFO) with the responsibilities and skills for each step; name two successors for the controller and have them shadow and then lead parts of the month-end close and board report over 18 months; pay for one certification per person per year (such as CMA, CTP or CFA) with study time built in; give each new hire a senior mentor; fund membership in a professional association and one conference or seminar a year; measure turnover, certifications earned and internal promotions.",
    "look": [
     "Defines financial management personnel (CFO, controller, treasurer, financial analysts) and their responsibilities (planning, reporting, cash and risk, advising leaders); connects with the controller's month-end close and board reports.",
-    "Names skills that move people up (technical accounting, analysis, communication, leadership, technology); connects with a career ladder that lists them for each level; above and beyond: a yearly skills review with each employee.",
+    "Names skills that move people up (technical accounting, data analysis, communication, leadership, technology); connects with automated reporting shifting staff from data entry to analysis; above and beyond: a yearly skills review with each employee.",
     "Defines professional designations and names relevant ones (e.g., CPA, CMA, CFA, CTP); explains what they signal; connects with paying for one certification per person; above and beyond: study time and a bonus when earned.",
     "Names professional development resources (associations, journals, seminars, trade shows, mentors); connects with mentors for new hires and a conference budget; above and beyond: staff share one thing they learned at a monthly meeting.",
     "Explains why relationships matter in finance (mentors, peers, bankers, auditors); connects with association membership and local finance networking events; above and beyond: rotating staff into meetings with the auditors and the bank."

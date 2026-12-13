@@ -86,7 +86,7 @@ def student(c):
     disc = ''
     if team and c.get('discuss'):
         disc = f'<p style="margin-top:8px"><b>THE {E(jt.upper())} WANTS YOUR TEAM TO DISCUSS:</b></p><ul>' + ''.join(f'<li>{E(d)}</li>' for d in c['discuss']) + '</ul>'
-    close = (f'The role-play begins with {"your team" if team else "you"} in {E(c["setting"])}. The {E(jt)} (judge) will greet {"your team" if team else "you"} and ask to hear your ideas. '
+    close = (f'The role-play begins with {"your team" if team else "you"} in {E(c["setting"])}. The {E(jt)} (judge) will greet {"your team" if team else "you"} and {"ask you to explain" if c.get("explain") else "ask to hear your ideas"}. '
              f'After you have presented and answered the judge\'s questions, the judge will conclude the role-play by thanking you for your work.')
     pg.append(page(f'{code} · The Situation', c['company'],
         f'<p class="small">{E(you)}. The {E(lc(c["judge"]))} is your judge. Setting: {E(c["setting"])}.</p>' + ''.join(f'<p style="font-size:8.8pt">{E(s)}</p>' for s in c['sit']) +
@@ -140,7 +140,7 @@ def judge(c):
     pg = []
     pg.append(page(f"Judge's Instructions · {code}", c['name'],
         f'<p><b>Your role:</b> {E(c["judge"])}{"" if c["company"].title().lower() in c["judge"].lower() else " of " + E(c["company"])}. {E(pl)}</p><h2>The Situation</h2>' + ''.join(f'<p>{E(s)}</p>' for s in c['sit']) +
-        f'<p><b>The ask:</b> {E(c["task"])}</p><h2>How the role-play runs</h2><ol><li>Greet the {who} and ask to hear {"their" if team else "his or her"} ideas.</li>'
+        f'<p><b>The ask:</b> {E(c["task"])}</p><h2>How the role-play runs</h2><ol><li>Greet the {who} and {("ask him or her to explain" if c.get("explain") else ("ask to hear their ideas" if team else "ask to hear his or her ideas"))}.</li>'
         f'<li>Let {"them" if team else "the participant"} present without interrupting (up to {pres} minutes).</li><li>Ask both questions below, in order.</li><li>Thank {"them" if team else "the participant"} and close the role-play, then score.</li></ol>'
         '<div class="pink"><div class="ttl">REQUIRED JUDGE QUESTIONS</div><ol>' + ''.join(f'<li>{E(q)}</li>' for q, _ in c['qs']) + '</ol></div>', fl, '', 1))
     pg.append(page(f"Judge's Instructions · {code}", 'What to look for',
