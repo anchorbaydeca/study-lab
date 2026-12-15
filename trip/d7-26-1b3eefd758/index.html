@@ -2858,7 +2858,7 @@ const BUS_SVG = `<svg class="busfig" viewBox="0 0 640 220" xmlns="http://www.w3.
 <g fill="#23272e"><path d="M482 180 a40 40 0 0 1 80 0 Z"/><path d="M66 180 a40 40 0 0 1 112 0 Z"/></g>
 <g><circle cx="522" cy="180" r="27" fill="#1a1a1a"/><circle cx="522" cy="180" r="12" fill="#bdbdbd"/><circle cx="96" cy="180" r="25" fill="#1a1a1a"/><circle cx="96" cy="180" r="11" fill="#bdbdbd"/><circle cx="150" cy="180" r="27" fill="#1a1a1a"/><circle cx="150" cy="180" r="12" fill="#bdbdbd"/></g>
 </svg>`;
-const COACH = {model:"MCI motorcoach", unit:"", year:"", length:"", seats:"56 passengers", amenities:"Leather seating", operator:"ALLSTAR Chauffeured Services", base:"Troy, MI · 248-549-8800", chauffeur:""};
+const COACH = {model:"MCI motorcoach", unit:"", year:"", length:"", seats:"56 passengers", amenities:"Leather seating", operator:"ALLSTAR Chauffeured Services", base:"Troy, MI · 248-549-8800", chauffeur:"Ms. Chanta"};
 const BUS_IMG = "bus.png";
 const SHOW_PHOTO = true;
 const isMobLbl = () => typeof isMob==="function" && isMob();
@@ -3383,7 +3383,7 @@ document.addEventListener("keydown",e=>{ if(!$("display").hidden && (e.key==="h"
 if(DEMO){ $("startH").textContent="Demo: Thursday's drive at 90× speed"; $("startBtn").textContent="Start demo"; const a=document.querySelector('#dNav a[href="#home"]'); a.textContent="Exit demo"; const tag=document.createElement("div"); tag.className="demo-tag"; tag.textContent="Demo · 90× speed"; $("stage").appendChild(tag); }
 document.addEventListener("visibilitychange",async()=>{ if(document.visibilityState==="visible" && !$("display").hidden && $("startOv").hidden && navigator.wakeLock){ try{ wakeLock=await navigator.wakeLock.request("screen"); }catch(e){} } });
 if(CITY_BG) $("slInfo").style.setProperty("--city",`url("${CITY_BG}")`);
-const BUILD_ID="1797310493";
+const BUILD_ID="1797334766";
 setInterval(async()=>{ try{ const r=await fetch("version.json?"+Date.now(),{cache:"no-store"}); if(r.ok){ const j=await r.json(); if(j.build && j.build!==BUILD_ID) location.reload(); } }catch(e){} }, 90000);
 route();
 initDb(()=>tick(true));
