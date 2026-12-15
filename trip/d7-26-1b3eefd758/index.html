@@ -2825,7 +2825,7 @@ function applyPlan(plan){ PLAN=plan; LEGS.forEach(l=>{ const b=BASE_LEGS.find(x=
 const DEFAULT_QR = {url:"", label:"", rotate:false, showUntil:0};
 const TRIP_TITLE = "District 7 Conference";
 const TRIP_ID = "d7-26-1b3eefd758";
-const SEED = {"state": {"leg": "L1", "departed": {}, "arrived": {}, "rest": {}, "delay": {}, "theme": "auto", "qr": {"url": "", "label": "", "rotate": false, "showUntil": 0}}, "plan": {"legs": {}}, "fix": null, "anns": []};
+const SEED = {"state": {"leg": "L1", "departed": {"L1": 1797337800000}, "arrived": {}, "rest": {}, "delay": {}, "theme": "auto", "qr": {"url": "", "label": "", "rotate": false, "showUntil": 0}}, "plan": {"legs": {"L1": {"arr": 1797342293901}}}, "fix": {"at": 1797338880000, "label": "I-94 at exit 241 (21 Mile Rd)", "lat": 42.6195, "lon": -82.837, "leg": "L1", "source": "reported"}, "anns": []};
 const FB_CONFIG = {apiKey:"AIzaSyAKBxWq4spTsT7klcoxJpyG-_LfR_Pfwf0",authDomain:"anchor-bay-deca-study-lab.firebaseapp.com",projectId:"anchor-bay-deca-study-lab",storageBucket:"anchor-bay-deca-study-lab.firebasestorage.app",messagingSenderId:"34406197893",appId:"1:34406197893:web:a3b135791c6ae1b3b0d7ec"};
 const SL_DOMAIN = "abdeca-studylab.invalid", SL_SALT = "abdeca-study-lab|";
 const isRider = () => !/^#(display|control|demo|home)$/.test(location.hash);
@@ -2996,8 +2996,8 @@ async function initDb(onReady){
   FBA = FB.initializeApp(FB_CONFIG); FS = FB.getFirestore(FBA); FAUTH = FB.getAuth(FBA);
   const db = makeDb(FB, FS); dbRef = db;
   let loaded=false; const tmr=setTimeout(()=>{ if(!loaded) $("offline").hidden=false; },10000);
-  db.doc("trip/state").onSnapshot(s=>{ loaded=true; clearTimeout(tmr); $("offline").hidden=true; stateExists=s.exists; if(s.exists){ const d=s.data(); S=Object.assign({leg:"auto",departed:{},arrived:{},rest:{},delay:{},theme:"auto",qr:DEFAULT_QR}, JSON.parse(JSON.stringify(d))); S.qr=Object.assign({},DEFAULT_QR,S.qr||{}); } tick(true); renderControl(); }, e=>{ $("offline").hidden=false; });
-  db.doc("trip/plan").onSnapshot(s=>{ planExists=s.exists; applyPlan(s.exists? s.data() : SEED.plan); rot.until=0; tick(true); renderControl(); }, ()=>{});
+  db.doc("trip/state").onSnapshot(s=>{ loaded=true; clearTimeout(tmr); $("offline").hidden=true; stateExists=s.exists; if(s.exists){ const d=s.data(); S=Object.assign({leg:"auto",departed:{},arrived:{},rest:{},delay:{},theme:"auto",qr:DEFAULT_QR}, JSON.parse(JSON.stringify(d))); S.qr=Object.assign({},DEFAULT_QR,S.qr||{}); ["departed","arrived","rest"].forEach(k=>{ const o=((SEED.state||{})[k])||{}; S[k]=S[k]||{}; for(const x in o) if(!(x in S[k])) S[k][x]=o[x]; }); } tick(true); renderControl(); }, e=>{ $("offline").hidden=false; });
+  db.doc("trip/plan").onSnapshot(s=>{ planExists=s.exists; applyPlan(s.exists? Object.assign({},s.data(),{legs:Object.assign({},(SEED.plan||{}).legs||{},(s.data().legs||{}))}) : SEED.plan); rot.until=0; tick(true); renderControl(); }, ()=>{});
   db.doc("trip/fix").onSnapshot(s=>{ fixExists=s.exists; FIX = s.exists ? s.data() : (SEED.fix||null); tick(true); renderControl(); }, ()=>{});
   db.collection("announcements").orderBy("at","desc").limit(15).onSnapshot(q=>{ const prev=new Set(ANNS.map(a=>a.id)); ANNS=q.docs.length? q.docs.map(d=>Object.assign({id:d.id},d.data())) : (SEED.anns||[]).slice(); const fresh=ANNS.filter(a=>!prev.has(a.id) && a.at>Date.now()-120000); if(!firstAnn && fresh.length) onNewAnn(fresh[0]); firstAnn=false; tick(true); renderControl(); }, ()=>{});
   FB.onAuthStateChanged(FAUTH, async u=>{
@@ -3383,7 +3383,7 @@ document.addEventListener("keydown",e=>{ if(!$("display").hidden && (e.key==="h"
 if(DEMO){ $("startH").textContent="Demo: Thursday's drive at 90× speed"; $("startBtn").textContent="Start demo"; const a=document.querySelector('#dNav a[href="#home"]'); a.textContent="Exit demo"; const tag=document.createElement("div"); tag.className="demo-tag"; tag.textContent="Demo · 90× speed"; $("stage").appendChild(tag); }
 document.addEventListener("visibilitychange",async()=>{ if(document.visibilityState==="visible" && !$("display").hidden && $("startOv").hidden && navigator.wakeLock){ try{ wakeLock=await navigator.wakeLock.request("screen"); }catch(e){} } });
 if(CITY_BG) $("slInfo").style.setProperty("--city",`url("${CITY_BG}")`);
-const BUILD_ID="1797334829";
+const BUILD_ID="1797338957";
 setInterval(async()=>{ try{ const r=await fetch("version.json?"+Date.now(),{cache:"no-store"}); if(r.ok){ const j=await r.json(); if(j.build && j.build!==BUILD_ID) location.reload(); } }catch(e){} }, 90000);
 route();
 initDb(()=>tick(true));
